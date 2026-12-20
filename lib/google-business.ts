@@ -88,13 +88,11 @@ export async function replyToReview(authClient: any, reviewName: string, replyTe
  */
 export async function generateAIResponse(rating: string, comment: string | null) {
   const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey || apiKey === "AIzaSyAzNSIl2z-lBI5UZ5V8Yf0mi5fPFjiBp9k") {
-    // This is the active key we just added
-  } else if (!apiKey || apiKey === "PASTE_YOUR_GEMINI_KEY_HERE") {
+  if (!apiKey || apiKey === "PASTE_YOUR_GEMINI_KEY_HERE") {
     throw new Error("GEMINI_API_KEY is not configured or is using the placeholder.");
   }
 
-  const genAI = new GoogleGenerativeAI(apiKey!);
+  const genAI = new GoogleGenerativeAI(apiKey);
   const model = genAI.getGenerativeModel({
     model: "gemini-1.5-flash",
     generationConfig: {
