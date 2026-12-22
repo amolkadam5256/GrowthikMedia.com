@@ -14,7 +14,7 @@ export default function CareersSection() {
       </h2>
       <p className="text-(--text-secondary) text-sm font-medium mb-6">Want to join our expert team of growth hackers?</p>
       <a
-        href="mailto:jobs@growthikmedia.com"
+        href="mailto:growthikmedia@gmail.com"
         aria-label="Email us about careers"
         className="rounded-2xl font-black text-white bg-red-600 border border-transparent py-4 px-8 uppercase tracking-widest text-xs transition-all hover:bg-red-700 hover:shadow-lg hover:shadow-red-600/20 active:scale-95"
       >

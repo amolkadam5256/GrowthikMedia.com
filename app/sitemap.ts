@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/lib/blog/data";
 import { CONTACT_INFO } from "@/constants/contact";
 import { locationMapping } from "@/constants/locationData";
+import { portfolioData } from "@/lib/data/portfolio";
 
 const serviceRoutes = [
   "/services",
@@ -61,17 +62,13 @@ const staticRoutes = [
   "/portfolio/ads-performance",
   "/portfolio/case-studies",
   "/portfolio/digital-campaigns",
-  "/portfolio/mind-spa-global-paid-advertising-lead-generation",
-  "/portfolio/reet-foods-corporate-gifting-website",
   "/portfolio/social-media-creatives",
-  "/privacy-policy",
   "/refund-policy",
   "/shipping-policy",
   "/success-stories",
   "/success-stories/awards",
   "/success-stories/media",
   "/success-stories/testimonials",
-  "/terms",
   ...serviceRoutes,
 ];
 
@@ -83,7 +80,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((slug) => slug !== "website-design-company-pune")
     .map((slug) => `/${slug}`);
 
-  const pageRoutes = [...new Set([...staticRoutes, ...locationRoutes])].map((route) => {
+  const projectRoutes = portfolioData.map((project) => `/portfolio/${project.slug}`);
+
+  const pageRoutes = [...new Set([...staticRoutes, ...projectRoutes, ...locationRoutes])].map((route) => {
     const changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] =
       route === "/blog" || route === "/services" ? "weekly" : "monthly";
 
@@ -117,5 +116,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...pageRoutes, ...blogCategoryRoutes, ...blogRoutes];
+  // One English site for India: the same URL serves en-IN and every other visitor.
+  return [...pageRoutes, ...blogCategoryRoutes, ...blogRoutes].map((entry) => ({
+    ...entry,
+    alternates: { languages: { "en-IN": entry.url, "x-default": entry.url } },
+  }));
 }

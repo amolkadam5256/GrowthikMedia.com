@@ -26,7 +26,21 @@ export async function GET(
       orderBy: { createdAt: "desc" },
     });
 
-    return NextResponse.json(comments);
+    // Public feed: hide email addresses, and return userId only to its owner,
+    // because that id is what allows a comment to be edited or deleted.
+    const viewerId = req.headers.get("x-comment-user");
+    const toPublic = <T extends { userId: string | null; authorEmail: string | null }>(comment: T) => ({
+      ...comment,
+      authorEmail: null,
+      userId: viewerId && comment.userId === viewerId ? comment.userId : null,
+    });
+
+    return NextResponse.json(
+      comments.map((comment) => ({
+        ...toPublic(comment),
+        replies: comment.replies.map(toPublic),
+      })),
+    );
   } catch (error) {
     console.error("Fetch comments error:", error);
     return NextResponse.json({ error: "Failed to fetch comments" }, { status: 500 });
@@ -44,7 +58,7 @@ export async function POST(
     const { authorName, authorEmail, content, parentId, userId } = body;
     const cleanAuthorName = typeof authorName === "string" ? authorName.trim() : "";
     const cleanAuthorEmail = typeof authorEmail === "string" ? authorEmail.trim() : "";
-    const cleanContent = typeof content === "string" ? content.trim() : "";
+    const cleanContent = typeof content === "string" ? content.trim().slice(0, 5000) : "";
 
     if (!cleanAuthorName || !cleanContent) {
       return NextResponse.json({ error: "Missing required fields" }, { status: 400 });

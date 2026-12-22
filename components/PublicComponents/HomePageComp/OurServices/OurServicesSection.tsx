@@ -159,7 +159,7 @@ const OurServicesSection = React.memo(() => {
             <Link href="/services">
               <ServiceButton text="Explore All Services" onClick={() => trackEvent("ViewContent", { content_name: "All Services" })} />
             </Link>
-            <Link href="/contact">
+            <Link href="/contact/">
               <ServiceButton text="Get Started Today" onClick={() => trackEvent("Lead", { content_name: "Services Section CTA" })} />
             </Link>
           </div>

@@ -532,7 +532,7 @@ const ProgressiveLeadCapture = () => {
                     <h3 className="text-xl font-bold text-gray-900 dark:text-white">
                       {formData.service
                         ? `Thanks, ${formData.name.split(" ")[0]}!`
-                        : `Welcome back again, ${formData.name.split(" ")[0]}!`}
+                        : "Welcome back!"}
                     </h3>
                     <p className="text-sm text-gray-500 dark:text-gray-400">
                       {formData.service

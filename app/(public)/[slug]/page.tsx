@@ -63,6 +63,7 @@ export async function generateMetadata({
       canonical: `${CONTACT_INFO.website}/${slug}/`,
     },
     openGraph: {
+    images: ["/og-image.png"],
       title: data.ogTitle,
       description: data.ogDescription,
       url: `${CONTACT_INFO.website}/${slug}/`,

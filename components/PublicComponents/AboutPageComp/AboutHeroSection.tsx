@@ -102,7 +102,7 @@ const AboutHeroSection = () => {
 
               <div className="flex flex-wrap items-center gap-4 mb-12">
                 <Link
-                  href="/contact"
+                  href="/contact/"
                   className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-full shadow-lg shadow-(--color-primary)/30 hover:bg-black transition-all transform hover:-translate-y-1 flex items-center gap-2"
                 >
                   Meet Strategy Team <ArrowRight className="w-4 h-4" />

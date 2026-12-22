@@ -152,7 +152,7 @@ const InvestmentSection = () => {
                 ))}
               </ul>
 
-              <Link href="/contact" className="mt-auto">
+              <Link href="/contact/" className="mt-auto">
                 <Button
                   variant={tier.popular ? "primary" : "outline"}
                   className="w-full rounded-none py-6 font-black uppercase tracking-widest text-xs flex items-center justify-center gap-2"

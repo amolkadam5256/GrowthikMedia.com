@@ -11,7 +11,7 @@ export default function ContactManager() {
     }
     return {
       phone: "+91 98765 43210",
-      email: "contact@growthikmedia.com",
+      email: "growthikmedia@gmail.com",
       address: "123 Business Hub, Tech Park, Mumbai, India",
       whatsapp: "+91 98765 43210",
     };

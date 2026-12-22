@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 
 export default function ServicePage() {
   return (
-    <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+    <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
       {/* 1. HERO SECTION */}
       <section className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden">
         <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
@@ -68,11 +68,48 @@ export default function ServicePage() {
               Call Now: {CONTACT_INFO.phone.primary}
             </Link>
             <Link
-              href="/contact"
+              href="/contact/"
               className="px-8 py-4 bg-(--surface) text-(--text-primary) font-bold rounded-xl border border-(--border) hover:border-(--color-primary) transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto"
             >
               Get Free Consultation <ArrowRight className="w-5 h-5" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            serviceType: "React Development",
+            provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },
+            areaServed: { "@type": "City", name: "Pune" },
+          }),
+        }}
+      />
+      <section className="px-6 lg:px-12 py-20 bg-(--background)">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-black mb-6 text-(--text-primary)">When React Is the Right Choice</h2>
+          <p className="text-lg text-(--text-secondary) font-medium leading-relaxed max-w-3xl mb-10">React is a JavaScript library for building interactive screens from reusable components. It suits products where people do things, not only read.</p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
+              <h3 className="font-bold text-lg mb-2 text-(--text-primary)">Good fit</h3>
+              <p className="text-(--text-secondary) font-medium leading-relaxed">Dashboards, booking tools, customer portals, calculators and admin panels.</p>
+            </div>
+            <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
+              <h3 className="font-bold text-lg mb-2 text-(--text-primary)">Not needed</h3>
+              <p className="text-(--text-secondary) font-medium leading-relaxed">Pages that must rank in search usually need server rendering, so we suggest Next.js for those.</p>
+            </div>
+            <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
+              <h3 className="font-bold text-lg mb-2 text-(--text-primary)">What we plan first</h3>
+              <p className="text-(--text-secondary) font-medium leading-relaxed">The main user tasks, shared components, how data is loaded and what happens when a request fails.</p>
+            </div>
+            <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
+              <h3 className="font-bold text-lg mb-2 text-(--text-primary)">What to check at launch</h3>
+              <p className="text-(--text-secondary) font-medium leading-relaxed">Keyboard use, behaviour on slow connections, error messages and access rules.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -446,7 +483,7 @@ export default function ServicePage() {
               SMEs and enterprises.
             </p>
             <Link
-              href="/contact"
+              href="/contact/"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-colors w-full sm:w-auto shadow-lg shadow-(--color-primary)/20"
             >
               Get a Customized Quote <ArrowRight className="w-4 h-4" />
@@ -518,7 +555,7 @@ export default function ServicePage() {
               Call: {CONTACT_INFO.phone.primary}
             </Link>
             <Link
-              href="/contact"
+              href="/contact/"
               className="flex items-center justify-center w-full sm:w-auto gap-3 px-8 py-5 bg-white text-black rounded-xl font-bold hover:bg-gray-100 hover:scale-105 transition-transform"
             >
               Book Free Consultation
@@ -575,7 +612,7 @@ export default function ServicePage() {
           </Link>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

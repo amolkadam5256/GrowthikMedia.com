@@ -1,13 +1,25 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { checkFormAbuse } from "@/lib/form-guard";
 
 /**
  * Growthik Media: Technical SEO proxy
  * 1. Processes remaining legacy redirects
  * 2. Strips query params for AI/Search bots to prevent duplicate content
- * 3. Logs broken link hits for technical audit
+ * 3. Limits abuse of public form, chat, comment and login endpoints
  */
 export function proxy(request: NextRequest) {
+  const refused = checkFormAbuse(request);
+  if (refused) {
+    return NextResponse.json(
+      { success: false, error: refused.error },
+      {
+        status: refused.status,
+        headers: refused.retryAfter ? { "Retry-After": String(refused.retryAfter) } : undefined,
+      },
+    );
+  }
+
   const { pathname, searchParams } = request.nextUrl;
   const userAgent = request.headers.get("user-agent") || "";
   const pathnameWithoutTrailingSlash =

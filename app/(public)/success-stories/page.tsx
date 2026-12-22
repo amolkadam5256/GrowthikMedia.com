@@ -37,7 +37,7 @@ export default function SuccessStoriesPage() {
           title="Milestones Delivered."
           description="Behind every robust website and explosive search campaign is a client story breaking the ceiling of our imagination."
           ctaText="Begin Your Story"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <section className="mb-12 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-8 items-start">

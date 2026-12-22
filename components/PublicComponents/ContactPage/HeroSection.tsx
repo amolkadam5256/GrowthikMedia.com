@@ -80,10 +80,10 @@ export default function HeroSection() {
                   Email
                 </p>
                 <a
-                  href="mailto:info@growthikmedia.com"
+                  href="mailto:growthikmedia@gmail.com"
                   className="text-base font-black text-(--text-primary) truncate block"
                 >
-                  info@growthikmedia.com
+                  growthikmedia@gmail.com
                 </a>
               </div>
             </div>

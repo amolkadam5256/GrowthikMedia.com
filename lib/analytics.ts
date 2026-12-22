@@ -42,12 +42,12 @@ declare global {
 // ==========================================
 // Google Ads Conversion Config
 // ==========================================
-export const GOOGLE_ADS_ID = "AW-CONVERSION_ID"; // TODO: Replace with your real Google Ads Conversion ID
+// Set NEXT_PUBLIC_GOOGLE_ADS_* to "AW-XXXXXXXXX/label" from Google Ads > Conversions.
 export const GOOGLE_ADS_CONVERSIONS = {
-  whatsapp_click:  "AW-CONVERSION_ID/WHATSAPP_LABEL",   // TODO: Replace
-  phone_call:      "AW-CONVERSION_ID/PHONE_LABEL",       // TODO: Replace
-  lead:            "AW-CONVERSION_ID/LEAD_LABEL",        // TODO: Replace
-  contact:         "AW-CONVERSION_ID/CONTACT_LABEL",     // TODO: Replace
+  whatsapp_click: process.env.NEXT_PUBLIC_GOOGLE_ADS_WHATSAPP,
+  phone_call: process.env.NEXT_PUBLIC_GOOGLE_ADS_PHONE,
+  lead: process.env.NEXT_PUBLIC_GOOGLE_ADS_LEAD,
+  contact: process.env.NEXT_PUBLIC_GOOGLE_ADS_CONTACT,
 };
 
 export const META_STANDARD_EVENTS: MetaStandardEvent[] = [
@@ -249,14 +249,14 @@ export const trackRegistration = trackCompleteRegistration;
  * conversionLabel should be the full "AW-ID/label" string.
  */
 export function fireGoogleAdsConversion(
-  conversionLabel: string,
+  conversionLabel: string | undefined,
   params: AnalyticsParams = {},
 ) {
   if (typeof window === "undefined") return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event: "google_ads_conversion",
-    conversion_label: conversionLabel,
+    ...(conversionLabel && { conversion_label: conversionLabel }),
     ...enrichParams(params),
   });
 }

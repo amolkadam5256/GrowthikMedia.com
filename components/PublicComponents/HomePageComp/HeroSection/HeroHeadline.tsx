@@ -90,7 +90,7 @@ const HeroHeadline = () => {
           {/* Primary CTA with Dashed Border */}
           <div className="relative group">
             <div className="relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary)">
-              <Link href="/contact">
+              <Link href="/contact/">
                 <Button
                   size="lg"
                   className="rounded-full px-8 py-3 md:px-12 md:py-4 text-base md:text-lg font-bold text-white shadow-2xl hover:shadow-3xl transition-all transform hover:-translate-y-1 flex items-center gap-2 border-0"

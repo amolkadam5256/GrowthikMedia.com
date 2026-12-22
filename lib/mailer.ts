@@ -1,11 +1,12 @@
 import nodemailer from "nodemailer";
+import { escapeHtml } from "@/lib/form-guard";
 
 // ─── Brand Constants ───────────────────────────────────────────────────────────
 const BRAND = {
   name: "Growthik Media",
   tagline: "Scale Your Business with AI & Data",
   website: "https://www.growthikmedia.com",
-  email: "info@growthikmedia.com",
+  email: "growthikmedia@gmail.com",
   phone: "+91 80557 54054",
   address: "Warje, Pune, Maharashtra 411058, India",
   year: new Date().getFullYear(),
@@ -148,14 +149,15 @@ function wrapEmailShell(innerHtml: string, previewText = ""): string {
 }
 
 // ─── Helpers ───────────────────────────────────────────────────────────────────
-export const getSenderEmail = () => process.env.EMAIL_USER || "info@growthikmedia.com";
+export const getSenderEmail = () => process.env.EMAIL_USER || "growthikmedia@gmail.com";
 export const getSender = () => `"Growthik Media" <${getSenderEmail()}>`;
 
 export const TEAM_EMAILS = [
-  "info@growthikmedia.com",
+  "growthikmedia@gmail.com", // primary
   "amolkadam1274@gmail.com",
-  "growthikmedia@gmail.com",
 ];
+
+const getEmailPassword = () => process.env.EMAIL_PASS || process.env.EMAIL_PASSWORD;
 
 // ─── Transporter ───────────────────────────────────────────────────────────────
 export const transporter = nodemailer.createTransport({
@@ -164,7 +166,7 @@ export const transporter = nodemailer.createTransport({
   secure: true,
   auth: {
     user: process.env.EMAIL_USER,
-    pass: process.env.EMAIL_PASS,
+    pass: getEmailPassword(),
   },
 });
 
@@ -184,7 +186,7 @@ export async function sendEmail({
   replyTo?: string;
   bcc?: string | string[];
 }) {
-  if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
+  if (!process.env.EMAIL_USER || !getEmailPassword()) {
     console.error("❌ CRITICAL: EMAIL_USER or EMAIL_PASS not set!");
     return { success: false, error: "Email credentials missing" };
   }
@@ -239,7 +241,8 @@ export async function sendUnifiedEmail({
 // ═══════════════════════════════════════════════════════════════════════════════
 // TEMPLATE 1 - User Auto-Reply (sent to the person who submitted the form)
 // ═══════════════════════════════════════════════════════════════════════════════
-export function getUserAutoReplyHTML(name: string): string {
+export function getUserAutoReplyHTML(rawName: string): string {
+  const name = escapeHtml(rawName);
   const inner = `
     <!-- Greeting -->
     <tr>
@@ -377,11 +380,11 @@ export function getAdminNotificationHTML(data: any): string {
                    font-size:11px;font-weight:700;color:#000000;text-transform:uppercase;
                    letter-spacing:0.5px;font-family:Arial,sans-serif;width:130px;
                    white-space:nowrap;">
-          ${key.replace(/_/g, " ")}
+          ${escapeHtml(key.replace(/_/g, " "))}
         </td>
         <td style="padding:12px 16px;border-bottom:1px solid #eeeeee;font-size:13px;
                    color:#333333;font-family:Arial,sans-serif;">
-          ${value || "<span style='color:#999999;'>N/A</span>"}
+          ${value ? escapeHtml(value) : "<span style='color:#999999;'>N/A</span>"}
         </td>
       </tr>`
     )
@@ -398,7 +401,7 @@ export function getAdminNotificationHTML(data: any): string {
         <div style="background:#f9f9f9;border:1px solid #eeeeee;border-radius:8px;
                     padding:16px;font-size:13px;color:#333333;font-family:Arial,sans-serif;
                     line-height:1.7;white-space:pre-wrap;">
-          ${data.message}
+          ${escapeHtml(data.message)}
         </div>
       </td>
     </tr>`

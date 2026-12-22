@@ -90,7 +90,9 @@ export default function InquiriesManager() {
   });
 
   const downloadExport = (format: string, filterType: string = "ALL") => {
-    window.location.href = `/api/admin/inquiry-leads/export?format=${format}&filter=${filterType}`;
+    const url = new URL("/api/admin/inquiry-leads/export/", window.location.origin);
+    url.search = new URLSearchParams({ format, filter: filterType }).toString();
+    window.location.assign(url);
     setShowExportMenu(false);
   };
 

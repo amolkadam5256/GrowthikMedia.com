@@ -15,7 +15,6 @@ const PortfolioHighlightsSection = React.memo(() => {
   const projectsToDisplay = featuredProjects.map(project => ({
     category: project.industry || project.category.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
     title: project.title,
-    image: project.thumbnail,
     link: `/portfolio/${project.slug}`,
     metric: project.results && project.results.length > 0 ? project.results[0].value : "Live Results",
   }));

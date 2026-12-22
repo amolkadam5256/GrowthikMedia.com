@@ -29,17 +29,17 @@ export default function DigitalCampaignsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Digital Campaigns"
           title="360 Growth Execution."
           description="Looking beyond a single ad or website, our campaigns orchestrate search, social and web infrastructure directly together."
           ctaText="Let's Plan Your Growth"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <ClientPortfolioGrid initialData={campaigns} />
-      </main>
+      </div>
     </div>
   );
 }

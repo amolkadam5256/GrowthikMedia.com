@@ -1,5 +1,4 @@
 import React from 'react';
-import Script from 'next/script';
 
 /**
  * Reusable FAQPage Structured Data
@@ -25,7 +24,7 @@ export default function FAQSchema({ questions }: FAQProps) {
   };
 
   return (
-    <Script
+    <script
       id="faq-schema"
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

@@ -1,12 +1,11 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { Award, CheckCircle2, ArrowRight, Zap, Target, Lightbulb, Compass, ShieldCheck, Rocket, Sparkles, Globe } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 
 const slug = "brand-name";
-const title = "Brand Naming Agency in Pune | Creative Brand Names | Growthik Media";
+const title = "Brand Naming Agency in Pune | Growthik Media";
 const description = "Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.";
 const h1 = "Brand Naming Agency in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
@@ -29,17 +28,18 @@ const processSteps = [
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
-  openGraph: { title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+  openGraph: {
+    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function BrandNamePage() {
   const service = "Brand Naming";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           "@context": "https://schema.org", "@type": "Service", serviceType: service, provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` }, areaServed: { "@type": "City", name: "Pune" }})
       }} />
-      <main className="min-h-screen pt-24 overflow-hidden font-sans bg-(--background) text-(--text-primary) selection:bg-(--color-primary) selection:text-white transition-colors duration-300">
+      <div className="min-h-screen pt-24 overflow-hidden font-sans bg-(--background) text-(--text-primary) selection:bg-(--color-primary) selection:text-white transition-colors duration-300">
 
         {/* HERO SECTION */}
         <header className="relative px-6 lg:px-12 pt-24 pb-16 lg:pt-28 lg:pb-24 bg-(--surface) overflow-hidden border-b border-(--border) min-h-[80vh] flex items-center">
@@ -74,7 +74,7 @@ export default function BrandNamePage() {
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-                <Link href="/contact" className="px-8 py-5 bg-(--color-primary) text-white font-black uppercase tracking-wider rounded-xl hover:bg-(--color-primary-light) hover:-translate-y-1 transition-all duration-300 shadow-[0_10px_40px_-10px_var(--color-primary)] flex items-center justify-center gap-3 w-full sm:w-auto group">
+                <Link href="/contact/" className="px-8 py-5 bg-(--color-primary) text-white font-black uppercase tracking-wider rounded-xl hover:bg-(--color-primary-light) hover:-translate-y-1 transition-all duration-300 shadow-[0_10px_40px_-10px_var(--color-primary)] flex items-center justify-center gap-3 w-full sm:w-auto group">
                   Book A Strategy Call
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
@@ -207,13 +207,13 @@ export default function BrandNamePage() {
             <p className="text-xl text-(--text-secondary) font-medium mb-12">
               Let's craft a name that turns heads and opens wallets.
             </p>
-            <Link href="/contact" className="inline-flex items-center justify-center gap-3 px-12 py-6 bg-(--color-primary) text-white font-black uppercase tracking-widest text-lg hover:bg-(--color-primary-light) transition-all duration-300 shadow-lg shadow-(--color-primary)/30 rounded-xl hover:-translate-y-1">
+            <Link href="/contact/" className="inline-flex items-center justify-center gap-3 px-12 py-6 bg-(--color-primary) text-white font-black uppercase tracking-widest text-lg hover:bg-(--color-primary-light) transition-all duration-300 shadow-lg shadow-(--color-primary)/30 rounded-xl hover:-translate-y-1">
               Get A Free Consultation <ArrowRight className="w-6 h-6" />
             </Link>
           </div>
         </section>
 
-      </main>
+      </div>
     </>
   );
 }

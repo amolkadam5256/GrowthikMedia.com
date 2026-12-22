@@ -3,19 +3,16 @@ import { jwtVerify } from "jose";
 import { performance } from "perf_hooks";
 import { db as prisma } from "@/lib/db";
 import { DashboardStats } from "@/types/dashboard";
+import { getJwtSecret } from "@/lib/admin-auth";
 
 export const dynamic = "force-dynamic";
-
-const JWT_SECRET_STR =
-  process.env.NEXTAUTH_SECRET || "growthik_media_secret_secure_key_2024";
-const JWT_SECRET = new TextEncoder().encode(JWT_SECRET_STR);
 
 async function verifyJWT(req: NextRequest) {
   const token = req.cookies.get("authToken")?.value;
   if (!token) return null;
 
   try {
-    const { payload } = await jwtVerify(token, JWT_SECRET);
+    const { payload } = await jwtVerify(token, getJwtSecret());
     return payload as { id: string; email: string; role: string };
   } catch {
     return null;

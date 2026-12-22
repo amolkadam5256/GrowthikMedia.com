@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import { Plus, Minus, CheckCircle2 } from "lucide-react";
-import Script from "next/script";
 
 interface FAQItem {
   q: string;
@@ -43,7 +42,7 @@ export const ServiceFAQ: React.FC<ServiceFAQProps> = ({
 
   return (
     <section className="px-6 lg:px-12 py-20 bg-(--surface) border-t border-(--border)">
-      <Script
+      <script
         id={schemaId}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

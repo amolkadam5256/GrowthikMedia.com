@@ -22,17 +22,6 @@ const TESTIMONIALS = [
     caseStudyLink: "/portfolio/reet-foods-corporate-gifting-website",
   },
   {
-    name: "Dr. Dipti Panhalkar",
-    role: "Founder & Chief Psychologist",
-    company: "Mind Spa Global",
-    city: "Pune & Mumbai",
-    rating: 5,
-    text: "The Growthik team ran our Meta and Google Ads for the Neuro Mind Gym programme. They structured the campaign to reach the right audience and track qualified enquiries, not just clicks.",
-    metrics: "Paid advertising & lead generation",
-    site: "/portfolio/mind-spa-global-paid-advertising-lead-generation",
-    caseStudyLink: "/portfolio/mind-spa-global-paid-advertising-lead-generation",
-  },
-  {
     name: "House of Bunkar Team",
     role: "Premium Ethnic Fashion Boutique",
     company: "House of Bunkar",

@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, Award, ArrowRight, ShoppingCart, ShieldCheck, Zap } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
@@ -30,7 +29,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
   const service = "E-commerce Website Development";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -39,7 +38,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
           "provider": { "@id": `${CONTACT_INFO.website}/#localbusiness` },
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -53,7 +52,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
               We don&apos;t just build stores; we build high-speed revenue engines. We specialize in <strong>Shopify, WooCommerce, and Headless Commerce</strong> for Pune&apos;s most ambitious retail brands.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Launch Your Store <ArrowRight className="w-5 h-5" /></Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Launch Your Store <ArrowRight className="w-5 h-5" /></Link>
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Consulting Call</Link>
             </div>
           </div>
@@ -104,10 +103,10 @@ export default function EcommerceWebsiteDevelopmentPage() {
           <div className="max-w-4xl mx-auto text-center border-2 border-dashed border-(--border) p-12 rounded-[2.5rem] bg-(--surface)/30">
             <h2 className="text-3xl font-black mb-6 uppercase">Ready to Start Selling Online?</h2>
             <p className="text-lg text-(--text-secondary) mb-8 font-medium italic">Get a custom E-commerce Audit and see why your competitors are outselling you.</p>
-            <Link href="/contact" className="inline-flex items-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl uppercase tracking-tighter">Request Store Plan <ArrowRight className="w-5 h-5" /></Link>
+            <Link href="/contact/" className="inline-flex items-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl uppercase tracking-tighter">Request Store Plan <ArrowRight className="w-5 h-5" /></Link>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

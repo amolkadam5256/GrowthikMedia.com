@@ -1,8 +1,12 @@
 import { NextResponse } from "next/server";
 import { db as prisma } from "@/lib/db";
 import * as xlsx from "xlsx";
+import { requireAdmin } from "@/lib/admin-auth";
 
 export async function GET(request: Request) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const { searchParams } = new URL(request.url);
     const filter = searchParams.get("filter") || "ALL";

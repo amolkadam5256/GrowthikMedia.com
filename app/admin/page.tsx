@@ -1,23 +1,22 @@
 import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import { jwtVerify } from "jose";
-
-const JWT_SECRET_STR =
-  process.env.NEXTAUTH_SECRET || "growthik_media_secret_secure_key_2024";
-const JWT_SECRET = new TextEncoder().encode(JWT_SECRET_STR);
+import { getJwtSecret } from "@/lib/admin-auth";
 
 export default async function AdminRootRedirect() {
   const cookieStore = await cookies();
   const token = cookieStore.get("authToken")?.value;
 
+  let signedIn = false;
   if (token) {
     try {
-      await jwtVerify(token, JWT_SECRET);
-      redirect("/admin/dashboard");
+      await jwtVerify(token, getJwtSecret());
+      signedIn = true;
     } catch {
-      redirect("/admin/login");
+      signedIn = false;
     }
-  } else {
-    redirect("/admin/login");
   }
+
+  // redirect() works by throwing, so it must stay outside the try block.
+  redirect(signedIn ? "/admin/dashboard/" : "/admin/login/");
 }

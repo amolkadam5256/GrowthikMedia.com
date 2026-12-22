@@ -47,6 +47,12 @@ export default function RootLayout({
       className={`${inter.variable} ${caveat.variable}`}
     >
       <head>
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="Growthik Media Blog"
+          href="/feed.xml"
+        />
         <meta name="google-adsense-account" content="ca-pub-6335044286537508" />
         <script
           async
@@ -67,7 +73,7 @@ export default function RootLayout({
         {/* GTM Consent Mode V2 Default */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('consent', 'default', { 'ad_storage': 'denied', 'analytics_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' });`,
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('consent', 'default', { 'ad_storage': 'denied', 'analytics_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied' }); try { if (localStorage.getItem('cookie_consent') === 'granted') { gtag('consent', 'update', { 'ad_storage': 'granted', 'analytics_storage': 'granted', 'ad_user_data': 'granted', 'ad_personalization': 'granted' }); } } catch (e) {}`,
           }}
         />
         <GTM />

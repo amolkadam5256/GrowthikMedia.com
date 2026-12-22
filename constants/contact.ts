@@ -5,10 +5,10 @@ export const CONTACT_INFO = {
 
   // Emails
   email: {
-    support: "support@growthikmedia.com",
-    sales: "sales@growthikmedia.com",
-    info: "info@growthikmedia.com",
-    hr: "hr@growthikmedia.com",
+    support: "growthikmedia@gmail.com",
+    sales: "growthikmedia@gmail.com",
+    info: "growthikmedia@gmail.com",
+    hr: "growthikmedia@gmail.com",
   },
 
   // Phone numbers
@@ -46,11 +46,8 @@ export const CONTACT_INFO = {
     whatsapp: "https://wa.me/918055754054",
     telegram: "https://t.me/growthikmedia",
     pinterest: "https://pinterest.com/growthikmedia",
-    snapchat: "https://snapchat.com/add/growthikmedia",
     reddit: "https://reddit.com/user/growthikmedia",
     discord: "https://discord.gg/growthikmedia",
-    github: "https://github.com/growthikmedia",
-    dribbble: "https://dribbble.com/growthikmedia",
     behance: "https://behance.net/growthikmedia",
     medium: "https://medium.com/@growthikmedia",
     quora: "https://www.quora.com/profile/growthikmedia",
@@ -91,6 +88,12 @@ export const OPENING_HOURS_SPECIFICATION = [
   },
 ] as const;
 
-export const INDEXABLE_SOCIAL_PROFILES = Object.values(CONTACT_INFO.social).filter(
-  (url) => url.startsWith("http"),
-);
+// Only profiles the site itself links to. Listing a profile that does not exist
+// weakens the brand entity for search and AI engines.
+export const INDEXABLE_SOCIAL_PROFILES = [
+  CONTACT_INFO.social.facebook,
+  CONTACT_INFO.social.instagram,
+  CONTACT_INFO.social.linkedin,
+  CONTACT_INFO.social.twitter,
+  CONTACT_INFO.social.youtube,
+];

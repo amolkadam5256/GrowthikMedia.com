@@ -54,7 +54,7 @@ export default function Home() {
               "image": "https://www.growthikmedia.com/og-image.png",
               "url": "https://www.growthikmedia.com",
               "telephone": "+918055754054",
-              "email": "info@growthikmedia.com",
+              "email": "growthikmedia@gmail.com",
               "priceRange": "₹₹",
               "foundingDate": "2020",
               "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 5 },

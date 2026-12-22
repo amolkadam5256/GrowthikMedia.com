@@ -50,7 +50,7 @@ export default function PublicNotFound() {
           View Our Work
         </Link>
         <Link
-          href="/contact"
+          href="/contact/"
           className="inline-flex items-center gap-2 px-8 py-4 border-2 border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-red-600 hover:text-red-600 font-bold rounded-xl transition-all hover:scale-105"
         >
           Contact Us

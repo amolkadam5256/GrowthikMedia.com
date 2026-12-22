@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!project) return { title: 'Not Found | Growthik Media' };
 
   return {
-    title: `${project.title} - Case Study | Growthik Media`,
+    title: `${project.title.split(' — ')[0]} Case Study | Growthik`,
     description: project.shortDesc,
     alternates: {
       canonical: `https://www.growthikmedia.com/portfolio/${slug}/`,
@@ -137,7 +137,7 @@ export default async function PortfolioProjectPage({ params }: { params: Promise
         dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }}
       />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Breadcrumbs */}
         <nav aria-label="Breadcrumb" className="flex items-center flex-wrap text-sm text-gray-500 mb-8 pt-6 gap-y-1">
@@ -576,7 +576,7 @@ export default async function PortfolioProjectPage({ params }: { params: Promise
             <p className="text-gray-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
               We don&apos;t just build websites; we build marketing engines that actually move the needle for Pune businesses. Let&apos;s chat about your next project.
             </p>
-            <Link href="/contact" className="block text-center w-full px-4 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-lg shadow-lg hover:shadow-red-600/20 transition-all">
+            <Link href="/contact/" className="block text-center w-full px-4 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-lg shadow-lg hover:shadow-red-600/20 transition-all">
               Book a Strategy Call
             </Link>
           </aside>
@@ -607,7 +607,7 @@ export default async function PortfolioProjectPage({ params }: { params: Promise
             </div>
           </section>
         )}
-      </main>
+      </div>
     </div>
   );
 }

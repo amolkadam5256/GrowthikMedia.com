@@ -50,7 +50,7 @@ const SOCIAL_LINKS = [
 
 export default function FloatingSocials() {
   return (
-    <div className="fixed left-0 top-1/2 -translate-y-1/2 z-[100] hidden lg:flex flex-col gap-3 p-2 bg-white/5 dark:bg-black/5 backdrop-blur-xl border-y border-r border-white/10 transition-all duration-500 group">
+    <div className="fixed left-0 top-1/2 -translate-y-1/2 z-[100] hidden min-[1440px]:flex flex-col gap-3 p-2 bg-white/5 dark:bg-black/5 backdrop-blur-xl border-y border-r border-white/10 transition-all duration-500 group">
       {SOCIAL_LINKS.map((social, index) => (
         <a
           key={social.name}

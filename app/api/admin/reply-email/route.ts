@@ -1,7 +1,11 @@
 import { NextResponse } from "next/server";
 import { sendEmail, getAdminReplyHTML } from "@/lib/mailer";
+import { requireAdmin } from "@/lib/admin-auth";
 
 export async function POST(req: Request) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const { to, subject, body } = await req.json();
 

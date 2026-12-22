@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { Award, CheckCircle2, ArrowRight, Video, Users, Share2, MessageSquare } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
@@ -16,15 +15,16 @@ const features = ["Instagram Reel Strategy", "LinkedIn Authority Building", "Met
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
-  openGraph: { title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+  openGraph: {
+    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function SocialMediaMarketingPage() {
   const service = "Social Media Marketing";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Service", "name": "Expert Social Media Marketing Pune", serviceType: service, provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` }, areaServed: { "@type": "City", name: "Pune" }})}} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -38,7 +38,7 @@ export default function SocialMediaMarketingPage() {
               Stop shouting into the void. We build high-engagement social systems for Pune brands that turn <strong>scrollers into customers and followers into fans</strong>.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Start Your Social Growth <ArrowRight className="w-5 h-5" /></Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Start Your Social Growth <ArrowRight className="w-5 h-5" /></Link>
               <Link href="/audit" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Free Social Audit</Link>
             </div>
           </div>
@@ -82,7 +82,7 @@ export default function SocialMediaMarketingPage() {
           title="Social Media Marketing: Frequently Asked Questions"
           subtitle="Expert answers to help you navigate the evolving landscape of social growth in Pune."
         />
-      </main>
+      </div>
     </>
   );
 }

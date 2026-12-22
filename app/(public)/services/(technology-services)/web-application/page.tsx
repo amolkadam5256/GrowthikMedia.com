@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import {
   CheckCircle2,
@@ -67,7 +66,7 @@ export default function ServicePage() {
   return (
     <>
       {/* STRUCTURED DATA SCHEMA */}
-      <Script
+      <script
         id="schema-local-business"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -121,7 +120,7 @@ export default function ServicePage() {
                       "@id": `${CONTACT_INFO.website}/services/web-application`,
                       name: "Web Application Company Pune"}}]}]})}}
       />
-      <main
+      <div
         className="bg-(--background) min-h-screen pt-10 overflow-hidden text-(--text-primary) font-sans"
         id="main-content"
       >
@@ -190,7 +189,7 @@ export default function ServicePage() {
               </div>
 
               <Link
-                href="/contact"
+                href="/contact/"
                 className="rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2"
               >
                 Get Free Consultation
@@ -893,7 +892,7 @@ export default function ServicePage() {
                 startups, SMEs and enterprises.
               </p>
               <Link
-                href="/contact"
+                href="/contact/"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-colors w-full sm:w-auto shadow-lg shadow-(--color-primary)/20"
               >
                 Get a Customized Quote <ArrowRight className="w-4 h-4" />
@@ -942,7 +941,7 @@ export default function ServicePage() {
                 Call: {CONTACT_INFO.phone.primary}
               </Link>
               <Link
-                href="/contact"
+                href="/contact/"
                 className="flex items-center justify-center w-full sm:w-auto gap-3 px-8 py-5 bg-(--surface) text-(--text-primary) border-2 border-(--border) rounded-2xl font-black text-lg hover:border-(--text-primary) hover:scale-[1.02] hover:-translate-y-1 transition-all shadow-sm"
               >
                 Book Free Consultation
@@ -1020,7 +1019,7 @@ export default function ServicePage() {
             </Link>
           </nav>
         </footer>
-      </main>
+      </div>
     </>
   );
 }

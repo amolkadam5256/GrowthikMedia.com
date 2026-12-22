@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import {
   Activity,
   ArrowRight,
@@ -23,7 +22,7 @@ import { SEO_FAQ } from "@/constants/faqData";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 
 const canonicalUrl = `${CONTACT_INFO.website}/services/seo/`;
-const title = "SEO Company in Pune for Sustainable Organic Growth | Growthik Media";
+const title = "SEO Company in Pune for Organic Growth | Growthik";
 const description =
   "SEO services in Pune by Growthik Media: technical SEO, local SEO, content strategy, ecommerce SEO, SaaS/B2B SEO, audits and ROI measurement.";
 
@@ -153,6 +152,7 @@ export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl },
   robots: { index: true, follow: true },
   openGraph: {
+    images: ["/og-image.png"],
     title,
     description,
     url: canonicalUrl,
@@ -203,8 +203,8 @@ export default function SEOCompanyPunePage() {
 
   return (
     <>
-      <Script id="seo-hub-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <main className="min-h-screen bg-(--background) pt-24 text-(--text-primary)">
+      <script id="seo-hub-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <div className="min-h-screen bg-(--background) pt-24 text-(--text-primary)">
         <nav aria-label="Breadcrumb" className="border-b border-(--border) bg-(--surface) px-6 py-4 lg:px-12">
           <ol className="mx-auto flex max-w-7xl flex-wrap items-center gap-2 text-sm text-(--text-secondary)">
             <li><Link className="hover:text-(--color-primary)" href="/">Home</Link></li>
@@ -405,7 +405,7 @@ export default function SEOCompanyPunePage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

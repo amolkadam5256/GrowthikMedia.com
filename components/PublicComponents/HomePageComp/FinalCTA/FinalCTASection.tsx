@@ -78,7 +78,7 @@ const FinalCTASection = React.memo(() => {
           >
             {/* Primary CTA */}
             <Link
-              href="/contact"
+              href="/contact/"
               onClick={() => trackEvent("Contact", { content_name: "Final CTA Session" })}
               className="group relative inline-flex items-center gap-4 px-10 py-5 bg-(--color-primary) text-white font-black uppercase tracking-[0.2em] text-sm hover:bg-(--color-primary-light) transition-all duration-300 shadow-2xl hover:shadow-primary/30 hover:scale-105 overflow-hidden"
             >

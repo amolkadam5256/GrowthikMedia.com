@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, Award, ArrowRight } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
@@ -15,6 +14,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/youtube-seo/"},
   openGraph: {
+    images: ["/og-image.png"],
     title: "YouTube Video SEO Services in Pune | Growthik Media",
     description:
       "Dominate video search with expert YouTube Video SEO services in Pune. Growthik Media helps you rank higher, increase views and grow your channel content.",
@@ -29,7 +29,7 @@ export default function YoutubeSeoPage() {
 
   return (
     <>
-      <Script
+      <script
         id="schema-youtube-seo"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -40,7 +40,7 @@ export default function YoutubeSeoPage() {
             provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },
             areaServed: { "@type": "City", name: "Pune" }})}}
       />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -137,7 +137,7 @@ export default function YoutubeSeoPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

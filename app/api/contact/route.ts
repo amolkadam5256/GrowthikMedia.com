@@ -2,10 +2,15 @@ import { NextResponse } from "next/server";
 import { sendUnifiedEmail } from "@/lib/mailer";
 import { db as prisma } from "@/lib/db";
 import { sendSlackAlert } from "@/lib/slack";
+import { validateLead } from "@/lib/form-guard";
 
 export async function POST(req: Request) {
   try {
     const data = await req.json();
+    const invalid = validateLead(data);
+    if (invalid) {
+      return NextResponse.json({ success: false, error: invalid }, { status: 400 });
+    }
     const { name, email, phone, subject, message, service } = data;
     const finalService = subject || service || "General Inquiry";
 

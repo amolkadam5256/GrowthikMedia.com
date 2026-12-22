@@ -141,7 +141,7 @@ const FAQSection = React.memo(() => {
               </div>
 
               <Link
-                href="/contact"
+                href="/contact/"
                 onClick={() => trackEvent("Contact", { content_name: "FAQ Chat CTA" })}
                 className="group/btn relative inline-flex items-center gap-6 px-12 py-5 bg-(--color-primary) hover:bg-(--color-primary-light) transition-all duration-300 shadow-xl hover:shadow-primary/30"
               >

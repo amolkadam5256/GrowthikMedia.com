@@ -32,7 +32,7 @@ export default function GoogleReviewsDashboard() {
   const [integration, setIntegration] = useState(null);
 
   const handleConnectLink = () => {
-    window.location.href = "/api/google/auth";
+    window.location.assign(new URL("/api/google/auth/", window.location.origin));
   };
 
   const syncReviews = async () => {

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Script from "next/script";
 import { ArrowRight } from "lucide-react";
 import type { BlogCategoryPage as BlogCategoryPageConfig } from "@/lib/blog/types";
 import { getPostsByCategorySlug, getRecommendedPosts } from "@/lib/blog/data";
@@ -30,12 +29,12 @@ export default function BlogCategoryPage({
 
   return (
     <>
-      <Script
+      <script
         id={`blog-category-schema-${category.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(listingSchema) }}
       />
-      <Script
+      <script
         id={`blog-category-breadcrumb-${category.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -65,7 +64,7 @@ export default function BlogCategoryPage({
           }),
         }}
       />
-      <Script
+      <script
         id={`blog-category-faq-${category.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(category.faqs)) }}

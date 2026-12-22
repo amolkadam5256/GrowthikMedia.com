@@ -1,10 +1,9 @@
 import { Metadata } from "next";
 import ContactClient from "./ContactClient";
-import Script from "next/script";
 import { CONTACT_INFO, STRUCTURED_DATA_IDS } from "@/constants/contact";
 
 export const metadata: Metadata = {
-  title: "Growthik Media | Book a Free Strategy Call With Our Pune Experts",
+  title: "Contact Growthik Media | Book a Free Strategy Call",
   description:
     "Connect with Growthik Media for SEO, Google Ads and high-performance websites in Pune. Book your free growth strategy call today.",
   keywords:
@@ -145,12 +144,12 @@ const contactPageSchema = {
 export default function ContactPage() {
   return (
     <>
-      <Script
+      <script
         id="faq-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <Script
+      <script
         id="contact-page-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}

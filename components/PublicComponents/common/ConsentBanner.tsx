@@ -1,19 +1,21 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { CONSENT_EVENT, CONSENT_KEY } from "@/lib/consent";
 
 export default function ConsentBanner() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem("cookie_consent");
+    const consent = localStorage.getItem(CONSENT_KEY);
     if (!consent) {
       setShow(true);
     }
   }, []);
 
   const handleConsent = (level: "granted" | "denied") => {
-    localStorage.setItem("cookie_consent", level);
+    localStorage.setItem(CONSENT_KEY, level);
+    window.dispatchEvent(new Event(CONSENT_EVENT));
     setShow(false);
 
     // Update GTM Consent Mode
@@ -38,7 +40,7 @@ export default function ConsentBanner() {
   if (!show) return null;
 
   return (
-    <div className="fixed bottom-4 left-4 right-4 md:left-auto md:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-500">
+    <div className="fixed bottom-4 left-4 right-4 md:left-auto md:max-w-md z-[10000] animate-in fade-in slide-in-from-bottom-5 duration-500">
       <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-6 border border-gray-100 dark:border-gray-700">
         <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2">
           Cookie Consent

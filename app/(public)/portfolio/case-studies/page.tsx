@@ -29,17 +29,17 @@ export default function CaseStudiesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Case Studies"
           title="See The Deep Method."
           description="Read full architectural breakdowns and growth stories for our biggest projects in Real Estate, E-Commerce and Healthcare."
           ctaText="Discuss Complex Tech"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <ClientPortfolioGrid initialData={caseStudies} />
-      </main>
+      </div>
     </div>
   );
 }

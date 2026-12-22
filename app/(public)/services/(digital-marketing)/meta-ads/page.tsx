@@ -1,14 +1,13 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ArrowRight, Instagram, Facebook, Rocket, Palette, Target } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { META_ADS_FAQ } from "@/constants/faqData";
 
 const slug = "meta-ads";
-const title = "Meta Ads Agency in Pune | Instagram & Facebook Ads | Growthik";
+const title = "Meta Ads Agency in Pune | Facebook & Instagram Ads";
 const description = "ROI-driven Meta Ads (Facebook & Instagram) management in Pune. Custom creative strategies and data-led scaling for brands in Baner, Hinjewadi & Wakad.";
 const h1 = "Meta Ads Agency in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
@@ -34,7 +33,7 @@ export default function MetaAdsPage() {
   const service = "Meta Ads";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -43,7 +42,7 @@ export default function MetaAdsPage() {
           "provider": { "@id": `${CONTACT_INFO.website}/#localbusiness` },
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -58,7 +57,7 @@ export default function MetaAdsPage() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <Link href="/audit" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Get Free Ad Audit <ArrowRight className="w-5 h-5" /></Link>
-              <Link href="/contact" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Book Strategy Call</Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Book Strategy Call</Link>
             </div>
           </div>
         </header>
@@ -124,7 +123,7 @@ export default function MetaAdsPage() {
              <Link href="/audit" className="inline-flex items-center gap-3 px-10 py-5 bg-black text-white dark:bg-white dark:text-black font-black rounded-2xl hover:scale-105 transition-all">Audit My Meta Account <Rocket className="w-5 h-5" /></Link>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

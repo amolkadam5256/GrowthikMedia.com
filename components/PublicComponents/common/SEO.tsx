@@ -1,5 +1,4 @@
 // components/SEO.tsx
-import Script from "next/script";
 import {
   buildLocalBusinessSchema,
   buildOrganizationSchema,
@@ -9,7 +8,7 @@ import {
 export default function SEO() {
   return (
     <>
-      <Script
+      <script
         id="structured-data-organization"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -17,7 +16,7 @@ export default function SEO() {
         }}
       />
 
-      <Script
+      <script
         id="structured-data-website"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -25,7 +24,7 @@ export default function SEO() {
         }}
       />
 
-      <Script
+      <script
         id="structured-data-local-business"
         type="application/ld+json"
         dangerouslySetInnerHTML={{

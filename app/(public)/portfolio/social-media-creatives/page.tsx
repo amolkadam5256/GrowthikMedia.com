@@ -30,17 +30,17 @@ export default function SocialMediaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Social Media Creatives"
           title="Scroll-Stopping Content."
           description="A selection of high-impact visual campaigns built for Instagram, LinkedIn and Facebook."
           ctaText="Discuss Campaigns"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <ClientPortfolioGrid initialData={socials} />
-      </main>
+      </div>
     </div>
   );
 }

@@ -219,7 +219,7 @@ export default function BacklinkStrategyPage() {
               Get Free SEO Audit
             </Link>
             <Link
-              href="/contact"
+              href="/contact/"
               className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-bold rounded-full transition-all border border-white/10 uppercase tracking-widest"
             >
               Schedule Strategy Call

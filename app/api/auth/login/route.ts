@@ -4,11 +4,7 @@ import { db } from "@/lib/db";
 import bcrypt from "bcryptjs";
 import { SignJWT } from "jose";
 import { cookies } from "next/headers";
-
-// Important: Use a consistent secret strategy
-const JWT_SECRET_STR =
-  process.env.NEXTAUTH_SECRET || "growthik_media_secret_secure_key_2024";
-const JWT_SECRET = new TextEncoder().encode(JWT_SECRET_STR);
+import { getJwtSecret } from "@/lib/admin-auth";
 
 export async function POST(request: NextRequest) {
   try {
@@ -63,7 +59,7 @@ export async function POST(request: NextRequest) {
       .setProtectedHeader({ alg: "HS256" })
       .setIssuedAt()
       .setExpirationTime("24h")
-      .sign(JWT_SECRET);
+      .sign(getJwtSecret());
 
     console.log("[Login API] Token generated, setting cookie...");
 

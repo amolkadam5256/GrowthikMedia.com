@@ -35,7 +35,7 @@ interface EmailTemplate {
 const COMPANY_INFO = {
   name: "Growthik Media",
   phone: "+91 80557 54054",
-  email: "info@growthikmedia.com",
+  email: "growthikmedia@gmail.com",
   adminEmails: ["amolkadam1274@gmail.com", "growthikmedia@gmail.com"],
   founder: "Amol Kadam",
   website: "www.growthikmedia.com",
@@ -130,7 +130,7 @@ const TEMPLATES: EmailTemplate[] = [
     },
     adminVersion: {
       subject: "Implementation Script",
-      body: "ACT AS: Growth Engineering Specialist\r\nTASK: Generate a sequence of 7 emails for Growthik Media leads...\r\nCONTEXT: Use +91 80557 54054 and info@growthikmedia.com as contact info.",
+      body: "ACT AS: Growth Engineering Specialist\r\nTASK: Generate a sequence of 7 emails for Growthik Media leads...\r\nCONTEXT: Use +91 80557 54054 and growthikmedia@gmail.com as contact info.",
     },
   },
 ];
@@ -414,7 +414,7 @@ CONTEXT: You are optimizing the communication funnel for Growthik Media (Founder
 COMPANY INFO:
 - Agency: Growthik Media
 - Phone: +91 80557 54054
-- Primary Email: info@growthikmedia.com
+- Primary Email: growthikmedia@gmail.com
 - Admin/Lead Email: amolkadam1274@gmail.com
 - Website: www.growthikmedia.com
 - Ethos: We replace guesswork with engineering precision.

@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import {
   CheckCircle2,
   Award,
@@ -16,6 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/email-marketing/"},
   openGraph: {
+    images: ["/og-image.png"],
     title: "Email Marketing Agency in Pune | Growthik Media",
     description: "High-ROI email marketing campaigns for Pune businesses. Newsletters, drip sequences, automation and list management.",
     url: `${CONTACT_INFO.website}/services/email-marketing/`,
@@ -30,7 +30,7 @@ export default function EmailMarketingPage() {
 
   return (
     <>
-      <Script
+      <script
         id="schema-email-marketing"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -41,7 +41,7 @@ export default function EmailMarketingPage() {
             provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },
             areaServed: { "@type": "City", name: "Pune" }})}}
       />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -53,7 +53,7 @@ export default function EmailMarketingPage() {
               We understand that standing out in the highly competitive Pune market is your biggest hurdle. That&apos;s why Growthik Media builds data-driven revenue systems designed specifically for your needs.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">
                 Book Your Free Strategy Call <ArrowRight className="w-5 h-5" />
               </Link>
             </div>
@@ -92,7 +92,7 @@ export default function EmailMarketingPage() {
           title="Email Marketing Pune: Expert FAQs"
           subtitle="Everything you need to know about scaling your retention and revenue through email."
         />
-      </main>
+      </div>
     </>
   );
 }

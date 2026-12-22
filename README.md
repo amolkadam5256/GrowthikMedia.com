@@ -389,7 +389,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Growthik Media**
 
 - Website: [https://growthikmedia.com](https://growthikmedia.com)
-- Email: contact@growthikmedia.com
+- Email: growthikmedia@gmail.com
 - LinkedIn: [Growthik Media](https://linkedin.com/company/growthik-media)
 - Instagram: [@growthikmedia](https://instagram.com/growthikmedia)
 

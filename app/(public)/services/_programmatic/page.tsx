@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import {
   CheckCircle2,
   Monitor,
@@ -68,6 +67,7 @@ export async function generateMetadata({
     alternates: {
       canonical: `${CONTACT_INFO.website}/services/${seoStrategy}`},
     openGraph: {
+    images: ["/og-image.png"],
       title: metaTitle,
       description: metaDescription,
       url: `${CONTACT_INFO.website}/services/${seoStrategy}`,
@@ -121,7 +121,7 @@ export default async function ProgrammaticSeoPage({
     <>
       {/* Dynamic Schema specifically for this programmatic page */}
       {type === "local" && (
-        <Script
+        <script
           id={`schema-${seoStrategy}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -136,7 +136,7 @@ export default async function ProgrammaticSeoPage({
         />
       )}
 
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         {/* HERO SECTION */}
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
@@ -160,7 +160,7 @@ export default async function ProgrammaticSeoPage({
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <Link
-                href="/contact"
+                href="/contact/"
                 className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto"
               >
                 Book Your Free Strategy Call <ArrowRight className="w-5 h-5" />
@@ -227,7 +227,7 @@ export default async function ProgrammaticSeoPage({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

@@ -156,7 +156,7 @@ export function MobileNavigation({
 
         <div className="mt-8 pt-6 border-t border-(--border-light) space-y-4">
           <Link
-            href="/contact"
+            href="/contact/"
             onClick={handleMobileLinkClick}
             className="flex items-center justify-center w-full bg-[#D90B1C] text-white py-3 px-4 text-sm font-bold"
           >

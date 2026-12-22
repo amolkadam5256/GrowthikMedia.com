@@ -1,5 +1,4 @@
 import React from "react";
-import Script from "next/script";
 
 /**
  * AISchema Component
@@ -31,7 +30,7 @@ export default function AISchema({
 
   return (
     <>
-      <Script
+      <script
         id={`ai-schema-${question.replace(/\s+/g, '-').toLowerCase()}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

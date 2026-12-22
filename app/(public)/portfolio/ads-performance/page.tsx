@@ -29,17 +29,17 @@ export default function AdsPerformancePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Ads Performance"
           title="Conversion by The Numbers."
           description="A selection of high-ROI paid media campaigns built securely over Facebook Meta, Google Ads and Native placements."
           ctaText="Audit My Ad Campaigns"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <ClientPortfolioGrid initialData={ads} />
-      </main>
+      </div>
     </div>
   );
 }

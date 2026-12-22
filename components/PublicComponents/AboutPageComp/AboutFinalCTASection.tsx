@@ -21,14 +21,14 @@ const AboutFinalCTASection = () => {
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
           <Link
-            href="/contact"
+            href="/contact/"
             className="w-full sm:w-auto px-10 py-5 bg-(--color-primary) text-white font-black uppercase tracking-[0.2em] text-sm hover:bg-black transition-all shadow-xl hover:shadow-(--color-primary)/30 hover:scale-105 flex items-center justify-center gap-2"
           >
             Build Your AI Growth Engine with Pune’s Performance Marketing
             Experts
           </Link>
           <Link
-            href="/contact"
+            href="/contact/"
             className="w-full sm:w-auto px-10 py-5 bg-transparent border-2 border-(--text-primary) text-(--text-primary) font-black uppercase tracking-[0.2em] text-sm hover:bg-(--text-primary) hover:text-(--background) transition-all flex items-center justify-center gap-2"
           >
             Talk to Growth Architect

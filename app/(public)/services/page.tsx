@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import AISchema from "@/components/PublicComponents/common/AISchema";
@@ -18,6 +17,7 @@ import {
   Phone,
   CheckCircle2} from "lucide-react";
 import { CONTACT_INFO, STRUCTURED_DATA_IDS } from "@/constants/contact";
+import ServiceDirectory from "@/components/PublicComponents/common/ServiceDirectory";
 
 // FilterableServices has interactive state and lives below the fold -
 // dynamic import keeps it out of the initial page bundle.
@@ -26,7 +26,7 @@ const FilterableServices = dynamic(() =>
 );
 
 export const metadata: Metadata = {
-  title: "Growthik Media | Honest Digital Marketing & SEO Services in Pune",
+  title: "Digital Marketing & SEO Services in Pune | Growthik Media",
   description:
     "We help Pune's ambitious brands grow with search strategies that work. High-performance SEO, predictable Google Ads and websites that turn traffic into revenue.",
   keywords:
@@ -161,13 +161,13 @@ export default function ServicesPage() {
       a: "Yes. We have playbooks for seed-stage startups, D2C brands and enterprise teams needing performance and governance."}];
 
   return (
-    <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+    <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
       <AISchema
         question="What specialized digital services does Growthik Media provide?"
         answer="Growthik Media provides a full suite of digital solutions including enterprise Next.js development, SEO (National & Local), Performance Marketing (Google/Meta Ads) and Branding services tailored for high-growth businesses."
         summary="Expert digital services by Growthik Media: Next.js Web Apps, Advanced SEO Audits, result-driven PPC and strategic Brand Identity. Specializing in scaling businesses across Hinjewadi, Baner and Pune."
       />
-      <Script
+      <script
         id="schema-services"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
@@ -247,7 +247,7 @@ export default function ServicesPage() {
                 </span>
               </Link>
               <Link
-                href="/contact"
+                href="/contact/"
                 className="group w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 bg-transparent border border-white/20 text-white font-bold rounded-full overflow-hidden transition-all hover:bg-white/10"
               >
                 <span className="relative z-10 flex items-center gap-2">
@@ -520,7 +520,7 @@ export default function ServicesPage() {
             </p>
           </div>
           <Link
-            href="/contact"
+            href="/contact/"
             className="px-8 py-4 bg-black text-white dark:bg-white dark:text-black font-bold rounded-xl shadow-lg hover:scale-105 transition-transform shrink-0 w-full md:w-auto text-center"
           >
             Schedule a Strategy Call
@@ -662,7 +662,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <Script
+      <script
         id="faq-schema-services"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -676,6 +676,8 @@ export default function ServicesPage() {
                 "@type": "Answer",
                 text: item.a}}))})}}
       />
+
+      <ServiceDirectory />
 
       {/* 6. FINAL CTA SECTION WITH IMAGE BACKDROP */}
       <section
@@ -705,7 +707,7 @@ export default function ServicesPage() {
               Call Us Now
             </Link>
             <Link
-              href="/contact"
+              href="/contact/"
               className="flex items-center justify-center w-full sm:w-auto gap-3 px-8 py-4 md:py-5 bg-white text-black rounded-xl font-bold hover:bg-gray-100 transition-transform shadow-2xl border border-transparent"
             >
               Request a Proposal <ArrowRight className="w-5 h-5" />
@@ -713,7 +715,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
 

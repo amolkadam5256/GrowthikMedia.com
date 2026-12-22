@@ -21,8 +21,8 @@ export default function QuickContactCards() {
           {
             icon: Mail,
             title: "Email Us",
-            desc: "info@growthikmedia.com",
-            link: "mailto:info@growthikmedia.com",
+            desc: "growthikmedia@gmail.com",
+            link: "mailto:growthikmedia@gmail.com",
             color: "text-red-600",
             bg: "bg-red-600/10",
           },

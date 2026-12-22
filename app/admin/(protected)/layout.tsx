@@ -2,15 +2,11 @@ import { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import { jwtVerify } from "jose";
+import { getJwtSecret } from "@/lib/admin-auth";
 
 export const metadata: Metadata = {
   title: "Admin Dashboard | Growthik Media",
 };
-
-// Use the exact same secret strategy as API and Middleware
-const JWT_SECRET_STR =
-  process.env.NEXTAUTH_SECRET || "growthik_media_secret_secure_key_2024";
-const JWT_SECRET = new TextEncoder().encode(JWT_SECRET_STR);
 
 export default async function ProtectedAdminLayout({
   children,
@@ -26,7 +22,7 @@ export default async function ProtectedAdminLayout({
 
   let isAuthorized = false;
   try {
-    const { payload } = await jwtVerify(token, JWT_SECRET);
+    const { payload } = await jwtVerify(token, getJwtSecret());
     if (payload.role === "ADMIN" || payload.role === "SUPER_ADMIN") {
       isAuthorized = true;
     } else {

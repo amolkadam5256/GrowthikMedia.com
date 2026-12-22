@@ -133,7 +133,7 @@ import AIOptimizedBlocks from "@/components/PublicComponents/HomePageComp/GEO/AI
 
 const HomeClient = () => {
   return (
-    <main className="relative bg-(--background)">
+    <div className="relative bg-(--background)">
       {/* 1. Hero - First Impression & Value Proposition */}
       <HomeHeroSection />
 
@@ -211,7 +211,7 @@ const HomeClient = () => {
 
       {/* 12. Final CTA - Strong Closing & Conversion */}
       <FinalCTASection />
-    </main>
+    </div>
   );
 };
 

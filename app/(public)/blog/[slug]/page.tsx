@@ -2,7 +2,6 @@ import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import Script from "next/script";
 import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 import {
@@ -263,19 +262,19 @@ export default async function BlogDetailPage({
 
   return (
     <>
-      <Script
+      <script
         id={`schema-blog-${slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
       {faqSchema && (
-        <Script
+        <script
           id={`schema-faq-${slug}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      <Script
+      <script
         id={`schema-breadcrumb-${slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -406,7 +405,7 @@ export default async function BlogDetailPage({
                   </p>
                   <div className="flex gap-4 mt-8">
                     <Link
-                      href="/contact"
+                      href="/contact/"
                       className="blog-cta-link px-6 py-3 bg-(--color-primary) text-white font-bold rounded-xl text-sm hover:opacity-90 transition-all"
                     >
                       Get Free Consultation
@@ -548,7 +547,7 @@ export default async function BlogDetailPage({
                       Start Free Audit <ArrowRight className="w-4 h-4" />
                     </Link>
                     <Link
-                      href="/contact"
+                      href="/contact/"
                       className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-(--surface) border border-(--border) text-(--text-primary) font-bold rounded-xl text-sm hover:border-(--color-primary)/50 transition-all"
                     >
                       Talk to an Expert

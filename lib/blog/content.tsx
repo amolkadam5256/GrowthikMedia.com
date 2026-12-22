@@ -112,7 +112,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
               <td className="py-3 px-4 font-bold text-(--color-primary)">AI SEO</td>
               <td className="py-3 px-4">AI-Assisted Search Discovery</td>
               <td className="py-3 px-4">Comprehensive multi-platform organic search dominance</td>
-              <td className="py-3 px-4">The unified synthesis of SEO, AEO, and GEO supported by full-funnel <Link href="/services/digital-marketing/">digital marketing</Link>.</td>
+              <td className="py-3 px-4">The unified synthesis of SEO, AEO, and GEO supported by full-funnel <Link href="/services/">digital marketing</Link>.</td>
             </tr>
           </tbody>
         </table>
@@ -238,7 +238,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
         B2B buyers conduct extensive multi-session research before contacting sales. AI search engines assist these decision-makers by summarizing feature comparisons, pricing structures, and vendor reputations.
       </p>
       <p>
-        To capture B2B interest, build detailed comparison resources, objective teardowns, implementation guides, and transparent case studies. Connect this informational authority with strategic <Link href="/services/performance-marketing/">performance marketing</Link> and <Link href="/blog/b2b-content-marketing-strategy-pune-india-2026/">B2B content marketing frameworks</Link> to nurture prospects through complex sales pipelines.
+        To capture B2B interest, build detailed comparison resources, objective teardowns, implementation guides, and transparent case studies. Connect this informational authority with strategic <Link href="/services/performance-marketing/">performance marketing</Link> and <Link href="/blog/b2b-content-marketing-india/">B2B content marketing frameworks</Link> to nurture prospects through complex sales pipelines.
       </p>
 
       <h3>3. High-Growth Startups &amp; Direct-to-Consumer Brands</h3>
@@ -1535,7 +1535,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <div className="mt-8 text-center bg-(--color-primary) text-white p-6 md:p-8 rounded-2xl">
         <div className="mb-4 text-white font-black">Is Your Website Losing Customers to a High Bounce Rate?</div>
         <p className="text-sm opacity-90 mb-4">Get a FREE Website &amp; SEO Audit from Growthik Media  -  Pune&apos;s trusted digital growth agency.</p>
-        <Link href="/contact" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
+        <Link href="/contact/" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
           Start Free Audit →
         </Link>
       </div>
@@ -1722,7 +1722,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="mt-8 text-center bg-(--color-primary) text-white p-6 md:p-8 rounded-2xl">
         <div className="mb-4 text-white font-black">Want to turn local trends into high-quality leads?</div>
-        <Link href="/contact" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
+        <Link href="/contact/" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
           Contact GrowthikMedia Today
         </Link>
       </div>
@@ -1808,7 +1808,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="mt-8 text-center bg-(--color-primary) text-white p-6 md:p-8 rounded-2xl">
         <div className="mb-4 text-white font-black">Ready to dominate the Pune Real Estate market?</div>
-        <Link href="/contact" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
+        <Link href="/contact/" className="blog-cta-link bg-white text-(--color-primary) px-6 py-2.5 rounded-full inline-block font-bold hover:opacity-90 transition-opacity">
           Book a Growth Strategy Call
         </Link>
       </div>
@@ -1952,7 +1952,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            href="/contact"
+            href="/contact/"
             className="blog-cta-link w-full sm:w-auto inline-flex items-center justify-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl shadow-(--color-primary)/30 text-lg"
           >
             Get Your Free Strategy Audit <Rocket className="w-5 h-5" />
@@ -1987,14 +1987,14 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
                 "author": {
                   "@type": "Person",
                   "name": "Amol Kadam",
-                  "url": "https://www.growthikmedia.com/authors/amol-kadam"
+                  "url": "https://www.growthikmedia.com/about/"
                 },
                 "publisher": {
                   "@type": "Organization",
                   "name": "Growthik Media",
                   "logo": {
                     "@type": "ImageObject",
-                    "url": "https://www.growthikmedia.com/logo.png"
+                    "url": "https://www.growthikmedia.com/brand/growthik-media-transparent-logo.png"
                   }
                 },
                 "mainEntityOfPage": {
@@ -2559,7 +2559,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
           At Growthik Media, we don't just run ads. We engineer growth. Whether it's SEO, SMM, or custom-built performance systems, we help businesses in Pune and Warje scale profitably.
         </p>
         <Link
-          href="/contact"
+          href="/contact/"
           className="blog-cta-link inline-flex items-center justify-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl shadow-(--color-primary)/30 text-lg"
         >
           Grow Your Business with Us <Rocket className="w-5 h-5" />

@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import {
   CheckCircle2,
   Award,
@@ -16,6 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/influencer-management/"},
   openGraph: {
+    images: ["/og-image.png"],
     title: "Influencer Management Agency Pune | Growthik Media",
     description: "Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
     url: `${CONTACT_INFO.website}/services/influencer-management/`,
@@ -29,7 +29,7 @@ export default function InfluencerManagementPage() {
 
   return (
     <>
-      <Script
+      <script
         id="schema-influencer-management"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -40,7 +40,7 @@ export default function InfluencerManagementPage() {
             provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },
             areaServed: { "@type": "City", name: "Pune" }})}}
       />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -95,7 +95,7 @@ export default function InfluencerManagementPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

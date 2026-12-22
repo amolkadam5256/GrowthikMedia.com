@@ -21,7 +21,7 @@ export default function LegacyGroupedWebsiteMaintenancePage() {
         sections: [
           "Growthik Media maintains business websites with updates, backups, speed checks, content edits and technical SEO monitoring.",
           "Maintenance protects rankings by keeping pages fast, secure, crawlable and aligned with current business offers.",
-          "This legacy URL is served directly because it appeared in the Search Console export.",
+          "Every maintenance plan starts with a review of your current site, so work goes to the issues that matter most.",
         ],
         relatedLinks: [
           { label: "Website Maintenance", href: "/services/website-maintenance/" },

@@ -2,6 +2,23 @@ import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 import AuditRequestForm from "@/components/PublicComponents/common/AuditRequestForm";
 import { ShieldCheck, Zap, BarChart4 } from "lucide-react";
+import { buildFaqSchema } from "@/lib/seo/schema";
+
+const auditAreas = [
+  { title: "Technical SEO", text: "Indexing, sitemap, redirects, broken links, page titles and structured data." },
+  { title: "Speed and Mobile Use", text: "Core Web Vitals, image sizes and how the site behaves on a phone." },
+  { title: "Content and Keywords", text: "Which searches your pages answer, and the topics that are missing." },
+  { title: "Local Visibility", text: "Google Business Profile, reviews and consistent contact details for local searches." },
+  { title: "AI Search Readiness", text: "Whether AI assistants can read, understand and quote your pages." },
+  { title: "Enquiries and Tracking", text: "Forms, call and WhatsApp buttons, and whether analytics records them correctly." },
+];
+
+const auditFaqs = [
+  { question: "Is the growth audit free?", answer: "Yes. The initial audit is free and does not commit you to a project." },
+  { question: "What do you need from me?", answer: "Your website address, contact details and main goal. We do not need passwords. If a deeper review needs Search Console or Analytics, you can give view-only access." },
+  { question: "What will I receive?", answer: "A list of the main issues we found, why each one matters and which to fix first. You can use it with us, your own team or another agency." },
+  { question: "I do not have a website yet. Can I still apply?", answer: "Yes. Tell us about the business in the form and we will review your current online presence and suggest where to begin." },
+];
 
 export const metadata: Metadata = {
   title: `Free SEO & Growth Audit Pune | ${CONTACT_INFO.companyName}`,
@@ -53,6 +70,34 @@ export default function GrowthAudit() {
           </div>
         </div>
       </div>
+
+      <section className="max-w-7xl mx-auto mt-24">
+        <h2 className="text-3xl font-black text-(--text-primary) mb-8">What the Audit Covers</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {auditAreas.map((area) => (
+            <div key={area.title} className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
+              <h3 className="font-bold text-lg text-(--text-primary) mb-2">{area.title}</h3>
+              <p className="text-(--text-secondary) leading-relaxed">{area.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="max-w-4xl mx-auto mt-24">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(auditFaqs)) }}
+        />
+        <h2 className="text-3xl font-black text-(--text-primary) mb-8">Audit Questions</h2>
+        <div className="space-y-4">
+          {auditFaqs.map((faq) => (
+            <details key={faq.question} className="p-5 bg-(--surface) border border-(--border) rounded-2xl">
+              <summary className="cursor-pointer font-bold text-(--text-primary)">{faq.question}</summary>
+              <p className="mt-3 text-(--text-secondary) leading-relaxed">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

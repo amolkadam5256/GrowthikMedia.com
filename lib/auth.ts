@@ -1,10 +1,7 @@
 import { SignJWT, jwtVerify, JWTPayload } from "jose";
 import bcrypt from "bcryptjs";
 import nodemailer from "nodemailer";
-
-const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || "your-secret-key-change-in-production",
-);
+import { getJwtSecret } from "@/lib/admin-auth";
 
 // ============ PASSWORD HASHING ============
 export async function hashPassword(password: string): Promise<string> {
@@ -28,14 +25,14 @@ export async function createToken(payload: {
   const token = await new SignJWT(payload)
     .setProtectedHeader({ alg: "HS256" })
     .setExpirationTime("7d")
-    .sign(JWT_SECRET);
+    .sign(getJwtSecret());
 
   return token;
 }
 
 export async function verifyToken(token: string): Promise<JWTPayload | null> {
   try {
-    const verified = await jwtVerify(token, JWT_SECRET);
+    const verified = await jwtVerify(token, getJwtSecret());
     return verified.payload;
   } catch {
     return null;
@@ -57,7 +54,7 @@ const emailTransporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
     user: process.env.EMAIL_USER,
-    pass: process.env.EMAIL_PASSWORD,
+    pass: process.env.EMAIL_PASS || process.env.EMAIL_PASSWORD,
   },
 });
 
@@ -174,8 +171,8 @@ export async function sendOTPEmail(email: string, otp: string) {
               <p style="margin:0;font-size:12px;color:#64748b;line-height:1.6;font-family:Arial,sans-serif;">
                 If you did not request this OTP, your account may be at risk.
                 Please change your password immediately and contact
-                <a href="mailto:info@growthikmedia.com"
-                   style="color:#D90B1C;text-decoration:none;">info@growthikmedia.com</a>.
+                <a href="mailto:growthikmedia@gmail.com"
+                   style="color:#D90B1C;text-decoration:none;">growthikmedia@gmail.com</a>.
               </p>
             </td>
           </tr>
@@ -187,8 +184,8 @@ export async function sendOTPEmail(email: string, otp: string) {
     <tr>
       <td style="background:#111111;padding:24px 32px;text-align:center;">
         <div style="font-size:12px;color:#a3a3a3;font-family:Arial,sans-serif;line-height:2;">
-          <a href="mailto:info@growthikmedia.com" style="color:#ffffff;text-decoration:none;font-weight:700;">
-            ✉&nbsp;info@growthikmedia.com
+          <a href="mailto:growthikmedia@gmail.com" style="color:#ffffff;text-decoration:none;font-weight:700;">
+            ✉&nbsp;growthikmedia@gmail.com
           </a>
           &nbsp;&nbsp;|&nbsp;&nbsp;
           <a href="tel:+918055754054" style="color:#ffffff;text-decoration:none;font-weight:700;">
@@ -228,7 +225,7 @@ export async function sendOTPEmail(email: string, otp: string) {
 
   try {
     await emailTransporter.sendMail({
-      from: process.env.EMAIL_FROM || `"Growthik Media" <noreply@growthikmedia.com>`,
+      from: process.env.EMAIL_FROM || `"Growthik Media" <${process.env.EMAIL_USER || "growthikmedia@gmail.com"}>`,
       to: email,
       subject: "Security Login OTP - Growthik Media",
       html,

@@ -9,7 +9,7 @@ const resources = [
     icon: FileText,
     title: "SEO Guides & Checklists",
     desc: "Comprehensive SEO audit checklist and optimization frameworks.",
-    link: "/blog/seo-audit-checklist",
+    link: "/blog/technical-seo-audit-checklist/",
   },
   {
     icon: Target,

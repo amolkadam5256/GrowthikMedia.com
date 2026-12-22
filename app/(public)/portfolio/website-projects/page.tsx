@@ -36,18 +36,18 @@ export default function WebsiteProjectsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Website Projects"
           title="Digital Experiences Crafted for Growth."
           description="We've built high-converting websites connecting businesses in Pune and Dubai with their ideal customers. From Real Estate to Logistics, our solutions scale."
           ctaText="Start Your Web Project"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         {/* Since ClientPortfolioGrid filters from initial data, we pass only 'website-dev' ones to narrow it. */}
         <ClientPortfolioGrid initialData={websites} />
-      </main>
+      </div>
     </div>
   );
 }

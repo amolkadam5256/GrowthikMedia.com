@@ -2,12 +2,19 @@
 
 import { usePathname, useSearchParams } from 'next/navigation'
 import Script from 'next/script'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useSyncExternalStore } from 'react'
 import { trackEvent } from '@/lib/analytics'
+import { CONSENT_EVENT, hasMarketingConsent } from '@/lib/consent'
 
 export const FB_PIXEL_ID = '911738005183270'
 
+const subscribe = (onChange: () => void) => {
+  window.addEventListener(CONSENT_EVENT, onChange)
+  return () => window.removeEventListener(CONSENT_EVENT, onChange)
+}
+
 const MetaPixel = () => {
+  const consented = useSyncExternalStore(subscribe, hasMarketingConsent, () => false)
   const pathname = usePathname()
   const searchParams = useSearchParams()
   const hasTrackedInitialPageView = useRef(false)
@@ -20,6 +27,9 @@ const MetaPixel = () => {
 
     trackEvent('PageView')
   }, [pathname, searchParams])
+
+  // Load the pixel only after the visitor accepts cookies.
+  if (!consented) return null
 
   return (
     <>
@@ -44,15 +54,6 @@ const MetaPixel = () => {
           `,
         }}
       />
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style={{ display: 'none' }}
-          src={`https://www.facebook.com/tr?id=${FB_PIXEL_ID}&ev=PageView&noscript=1`}
-          alt=""
-        />
-      </noscript>
     </>
   )
 }

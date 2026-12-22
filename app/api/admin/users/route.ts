@@ -2,17 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 import { db as prisma } from "@/lib/db";
 import { jwtVerify } from "jose";
 import bcrypt from "bcryptjs";
-
-const JWT_SECRET_STR =
-  process.env.NEXTAUTH_SECRET || "growthik_media_secret_secure_key_2024";
-const JWT_SECRET = new TextEncoder().encode(JWT_SECRET_STR);
+import { getJwtSecret } from "@/lib/admin-auth";
 
 async function getAuthUser(req: NextRequest) {
   const token = req.cookies.get("authToken")?.value;
   if (!token) return null;
 
   try {
-    const { payload } = await jwtVerify(token, JWT_SECRET);
+    const { payload } = await jwtVerify(token, getJwtSecret());
     return payload;
   } catch (err) {
     return null;

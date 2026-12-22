@@ -9,7 +9,7 @@ const root = path.resolve(__dirname, '..');
 
 const SMTP_USER = process.env.SMTP_USER;
 const SMTP_PASS = process.env.SMTP_PASS;
-const REPORT_EMAIL = process.env.REPORT_EMAIL || 'info@growthikmedia.com';
+const REPORT_EMAIL = process.env.REPORT_EMAIL || 'growthikmedia@gmail.com';
 
 const transporter = nodemailer.createTransport({
   service: 'gmail',

@@ -14,15 +14,6 @@ const testimonials = [
     link: "/portfolio/reet-foods-corporate-gifting-website",
   },
   {
-    id: 2,
-    content:
-      "The Growthik team ran our Meta and Google Ads for the Neuro Mind Gym programme. They structured the campaign to reach the right audience and track qualified enquiries, not just clicks.",
-    initials: "DP",
-    name: "Dr. Dipti Panhalkar",
-    title: "Founder & Chief Psychologist, Mind Spa Global · Pune & Mumbai",
-    link: "/portfolio/mind-spa-global-paid-advertising-lead-generation",
-  },
-  {
     id: 3,
     content:
       "For the PULA Bazaar event we needed real footfall from Pune shoppers. The Meta Ads campaign reached 124,600 people with a ₹600 ad spend — genuine local awareness on a very tight budget.",

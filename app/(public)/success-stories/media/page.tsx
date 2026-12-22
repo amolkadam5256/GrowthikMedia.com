@@ -1,61 +1,100 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
+import { CONTACT_INFO } from '@/constants/contact';
+
+const title = 'Media Kit & Press Contact | Growthik Media';
+const description =
+  'Company facts, logo files and press contact for Growthik Media, a digital marketing and web development agency based in Pune, India.';
+const url = 'https://www.growthikmedia.com/success-stories/media/';
 
 export const metadata: Metadata = {
-  title: 'Media Coverage | Growthik Media',
-  description: 'Growthik in the press across digital marketing hubs.',
-  alternates: { canonical: 'https://www.growthikmedia.com/success-stories/media/' },
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: { title, description, url, siteName: 'Growthik Media', images: ['/og-image.png'], type: 'website' },
 };
+
+const facts = [
+  ['Company', CONTACT_INFO.companyName],
+  ['Founded', '2020'],
+  ['Founder', 'Amol Kadam'],
+  ['Location', CONTACT_INFO.address.full],
+  ['Services', 'SEO, Google Ads, Meta Ads, social media, branding and website development'],
+];
+
+const logos = [
+  { label: 'Full logo (PNG)', href: '/brand/growthik-media-transparent-logo.png' },
+  { label: 'Wordmark (SVG)', href: '/brand/growthik-media-wordmark.svg' },
+  { label: 'Brand mark (SVG)', href: '/brand/growthik-media-brand-mark.svg' },
+];
+
+const topics = [
+  'Search visibility for local businesses in Pune',
+  'How AI search and AI answers change SEO',
+  'Google Ads and Meta Ads for small budgets',
+  'Building fast business websites with Next.js',
+];
 
 export default function MediaPage() {
   return (
-    <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHero
-          eyebrow="Media Coverage"
-          title="In the Press."
-          description="A selection of publications detailing our exponential growth systems and scaling capabilities."
-          ctaText="Press Inquiries"
-          ctaLink="/contact"
+          eyebrow="Media Kit"
+          title="Media Kit and Press Contact"
+          description="Facts, logos and contact details for journalists, event organisers and partners."
+          ctaText="Press Enquiries"
+          ctaLink={`mailto:${CONTACT_INFO.email.info}`}
         />
 
-        <div className="py-20 border-t border-gray-200 dark:border-gray-800">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-20">
-            <div>
-              <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">Growthik Media in the Spotlight</h2>
-              <p className="text-lg text-gray-600 dark:text-gray-400 mb-6 font-medium">
-                Our approach to "Growth Engineering" has caught the attention of leading tech and marketing publications. We believe in sharing our methodology with the broader Pune startup ecosystem.
-              </p>
-              <p className="text-gray-600 dark:text-gray-400">
-                Whether it's discussing the future of AI-powered marketing or detailing our technical SEO success stories, our team is frequently cited for their data-first perspective and engineering-led execution.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 gap-4">
-              {[
-                { title: "Scaling Startups in Pune's IT Corridor", pub: "Tech Insights India" },
-                { title: "The Death of Traditional Agencies", pub: "Marketing Hub" },
-                { title: "Next.js: The New Gold Standard for SEO", pub: "Dev Quarterly" }
-              ].map((item, i) => (
-                <div key={i} className="p-5 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 flex justify-between items-center group cursor-pointer hover:border-red-500/50 transition-colors">
-                  <div>
-                    <h4 className="font-bold text-gray-900 dark:text-white group-hover:text-red-500 transition-colors">{item.title}</h4>
-                    <span className="text-xs text-gray-500 font-bold uppercase tracking-widest">{item.pub}</span>
-                  </div>
-                  <div className="w-8 h-8 rounded-full bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center">
-                    <div className="w-2 h-2 rounded-full bg-gray-300 dark:bg-gray-600" />
-                  </div>
+        <div className="py-16 border-t border-gray-200 dark:border-gray-800 grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <section>
+            <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">Company Facts</h2>
+            <dl className="divide-y divide-gray-200 dark:divide-zinc-800">
+              {facts.map(([label, value]) => (
+                <div key={label} className="py-3 grid grid-cols-3 gap-4">
+                  <dt className="font-bold text-gray-900 dark:text-white">{label}</dt>
+                  <dd className="col-span-2 text-gray-600 dark:text-gray-400">{value}</dd>
                 </div>
               ))}
-            </div>
-          </div>
+            </dl>
+          </section>
 
-          <div className="text-center bg-zinc-100 dark:bg-zinc-900/50 p-12 rounded-3xl border border-dashed border-gray-300 dark:border-zinc-800">
-            <h2 className="text-2xl text-gray-500 font-bold mb-4 uppercase tracking-widest">Media Archive Synchronizing</h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              Our archive of interviews, press releases and editorial features is currently being migrated to this new layout. We are ensuring all external links are verified for your seamless reading experience.
+          <section>
+            <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">About Growthik Media</h2>
+            <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+              Growthik Media is a digital marketing and web development agency based in Pune, India. Founded in 2020 by Amol Kadam, it helps
+              businesses get enquiries through search, paid advertising, branding and better websites. You may reuse this description in articles
+              and event listings.
             </p>
-          </div>
+            <h2 className="text-2xl font-black mt-10 mb-4 text-gray-900 dark:text-white">Logo Files</h2>
+            <ul className="flex flex-wrap gap-3">
+              {logos.map((logo) => (
+                <li key={logo.href}>
+                  <a href={logo.href} download className="inline-block px-5 py-2.5 rounded-full border border-gray-300 dark:border-zinc-700 font-bold text-sm text-gray-900 dark:text-white hover:border-red-500 hover:text-red-600">
+                    {logo.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-gray-600 dark:text-gray-400">Please do not stretch, recolour or add effects to the logo.</p>
+          </section>
         </div>
+
+        <section className="py-16 border-t border-gray-200 dark:border-gray-800 max-w-3xl">
+          <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">Topics We Can Comment On</h2>
+          <ul className="list-disc pl-5 space-y-3 text-gray-700 dark:text-gray-300">
+            {topics.map((topic) => (
+              <li key={topic}>{topic}</li>
+            ))}
+          </ul>
+          <p className="mt-8 text-gray-600 dark:text-gray-400">
+            Our views are published on the <Link href="/blog/" className="text-red-600 font-bold hover:underline">Growthik Media blog</Link>. For
+            interviews, email{' '}
+            <a href={`mailto:${CONTACT_INFO.email.info}`} className="text-red-600 font-bold hover:underline">{CONTACT_INFO.email.info}</a>.
+          </p>
+        </section>
       </div>
     </div>
   );

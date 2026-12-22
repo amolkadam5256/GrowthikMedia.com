@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { CONTACT_INFO } from "@/constants/contact";
+import { requireAdmin } from "@/lib/admin-auth";
 
 const INDEXNOW_URL = "https://api.indexnow.org/indexnow";
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY || "5adfb5166d66cb35e95c0605b5f6ad93";
@@ -11,6 +12,9 @@ const HOST = CONTACT_INFO.website.replace(/^https?:\/\//, "").replace(/\/$/, "")
  * Body: { urls: ["https://example.com/page1", ...] }
  */
 export async function POST(req: Request) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const { urls } = await req.json();
 

@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import {
   CheckCircle2,
   Award,
@@ -12,12 +11,13 @@ import { SMS_MARKETING_FAQ } from "@/constants/faqData";
 
 export const metadata: Metadata = {
   title: "Bulk SMS Marketing Services in Pune | Growthik Media",
-  description: "Scale your business with the best bulk SMS marketing services in Pune. Growthik Media delivers high-ROI promotional and transactional SMS campaigns that convert.",
+  description: "Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.",
   alternates: {
     canonical: "https://www.growthikmedia.com/services/sms-marketing/"},
   openGraph: {
+    images: ["/og-image.png"],
     title: "Bulk SMS Marketing Services in Pune | Growthik Media",
-    description: "Scale your business with the best bulk SMS marketing services in Pune. Growthik Media delivers high-ROI promotional and transactional SMS campaigns that convert.",
+    description: "Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.",
     url: `${CONTACT_INFO.website}/services/sms-marketing/`,
     siteName: "Growthik Media",
     locale: "en_IN",
@@ -29,7 +29,7 @@ export default function SmsMarketingPage() {
 
   return (
     <>
-      <Script
+      <script
         id="schema-sms-marketing"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -40,7 +40,7 @@ export default function SmsMarketingPage() {
             provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },
             areaServed: { "@type": "City", name: "Pune" }})}}
       />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -95,7 +95,7 @@ export default function SmsMarketingPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

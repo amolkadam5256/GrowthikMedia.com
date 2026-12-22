@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { LOCAL_SEO_FAQ } from "@/constants/faqData";
@@ -30,7 +29,7 @@ export default function LocalSEOPage() {
   const service = "Local SEO";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "Local SEO Services Pune",
@@ -44,7 +43,7 @@ export default function LocalSEOPage() {
           { "@type": "Neighborhood", "name": "Wakad" },
           { "@type": "Neighborhood", "name": "Kothrud" }
         ]})}} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -58,7 +57,7 @@ export default function LocalSEOPage() {
               If your business isn&apos;t in the Google Maps Top 3, you&apos;re invisible. We bridge the gap between your site office and your local customers near <strong>DMart Warje, Hinjewadi IT Park, and Kharadi</strong>.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Start Local Dominance <ArrowRight className="w-5 h-5" /></Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Start Local Dominance <ArrowRight className="w-5 h-5" /></Link>
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Talk to Expert</Link>
             </div>
           </div>
@@ -130,7 +129,7 @@ export default function LocalSEOPage() {
             <Link href="/audit" className="inline-flex items-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl shadow-(--color-primary)/30">Get My Free Audit <Rocket className="w-5 h-5" /></Link>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

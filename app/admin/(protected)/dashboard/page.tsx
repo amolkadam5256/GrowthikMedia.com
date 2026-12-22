@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import Sidebar from "@/components/AdminComponents/layout/Sidebar";
 import DashboardHome from "@/components/AdminComponents/dashboard/DashboardHome";
 import HeroManager from "@/components/AdminComponents/content/HeroManager";
@@ -15,6 +16,7 @@ import ChatIntelligence from "@/components/AdminComponents/ai/ChatIntelligence";
 import LeadManager from "@/components/AdminComponents/leads/LeadManager";
 
 const AdminDashboardPage = () => {
+  const router = useRouter();
   const [activeTab, setActiveTab] = useState(() => {
     if (typeof window !== "undefined") {
       return localStorage.getItem("admin_active_tab") || "dashboard";
@@ -37,12 +39,11 @@ const AdminDashboardPage = () => {
   const handleLogout = async () => {
     try {
       await fetch("/api/auth/logout", { method: "POST" });
-      window.location.href = "/admin/login";
     } catch (e) {
       console.error("Logout failed", e);
-      // fallback
-      window.location.href = "/admin/login";
     }
+    router.replace("/admin/login/");
+    router.refresh();
   };
 
   useEffect(() => {

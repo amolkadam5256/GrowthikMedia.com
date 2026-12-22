@@ -85,7 +85,7 @@ const LeadMagnetSection = () => {
                   {magnet.description}
                 </p>
 
-                <Link href="/contact" className="w-full">
+                <Link href="/contact/" className="w-full">
                     <Button
                     variant="outline"
                     className="w-full flex items-center justify-center gap-2 font-black uppercase tracking-widest text-xs py-5 border-2 border-(--color-primary)! text-(--color-primary)! hover:bg-(--color-primary)! hover:text-white! transition-all duration-300 rounded-full!"

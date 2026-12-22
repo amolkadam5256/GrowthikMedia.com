@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 
 export default function FreeConsultation() {
   return (
@@ -39,15 +40,13 @@ export default function FreeConsultation() {
             ),
           )}
         </div>
-        <a
-          href="https://calendar.app.google/growthik-media"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href="/audit/"
           aria-label="Claim your free consultation"
           className="rounded-2xl block w-full py-5 px-6 font-black bg-red-600 text-white text-center uppercase tracking-widest transition-all hover:bg-red-700 hover:shadow-xl hover:shadow-red-600/30 active:scale-95"
         >
           Claim Consultation
-        </a>
+        </Link>
       </div>
     </div>
   );

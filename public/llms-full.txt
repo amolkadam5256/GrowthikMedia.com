@@ -4,9 +4,9 @@ Generated from local project source files. This document is public AI-readable c
 
 ## Coverage Summary
 
-- Total documents: 107
-- Public route documents: 97
-- Service pages: 44
+- Total documents: 106
+- Public route documents: 95
+- Service pages: 43
 - Blog route patterns/pages: 0
 - Policy pages: 4
 - Duplicate URLs detected: None
@@ -53,7 +53,7 @@ Extracted public page content:
 - https://www.growthikmedia.com
 - telephone
 - +918055754054
-- info@growthikmedia.com
+- growthikmedia@gmail.com
 - priceRange
 - foundingDate
 - numberOfEmployees
@@ -130,6 +130,7 @@ Extracted public page content:
 - shipping-policy
 - backlink-strategy
 - success-stories
+- /og-image.png
 - Growthik Media
 
 ## Page: About Growthik Media | Pune SEO & Performance Marketing
@@ -197,7 +198,7 @@ Extracted public page content:
 - AI Growth Automation
 - bg-[--background] min-h-screen pt-20 overflow-hidden
 
-## Page: Free SEO & Growth Audit Pune | ${CONTACT_INFO.companyName}
+## Page: Technical SEO
 
 URL: /audit
 Canonical URL: https://www.growthikmedia.com/audit/
@@ -208,12 +209,32 @@ Summary:
 Get a professional digital marketing and SEO audit for your Pune-based business. Data-driven strategy to scale your brand and maximize ROI.
 
 Key information:
-Title: Free SEO & Growth Audit Pune | ${CONTACT_INFO.companyName}
+Title: Technical SEO
 
 Description: Get a professional digital marketing and SEO audit for your Pune-based business. Data-driven strategy to scale your brand and maximize ROI.
 
 Extracted public page content:
 - lucide-react
+- Technical SEO
+- Indexing, sitemap, redirects, broken links, page titles and structured data.
+- Speed and Mobile Use
+- Core Web Vitals, image sizes and how the site behaves on a phone.
+- Content and Keywords
+- Which searches your pages answer, and the topics that are missing.
+- Local Visibility
+- Google Business Profile, reviews and consistent contact details for local searches.
+- AI Search Readiness
+- Whether AI assistants can read, understand and quote your pages.
+- Enquiries and Tracking
+- Forms, call and WhatsApp buttons, and whether analytics records them correctly.
+- Is the growth audit free?
+- Yes. The initial audit is free and does not commit you to a project.
+- What do you need from me?
+- Your website address, contact details and main goal. We do not need passwords. If a deeper review needs Search Console or Analytics, you can give view-only access.
+- What will I receive?
+- A list of the main issues we found, why each one matters and which to fix first. You can use it with us, your own team or another agency.
+- I do not have a website yet. Can I still apply?
+- Yes. Tell us about the business in the form and we will review your current online presence and suggest where to begin.
 - Free SEO & Growth Audit Pune |
 - Get a professional digital marketing and SEO audit for your Pune-based business. Data-driven strategy to scale your brand and maximize ROI.
 - min-h-screen py-24 md:py-32 px-4 bg-linear-to-b from-(--background) via-(--surface) to-(--background)
@@ -234,6 +255,17 @@ Extracted public page content:
 - absolute inset-0 bg-linear-to-r from-(--color-primary)/10 to-blue-600/10 blur-[120px] rounded-full
 - relative p-8 md:p-12 rounded-[2.5rem] border border-(--border) bg-(--background)/80 backdrop-blur-xl shadow-2xl
 - text-2xl font-black text-(--text-primary) mb-8 uppercase tracking-tight text-center lg:text-left underline decoration-(--color-primary) decoration-4
+- max-w-7xl mx-auto mt-24
+- text-3xl font-black text-(--text-primary) mb-8
+- grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6
+- p-6 bg-(--surface) border border-(--border) rounded-2xl
+- font-bold text-lg text-(--text-primary) mb-2
+- text-(--text-secondary) leading-relaxed
+- max-w-4xl mx-auto mt-24
+- space-y-4
+- p-5 bg-(--surface) border border-(--border) rounded-2xl
+- cursor-pointer font-bold text-(--text-primary)
+- mt-3 text-(--text-secondary) leading-relaxed
 
 ## Page: AI-Powered SEO & Backlink Strategy for Pune | Growthik Media
 
@@ -349,7 +381,6 @@ Description: Practical digital marketing and SEO insights for Pune businesses. L
 
 Extracted public page content:
 - next/navigation
-- next/script
 - ./BlogListingClient
 - force-dynamic
 - Digital Marketing & SEO Blog Pune | Growthik Media
@@ -392,7 +423,6 @@ Description: inline-flex rounded-full px-3 py-1 text-[11px] font-bold uppercase 
 Extracted public page content:
 - next/link
 - next/image
-- next/script
 - next/dynamic
 - next/navigation
 - lucide-react
@@ -440,7 +470,7 @@ Extracted public page content:
 - blog-body
 - text-(--text-secondary) font-medium leading-relaxed
 - flex gap-4 mt-8
-- /contact
+- /contact/
 - blog-cta-link px-6 py-3 bg-(--color-primary) text-white font-bold rounded-xl text-sm hover:opacity-90 transition-all
 - blog-cta-link px-6 py-3 border border-(--border) text-(--text-primary) font-bold rounded-xl text-sm hover:border-(--color-primary)/50 transition-all
 - article-faq
@@ -470,8 +500,9 @@ Extracted public page content:
 - noopener noreferrer
 - flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:opacity-70 transition-opacity
 - flex items-center gap-1.5 text-xs font-bold text-(--color-primary) hover:opacity-70 transition-opacity
+- mt-10 rounded-3xl overflow-hidden bg-(--surface) border-2 border-(--color-primary)/20 p-6 md:p-8 text-(--text-primary) relative shadow-lg
 
-## Page: Growthik Media | Book a Free Strategy Call With Our Pune Experts
+## Page: Contact Growthik Media | Book a Free Strategy Call
 
 URL: /contact
 Canonical URL: https://www.growthikmedia.com/contact/
@@ -482,14 +513,13 @@ Summary:
 Connect with Growthik Media for SEO, Google Ads and high-performance websites in Pune. Book your free growth strategy call today.
 
 Key information:
-Title: Growthik Media | Book a Free Strategy Call With Our Pune Experts
+Title: Contact Growthik Media | Book a Free Strategy Call
 
 Description: Connect with Growthik Media for SEO, Google Ads and high-performance websites in Pune. Book your free growth strategy call today.
 
 Extracted public page content:
 - ./ContactClient
-- next/script
-- Growthik Media | Book a Free Strategy Call With Our Pune Experts
+- Contact Growthik Media | Book a Free Strategy Call
 - Connect with Growthik Media for SEO, Google Ads and high-performance websites in Pune. Book your free growth strategy call today.
 - contact digital marketing agency Pune, hire SEO agency Pune, Growthik Media contact, digital marketing consultation Pune, best digital marketing company Pune, SEO services contact Pune, Google Ads agency Pune, free digital marketing audit Pune
 - Growthik Media
@@ -529,7 +559,7 @@ Extracted public page content:
 - faq-schema
 - contact-page-schema
 
-## Page: Web Design & Digital Marketing Portfolio | Growthik Media - Pune
+## Page: Web Design & Marketing Portfolio | Growthik Media Pune
 
 URL: /portfolio
 Canonical URL: https://www.growthikmedia.com/portfolio/
@@ -537,17 +567,17 @@ Type: Public Page
 Source: app/(public)/portfolio/page.tsx
 
 Summary:
-See Growthik Media\
+See web design, SEO and digital marketing work by Growthik Media for businesses in Pune and across India, with case studies and campaign results.
 
 Key information:
-Title: Web Design & Digital Marketing Portfolio | Growthik Media - Pune
+Title: Web Design & Marketing Portfolio | Growthik Media Pune
 
-Description: See Growthik Media\
+Description: See web design, SEO and digital marketing work by Growthik Media for businesses in Pune and across India, with case studies and campaign results.
 
 Extracted public page content:
 - next/link
-- Web Design & Digital Marketing Portfolio | Growthik Media - Pune
-- See Growthik Media's portfolio of 30+ web design, SEO & digital marketing projects across Pune and India. Real results for real businesses. View our client work!
+- Web Design & Marketing Portfolio | Growthik Media Pune
+- See web design, SEO and digital marketing work by Growthik Media for businesses in Pune and across India, with case studies and campaign results.
 - digital marketing portfolio pune, web design portfolio pune, SEO case studies pune, Growthik Media projects, website development portfolio India, marketing agency work samples, web app portfolio pune, branding portfolio India
 - https://www.growthikmedia.com/portfolio/
 - max-video-preview
@@ -583,7 +613,7 @@ Extracted public page content:
 - mt-20 text-center
 - text-gray-600 dark:text-gray-400 text-lg mb-6
 - flex flex-col sm:flex-row gap-4 justify-center
-- /contact
+- /contact/
 - inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-xl hover:bg-red-700 transition-colors
 - /services
 - inline-block px-8 py-4 border-2 border-red-600 text-red-600 font-bold rounded-xl hover:bg-red-600 hover:text-white transition-colors
@@ -610,7 +640,7 @@ Extracted public page content:
 - lucide-react
 - Not Found | Growthik Media
 - https://www.growthikmedia.com/portfolio//
-- - Case Study | Growthik Media
+- Case Study | Growthik
 - | Growthik Media Portfolio
 - /portfolio
 - @context
@@ -716,40 +746,7 @@ Extracted public page content:
 - Conversion by The Numbers.
 - A selection of high-ROI paid media campaigns built securely over Facebook Meta, Google Ads and Native placements.
 - Audit My Ad Campaigns
-- /contact
-
-## Page: Branding Work | Creative Identity | Growthik Media
-
-URL: /portfolio/branding-work
-Canonical URL: https://www.growthikmedia.com/portfolio/branding-work/
-Type: Portfolio Page
-Source: app/(public)/portfolio/branding-work/page.tsx
-
-Summary:
-View creative branding campaigns and corporate identity designs for our international clients.
-
-Key information:
-Title: Branding Work | Creative Identity | Growthik Media
-
-Description: View creative branding campaigns and corporate identity designs for our international clients.
-
-Extracted public page content:
-- next/navigation
-- Branding Work | Creative Identity | Growthik Media
-- View creative branding campaigns and corporate identity designs for our international clients.
-- https://www.growthikmedia.com/portfolio/branding-work/
-- branding
-- /portfolio/branding-work/
-- Branding Work Portfolio | Growthik Media
-- Brand identity, creative and communications work delivered by Growthik Media for client brands.
-- Branding Work
-- Branding Projects
-- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative
-- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10
-- Identities That Stick.
-- We conceptualize minimal, impactful brand structures that convey trust instantaneously.
-- Inquire About Branding
-- /contact
+- /contact/
 
 ## Page: In-Depth Case Studies | Growthik Media
 
@@ -781,7 +778,7 @@ Extracted public page content:
 - See The Deep Method.
 - Read full architectural breakdowns and growth stories for our biggest projects in Real Estate, E-Commerce and Healthcare.
 - Discuss Complex Tech
-- /contact
+- /contact/
 
 ## Page: Holistic Digital Campaigns | Growthik Media
 
@@ -814,7 +811,7 @@ Extracted public page content:
 - 360 Growth Execution.
 - Looking beyond a single ad or website, our campaigns orchestrate search, social and web infrastructure directly together.
 - Let's Plan Your Growth
-- /contact
+- /contact/
 
 ## Page: Social Media Creatives & Ads | Growthik Media
 
@@ -846,7 +843,7 @@ Extracted public page content:
 - Scroll-Stopping Content.
 - A selection of high-impact visual campaigns built for Instagram, LinkedIn and Facebook.
 - Discuss Campaigns
-- /contact
+- /contact/
 
 ## Page: Website Development Projects | Growthik Media
 
@@ -878,7 +875,7 @@ Extracted public page content:
 - Digital Experiences Crafted for Growth.
 - We've built high-converting websites connecting businesses in Pune and Dubai with their ideal customers. From Real Estate to Logistics, our solutions scale.
 - Start Your Web Project
-- /contact
+- /contact/
 
 ## Page: Privacy Policy | ${CONTACT_INFO.companyName}
 
@@ -907,7 +904,7 @@ Extracted public page content:
 - text-(--text-secondary)
 - list-disc ml-6 text-(--text-secondary)
 
-## Page: Refund & Cancellation Policy | Growthik Media - SEO & Digital Marketing Agency Pune
+## Page: Refund & Cancellation Policy | Growthik Media
 
 URL: /refund-policy
 Canonical URL: https://www.growthikmedia.com/refund-policy/
@@ -915,17 +912,16 @@ Type: Policy Page
 Source: app/(public)/refund-policy/page.tsx
 
 Summary:
-Read the Refund and Cancellation Policy for Growthik Media. We provide transparent, results-driven SEO and digital marketing services in Pune, India. Learn about our local SEO and digital service refund terms.
+Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.
 
 Key information:
-Title: Refund & Cancellation Policy | Growthik Media - SEO & Digital Marketing Agency Pune
+Title: Refund & Cancellation Policy | Growthik Media
 
-Description: Read the Refund and Cancellation Policy for Growthik Media. We provide transparent, results-driven SEO and digital marketing services in Pune, India. Learn about our local SEO and digital service refund terms.
+Description: Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.
 
 Extracted public page content:
-- next/script
-- Refund & Cancellation Policy | Growthik Media - SEO & Digital Marketing Agency Pune
-- Read the Refund and Cancellation Policy for Growthik Media. We provide transparent, results-driven SEO and digital marketing services in Pune, India. Learn about our local SEO and digital service refund terms.
+- Refund & Cancellation Policy | Growthik Media
+- Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.
 - https://www.growthikmedia.com/refund-policy/
 - @context
 - https://schema.org
@@ -939,7 +935,7 @@ Extracted public page content:
 - Are Google Ads or PPC management fees refundable?
 - Management fees for Google Ads or Meta Ads campaigns are non-refundable. Ad spend paid directly to advertising platforms cannot be refunded by Growthik Media.
 - ProfessionalService
-- https://www.growthikmedia.com/logo.png
+- https://www.growthikmedia.com/brand/growthik-media-transparent-logo.png
 - https://www.growthikmedia.com/
 - telephone
 - PostalAddress
@@ -966,7 +962,7 @@ Extracted public page content:
 - space-y-4
 - text-xl font-semibold text-white
 
-## Page: Growthik Media | Honest Digital Marketing & SEO Services in Pune
+## Page: Digital Marketing & SEO Services in Pune | Growthik Media
 
 URL: /services
 Canonical URL: https://www.growthikmedia.com/services/
@@ -977,18 +973,17 @@ Summary:
 We help Pune
 
 Key information:
-Title: Growthik Media | Honest Digital Marketing & SEO Services in Pune
+Title: Digital Marketing & SEO Services in Pune | Growthik Media
 
 Description: We help Pune
 
 Extracted public page content:
 - next/link
-- next/script
 - next/image
 - next/dynamic
 - lucide-react
 - ./_components/FilterableServices
-- Growthik Media | Honest Digital Marketing & SEO Services in Pune
+- Digital Marketing & SEO Services in Pune | Growthik Media
 - We help Pune's ambitious brands grow with search strategies that work. High-performance SEO, predictable Google Ads and websites that turn traffic into revenue.
 - digital marketing services pune, seo company pune, google ads agency pune, website development pune, ecommerce development, performance marketing pune, social media marketing pune, branding agency pune, growthik media services
 - https://www.growthikmedia.com/services/
@@ -1062,6 +1057,7 @@ Extracted public page content:
 - Yes. We have playbooks for seed-stage startups, D2C brands and enterprise teams needing performance and governance.
 - bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans
 - What specialized digital services does Growthik Media provide?
+- Growthik Media provides a full suite of digital solutions including enterprise Next.js development, SEO (National & Local), Performance Marketing (Google/Meta Ads) and Branding services tailored for high-growth businesses.
 
 ## Page: [seoStrategy]
 
@@ -1079,6 +1075,7 @@ Title: [seoStrategy]
 Extracted public page content:
 - next/navigation
 - /services//
+- /og-image.png
 - Growthik Media
 - /services
 
@@ -1106,7 +1103,7 @@ Extracted public page content:
 - businesses looking for ongoing website care, fixes and performance support
 - Growthik Media maintains business websites with updates, backups, speed checks, content edits and technical SEO monitoring.
 - Maintenance protects rankings by keeping pages fast, secure, crawlable and aligned with current business offers.
-- This legacy URL is served directly because it appeared in the Search Console export.
+- Every maintenance plan starts with a review of your current site, so work goes to the issues that matter most.
 - Website Maintenance
 - /services/website-maintenance/
 - Website Development
@@ -1114,7 +1111,7 @@ Extracted public page content:
 - /contact/
 - /services
 
-## Page: Application Maintenance in Pune | Custom & SEO-Friendly Websites
+## Page: Application Maintenance Services in Pune | Growthik
 
 URL: /services/application-maintenance
 Canonical URL: https://www.growthikmedia.com/services/application-maintenance/
@@ -1125,16 +1122,15 @@ Summary:
 Professional application maintenance in Pune. Custom, SEO-optimized, and mobile-responsive website services for business growth. Get a free audit today!
 
 Key information:
-Title: Application Maintenance in Pune | Custom & SEO-Friendly Websites
+Title: Application Maintenance Services in Pune | Growthik
 
 Description: Professional application maintenance in Pune. Custom, SEO-optimized, and mobile-responsive website services for business growth. Get a free audit today!
 
 Extracted public page content:
 - next/link
-- next/script
 - next/image
 - lucide-react
-- Application Maintenance in Pune | Custom & SEO-Friendly Websites
+- Application Maintenance Services in Pune | Growthik
 - Professional application maintenance in Pune. Custom, SEO-optimized, and mobile-responsive website services for business growth. Get a free audit today!
 - Application Maintenance in Pune, SEO Company in Pune, Digital Marketing Agency in Pune, Custom Application Maintenance Pune
 - https://www.growthikmedia.com/services/application-maintenance/
@@ -1166,13 +1162,6 @@ Extracted public page content:
 - /services
 - Services
 - Application Maintenance Company Pune
-- Question
-- What is application maintenance?
-- Website design involves planning, creating and structuring websites for optimal user experience and functionality.
-- How long does it take to deliver results?
-- Typically 2-6 weeks depending on project complexity.
-- Is SEO included in application maintenance?
-- Yes. Our websites are SEO-optimized from the beginning.
 - bg-(--background) min-h-screen pt-10 overflow-hidden text-(--text-primary) font-sans
 - main-content
 - relative w-full pt-32 pb-40 flex flex-col items-center overflow-x-hidden min-h-[100vh] bg-(--background)
@@ -1195,7 +1184,7 @@ Extracted public page content:
 - M50,25 Q30,5 5,20 L10,15 M5,20 L15,22
 - relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary) bg-(--background)
 - rounded-full px-8 py-3.5 md:px-10 md:py-4 text-sm md:text-lg font-black text-white shadow-xl hover:shadow-(--color-primary)/30 transform hover:-translate-y-1 transition-all flex items-center gap-2 bg-(--color-primary)
-- /contact
+- /contact/
 - rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2
 - relative mt-24 md:mt-32 w-full max-w-6xl mx-auto z-10 flex justify-center px-4 md:px-12 pointer-events-none
 - absolute bottom-[-15%] xl:bottom-[-25%] left-1/2 -translate-x-1/2 w-[220%] max-w-[1600px] h-[400px] md:h-[600px] opacity-25 dark:opacity-15 -z-10
@@ -1210,6 +1199,14 @@ Extracted public page content:
 - w-2 md:w-3 h-2 md:h-3 rounded-full bg-red-500
 - w-2 md:w-3 h-2 md:h-3 rounded-full bg-yellow-500
 - w-2 md:w-3 h-2 md:h-3 rounded-full bg-green-500
+- text-[9px] md:text-sm font-mono font-medium md:font-bold w-[70%] bg-(--background) py-0.5 md:py-1 px-3 rounded text-center text-(--text-secondary) border border-(--border)
+- https://
+- flex-1 relative bg-black/50 overflow-hidden
+- https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80
+- Enterprise Website Dashboard Mockup
+- object-cover opacity-30 transform group-hover:scale-105 transition-transform duration-1000
+- (max-width: 768px) 100vw, 850px
+- absolute inset-0 bg-gradient-to-tr from-(--color-primary)/20 to-transparent
 
 ## Page: Brand Identity Design Agency in Pune | Growthik Media
 
@@ -1228,19 +1225,13 @@ Description: Professional brand identity design in Pune. Logo, colour palette, t
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - brand-identity
 - Brand Identity Design Agency in Pune | Growthik Media
 - Professional brand identity design in Pune. Logo, colour palette, typography & brand guidelines for startups and SMEs.
 - Brand Identity Design Agency in Pune
 - https://www.growthikmedia.com/services//
-- Logo Design
-- Colour Palette
-- Typography System
-- Brand Guidelines
-- Business Card Design
-- Stationery Kit
+- /og-image.png
 - Growthik Media
 - Brand Identity Design
 - making a memorable first impression in the Pune market
@@ -1255,16 +1246,14 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds data-driven revenue systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto" > Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /> </Link> </div> <div className="flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap"> <span className="flex items-center gap-2"> <CheckCircle2 className="w-4 h-4 text-green-500" /> Guaranteed ROI </span> <span className="flex items-center gap-2"> <CheckCircle2 className="w-4 h-4 text-green-500" /> Data-Driven Approach </span> </div> </div> </header> {/* CONTENT SECTION */} <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)"> Scale Your Revenue With Precision {service} </h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic marketing doesn
-- bg-(--surface) border-l-4 border-(--color-primary) p-6 rounded-r-xl shadow-sm
-- text-xl text-(--text-primary) font-bold
-- mt-2 text-(--text-secondary) font-medium
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
+- flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
+- flex items-center gap-2
+- w-4 h-4 text-green-500
 
-## Page: Brand Marketing & Communications Agency Pune | Growthik Media
+## Page: Brand Marketing & Communications in Pune | Growthik
 
 URL: /services/brand-marketing-communications
 Canonical URL: https://www.growthikmedia.com/services/brand-marketing-communications/
@@ -1275,25 +1264,19 @@ Summary:
 Strategic brand marketing and communications in Pune. Messaging frameworks, PR campaigns and brand voice development.
 
 Key information:
-Title: Brand Marketing & Communications Agency Pune | Growthik Media
+Title: Brand Marketing & Communications in Pune | Growthik
 
 Description: Strategic brand marketing and communications in Pune. Messaging frameworks, PR campaigns and brand voice development.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - brand-marketing-communications
-- Brand Marketing & Communications Agency Pune | Growthik Media
+- Brand Marketing & Communications in Pune | Growthik
 - Strategic brand marketing and communications in Pune. Messaging frameworks, PR campaigns and brand voice development.
 - Brand Marketing & Communications in Pune
 - https://www.growthikmedia.com/services//
-- Brand Messaging
-- Campaign Strategy
-- PR Communication
-- Brand Voice
-- Content Campaigns
-- Media Outreach
+- /og-image.png
 - Growthik Media
 - Brand Marketing
 - @context
@@ -1307,13 +1290,12 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds data-driven revenue systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic marketing doesn
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
+- Brand Marketing and Communications
 
-## Page: Brand Naming Agency in Pune | Creative Brand Names | Growthik Media
+## Page: Brand Naming Agency in Pune | Growthik Media
 
 URL: /services/brand-name
 Canonical URL: https://www.growthikmedia.com/services/brand-name/
@@ -1324,16 +1306,15 @@ Summary:
 Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.
 
 Key information:
-Title: Brand Naming Agency in Pune | Creative Brand Names | Growthik Media
+Title: Brand Naming Agency in Pune | Growthik Media
 
 Description: Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - brand-name
-- Brand Naming Agency in Pune | Creative Brand Names | Growthik Media
+- Brand Naming Agency in Pune | Growthik Media
 - Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.
 - Brand Naming Agency in Pune
 - https://www.growthikmedia.com/services//
@@ -1357,6 +1338,7 @@ Extracted public page content:
 - We filter names for trademark viability, domain availability and linguistic checks.
 - 4. Presentation & Selection
 - We present the top contenders with rationales, helping you choose the perfect fit.
+- /og-image.png
 - Growthik Media
 - Brand Naming
 - @context
@@ -1380,7 +1362,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) font-medium max-w-xl mb-10 leading-relaxed
 - text-(--color-primary)
 - flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto
-- /contact
+- /contact/
 - px-8 py-5 bg-(--color-primary) text-white font-black uppercase tracking-wider rounded-xl hover:bg-(--color-primary-light) hover:-translate-y-1 transition-all duration-300 shadow-[0_10px_40px_-10px_var(--color-primary)] flex items-center justify-center gap-3 w-full sm:w-auto group
 - w-5 h-5 group-hover:translate-x-1 transition-transform
 - flex -space-x-3 mt-4 sm:mt-0
@@ -1427,19 +1409,13 @@ Description: Expert brand strategy for Pune businesses. Positioning, competitive
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - brand-strategy
 - Brand Strategy Agency in Pune | Growthik Media
 - Expert brand strategy for Pune businesses. Positioning, competitive analysis, messaging framework and go-to-market planning.
 - Brand Strategy Agency in Pune
 - https://www.growthikmedia.com/services//
-- Brand Positioning
-- Messaging Framework
-- Competitive Analysis
-- Audience Research
-- Go-to-Market Plan
-- Brand Audit
+- /og-image.png
 - Growthik Media
 - Brand Strategy
 - @context
@@ -1453,11 +1429,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds brand strategies designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic strategies don
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Brand Consulting Agency in Pune | Growthik Media
 
@@ -1476,19 +1450,13 @@ Description: Expert branding consulting for Pune businesses. Brand audits, rebra
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - branding-consulting
 - Brand Consulting Agency in Pune | Growthik Media
 - Expert branding consulting for Pune businesses. Brand audits, rebranding strategy and actionable brand growth roadmaps.
 - Brand Consulting Agency in Pune
 - https://www.growthikmedia.com/services//
-- Brand Audit
-- Rebranding Strategy
-- Brand Roadmap
-- Competitor Benchmarking
-- Brand Health Check
-- Consulting Sessions
+- /og-image.png
 - Growthik Media
 - Branding Consulting
 - @context
@@ -1502,11 +1470,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds branding systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic consulting doesn
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Branding Design Agency in Pune | Growthik Media
 
@@ -1525,19 +1491,13 @@ Description: Complete branding design in Pune. Visual identity, brand collateral
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - branding-design
 - Branding Design Agency in Pune | Growthik Media
 - Complete branding design in Pune. Visual identity, brand collateral and design systems for modern businesses.
 - Branding Design Agency in Pune
 - https://www.growthikmedia.com/services//
-- Visual Identity
-- Brand Collateral
-- Design System
-- Marketing Materials
-- Brand Templates
-- Print & Digital Assets
+- /og-image.png
 - Growthik Media
 - Branding Design
 - @context
@@ -1551,11 +1511,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds branding designs specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic designs don
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Brochure Design Company in Pune | Growthik Media
 
@@ -1574,19 +1532,13 @@ Description: Professional brochure design in Pune. Company profiles, product bro
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - brochure-design
 - Brochure Design Company in Pune | Growthik Media
 - Professional brochure design in Pune. Company profiles, product brochures, flyers and all print collateral.
 - Brochure Design Company in Pune
 - https://www.growthikmedia.com/services//
-- Company Brochures
-- Product Catalogues
-- Flyers & Leaflets
-- Annual Reports
-- Event Brochures
-- Digital Brochures
+- /og-image.png
 - Growthik Media
 - Brochure Design
 - @context
@@ -1600,11 +1552,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds brochure designs specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic designs don
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Business Card Design Company Pune | Growthik Media
 
@@ -1623,11 +1573,11 @@ Description: Make a powerful first impression with the best business card design
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Business Card Design Company Pune | Growthik Media
 - Make a powerful first impression with the best business card design in Pune. Premium, professional visiting card designs that reflect your brand identity.
 - https://www.growthikmedia.com/services/business-card-design/
+- /og-image.png
 - /services/business-card-design/
 - Growthik Media
 - Business Card Design
@@ -1661,7 +1611,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium
 - px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2
 
-## Page: Content Marketing Agency in Pune | B2B Content Strategy | Growthik
+## Page: Content Marketing Agency in Pune | Growthik Media
 
 URL: /services/content-marketing
 Canonical URL: https://www.growthikmedia.com/services/content-marketing/
@@ -1669,20 +1619,19 @@ Type: Service Page
 Source: app/(public)/services/(digital-marketing)/content-marketing/page.tsx
 
 Summary:
-Strategic content marketing in Pune. We specialize in blog writing, whitepapers, LinkedIn thought leadership, and case studies for B2B & IT firms in Hinjewadi & Baner.
+Content marketing in Pune for B2B and IT firms: blog writing, whitepapers, LinkedIn content and case studies for teams in Hinjewadi and Baner.
 
 Key information:
-Title: Content Marketing Agency in Pune | B2B Content Strategy | Growthik
+Title: Content Marketing Agency in Pune | Growthik Media
 
-Description: Strategic content marketing in Pune. We specialize in blog writing, whitepapers, LinkedIn thought leadership, and case studies for B2B & IT firms in Hinjewadi & Baner.
+Description: Content marketing in Pune for B2B and IT firms: blog writing, whitepapers, LinkedIn content and case studies for teams in Hinjewadi and Baner.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - content-marketing
-- Content Marketing Agency in Pune | B2B Content Strategy | Growthik
-- Strategic content marketing in Pune. We specialize in blog writing, whitepapers, LinkedIn thought leadership, and case studies for B2B & IT firms in Hinjewadi & Baner.
+- Content Marketing Agency in Pune | Growthik Media
+- Content marketing in Pune for B2B and IT firms: blog writing, whitepapers, LinkedIn content and case studies for teams in Hinjewadi and Baner.
 - Content Marketing Agency in Pune
 - https://www.growthikmedia.com/services//
 - B2B Blog Strategy
@@ -1711,7 +1660,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - tel:+918055754054
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
@@ -1740,67 +1689,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) mb-8 font-medium
 - inline-flex items-center gap-3 px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:scale-105 transition-all shadow-2xl uppercase tracking-tighter
 
-## Page: Digital Marketing Services in Pune | Growthik Media
-
-URL: /services/digital-marketing
-Canonical URL: https://www.growthikmedia.com/services/digital-marketing/
-Type: Service Page
-Source: app/(public)/services/(digital-marketing)/digital-marketing/page.tsx
-
-Summary:
-Digital marketing services in Pune: SEO, Google Ads, social and content. Growthik Media scopes the plan on a free strategy call.
-
-Key information:
-Title: Digital Marketing Services in Pune | Growthik Media
-
-Description: Digital marketing services in Pune: SEO, Google Ads, social and content. Growthik Media scopes the plan on a free strategy call.
-
-Extracted public page content:
-- next/link
-- next/script
-- lucide-react
-- digital-marketing
-- Digital Marketing Services in Pune | Growthik Media
-- Digital marketing services in Pune: SEO, Google Ads, social and content. Growthik Media scopes the plan on a free strategy call.
-- Digital Marketing Services in Pune
-- https://www.growthikmedia.com/services//
-- SEO Services
-- Google Ads
-- Social Media
-- Content Marketing
-- Email Marketing
-- Data Analytics
-- Growthik Media
-- Digital Marketing
-- @context
-- https://schema.org
-- /#localbusiness
-- bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans
-- relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)
-- absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none
-- relative z-10 max-w-5xl mx-auto
-- inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase
-- text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
-- text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
-- text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- text-(--color-primary) underline underline-offset-4
-- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
-- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
-- px-6 lg:px-12 py-20 bg-(--background)
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center
-- text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)
-- w-16 h-1.5 bg-(--color-primary) mb-8
-- text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed
-- t work. As a specialist operating in this sector, we
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
-- Digital Marketing Pune: Expert FAQs
-- Clear answers to help you navigate digital growth in the Pune market.
-
-## Page: eCommerce Website Development Agency in Pune | Growthik Media
+## Page: eCommerce Development Agency in Pune | Growthik Media
 
 URL: /services/ecommerce-development
 Canonical URL: https://www.growthikmedia.com/services/ecommerce-development/
@@ -1811,16 +1700,15 @@ Summary:
 Professional eCommerce development in Pune. Scaling online stores with Razorpay, inventory management and high-converting UX.
 
 Key information:
-Title: eCommerce Website Development Agency in Pune | Growthik Media
+Title: eCommerce Development Agency in Pune | Growthik Media
 
 Description: Professional eCommerce development in Pune. Scaling online stores with Razorpay, inventory management and high-converting UX.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - ecommerce-development
-- eCommerce Website Development Agency in Pune | Growthik Media
+- eCommerce Development Agency in Pune | Growthik Media
 - Professional eCommerce development in Pune. Scaling online stores with Razorpay, inventory management and high-converting UX.
 - eCommerce Development Agency in Pune
 - https://www.growthikmedia.com/services//
@@ -1830,6 +1718,7 @@ Extracted public page content:
 - Product SEO
 - Mobile Commerce
 - Abandoned Cart Recovery
+- /og-image.png
 - Growthik Media
 - eCommerce Development
 - @context
@@ -1843,7 +1732,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds high-converting eCommerce systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic stores don
+- s why Growthik Media builds high-converting eCommerce systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic stores don
 - grid grid-cols-1 sm:grid-cols-2 gap-6
 - bg-(--surface) p-6 rounded-2xl border border-(--border)
 - w-10 h-10 text-(--color-primary) mb-4
@@ -1868,7 +1757,6 @@ Description: Scale your online store with professional e-commerce development in
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - ecommerce-website-development
 - E-commerce Website Development in Pune | Growthik Media
@@ -1901,7 +1789,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - tel:+918055754054
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
@@ -1947,21 +1835,15 @@ Description: LMS and educational website development in Pune. E-learning platfor
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Educational Website Development in Pune | Growthik Media
 - LMS and educational website development in Pune. E-learning platforms for schools, colleges and coaching institutes.
 - https://www.growthikmedia.com/services/educational-website-development/
+- /og-image.png
 - /services/educational-website-development/
 - Growthik Media
 - Educational Website Development
 - Educational Website Development in Pune
-- LMS Portals
-- Student Dashboards
-- Course Cataloging
-- Online Exams
-- Video Integration
-- Payment Gateways
 - schema-educational-development
 - @context
 - https://schema.org
@@ -1974,23 +1856,12 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
 - flex items-center gap-2
 - w-4 h-4 text-green-500
-- px-6 lg:px-12 py-20 bg-(--background)
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center
-- text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)
-- w-16 h-1.5 bg-(--color-primary) mb-8
-- text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed
-- bg-(--surface) border-l-4 border-(--color-primary) p-6 rounded-r-xl shadow-sm
-- text-xl text-(--text-primary) font-bold
-- mt-2 text-(--text-secondary) font-medium
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- educational-website-development
 
 ## Page: Email Marketing Agency in Pune | Growthik Media
 
@@ -2009,11 +1880,11 @@ Description: High-ROI email marketing campaigns for Pune businesses. Newsletters
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Email Marketing Agency in Pune | Growthik Media
 - High-ROI email marketing campaigns for Pune businesses. Newsletters, drip sequences, automation and list management.
 - https://www.growthikmedia.com/services/email-marketing/
+- /og-image.png
 - /services/email-marketing/
 - Growthik Media
 - Email Marketing
@@ -2036,7 +1907,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
 - flex items-center gap-2
@@ -2073,11 +1944,11 @@ Description: Scale your brand with the top influencer management agency in Pune.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Influencer Management Agency Pune | Growthik Media
 - Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.
 - https://www.growthikmedia.com/services/influencer-management/
+- /og-image.png
 - /services/influencer-management/
 - Growthik Media
 - Influencer Management
@@ -2108,7 +1979,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium
 - px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2
 
-## Page: Lead Generation Agency in Pune | Predictable Revenue Systems | Growthik
+## Page: Lead Generation Agency in Pune | Growthik Media
 
 URL: /services/lead-generation
 Canonical URL: https://www.growthikmedia.com/services/lead-generation/
@@ -2119,16 +1990,15 @@ Summary:
 Lead generation agency in Pune. We build B2B and B2C lead systems using Google Ads, Meta Ads and LinkedIn for startups in Baner and Hinjewadi.
 
 Key information:
-Title: Lead Generation Agency in Pune | Predictable Revenue Systems | Growthik
+Title: Lead Generation Agency in Pune | Growthik Media
 
 Description: Lead generation agency in Pune. We build B2B and B2C lead systems using Google Ads, Meta Ads and LinkedIn for startups in Baner and Hinjewadi.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - lead-generation
-- Lead Generation Agency in Pune | Predictable Revenue Systems | Growthik
+- Lead Generation Agency in Pune | Growthik Media
 - Lead generation agency in Pune. We build B2B and B2C lead systems using Google Ads, Meta Ads and LinkedIn for startups in Baner and Hinjewadi.
 - Lead Generation Agency in Pune
 - https://www.growthikmedia.com/services//
@@ -2161,7 +2031,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-orange-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - tel:+918055754054
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
@@ -2212,11 +2082,11 @@ Description: Establish corporate authority with professional letterhead design i
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Professional Letterhead Design Pune | Growthik Media
 - Establish corporate authority with professional letterhead design in Pune. Custom corporate stationery and digital letterhead templates for your brand.
 - https://www.growthikmedia.com/services/letterhead-design/
+- /og-image.png
 - /services/letterhead-design/
 - Growthik Media
 - Letterhead Design
@@ -2267,7 +2137,6 @@ Description: Local SEO agency in Pune. We help businesses rank in local search a
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - local-seo
 - Local SEO Agency in Pune | Google Maps SEO | Growthik
@@ -2302,7 +2171,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - tel:+918055754054
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
@@ -2358,19 +2227,13 @@ Description: Creative logo design agency in Pune. Unique, memorable logos for st
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - logo-design
 - Logo Design Agency in Pune | Growthik Media
 - Creative logo design agency in Pune. Unique, memorable logos for startups, SMEs and enterprises. Multiple revisions included.
 - Logo Design Agency in Pune
 - https://www.growthikmedia.com/services//
-- Custom Logo Design
-- Multiple Concepts
-- Unlimited Revisions
-- All File Formats
-- Brand Guidelines
-- Social Media Kit
+- /og-image.png
 - Growthik Media
 - Logo Design
 - @context
@@ -2384,11 +2247,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds logos specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic logos don
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Expert Media Planning and Buying Pune | Growthik Media
 
@@ -2407,11 +2268,11 @@ Description: Maximize your ad spend with expert media planning and buying in Pun
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Expert Media Planning and Buying Pune | Growthik Media
 - Maximize your ad spend with expert media planning and buying in Pune. Our data-driven digital media strategy ensures your brand reaches the right audience.
 - https://www.growthikmedia.com/services/media-planning-buying/
+- /og-image.png
 - /services/media-planning-buying/
 - Growthik Media
 - Media Planning & Buying
@@ -2442,7 +2303,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium
 - px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2
 
-## Page: Meta Ads Agency in Pune | Instagram & Facebook Ads | Growthik
+## Page: Meta Ads Agency in Pune | Facebook & Instagram Ads
 
 URL: /services/meta-ads
 Canonical URL: https://www.growthikmedia.com/services/meta-ads/
@@ -2453,16 +2314,15 @@ Summary:
 ROI-driven Meta Ads (Facebook & Instagram) management in Pune. Custom creative strategies and data-led scaling for brands in Baner, Hinjewadi & Wakad.
 
 Key information:
-Title: Meta Ads Agency in Pune | Instagram & Facebook Ads | Growthik
+Title: Meta Ads Agency in Pune | Facebook & Instagram Ads
 
 Description: ROI-driven Meta Ads (Facebook & Instagram) management in Pune. Custom creative strategies and data-led scaling for brands in Baner, Hinjewadi & Wakad.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - meta-ads
-- Meta Ads Agency in Pune | Instagram & Facebook Ads | Growthik
+- Meta Ads Agency in Pune | Facebook & Instagram Ads
 - ROI-driven Meta Ads (Facebook & Instagram) management in Pune. Custom creative strategies and data-led scaling for brands in Baner, Hinjewadi & Wakad.
 - Meta Ads Agency in Pune
 - https://www.growthikmedia.com/services//
@@ -2496,7 +2356,7 @@ Extracted public page content:
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
-- /contact
+- /contact/
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
 - px-6 lg:px-12 py-20 bg-(--background)
 - max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center
@@ -2547,7 +2407,6 @@ Description: Top mobile app development in Pune. iOS and Android app development
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - mobile-app-development
 - Mobile App Development Company in Pune | Growthik Media
@@ -2560,6 +2419,7 @@ Extracted public page content:
 - Flutter Apps
 - App Store Optimization
 - Backend Integration
+- /og-image.png
 - Growthik Media
 - Mobile App Development
 - @context
@@ -2573,7 +2433,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds high-performance mobile apps designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Business With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic apps don
+- s why Growthik Media builds high-performance mobile apps designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Business With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic apps don
 - grid grid-cols-1 sm:grid-cols-2 gap-6
 - bg-(--surface) p-6 rounded-2xl border border-(--border)
 - w-10 h-10 text-(--color-primary) mb-4
@@ -2598,11 +2458,11 @@ Description: Data-driven performance marketing for Pune businesses. Result-orien
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Performance Marketing Agency in Pune | Growthik Media
 - Data-driven performance marketing for Pune businesses. Result-oriented campaigns for ROAS, CPA and revenue growth.
 - https://www.growthikmedia.com/services/performance-marketing/
+- /og-image.png
 - /services/performance-marketing/
 - Growthik Media
 - Performance Marketing
@@ -2628,7 +2488,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
 - flex items-center gap-2
@@ -2672,11 +2532,11 @@ Description: Win elections with the top political digital marketing agency in Pu
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Political Digital Marketing Pune | Growthik Media
 - Win elections with the top political digital marketing agency in Pune. Professional social media management, sentiment analysis and voter outreach strategies.
 - https://www.growthikmedia.com/services/political-digital-marketing/
+- /og-image.png
 - /services/political-digital-marketing/
 - Growthik Media
 - Political Digital Marketing
@@ -2707,7 +2567,7 @@ Extracted public page content:
 - text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium
 - px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2
 
-## Page: Google Ads Agency in Pune | High ROI PPC Management | Growthik
+## Page: Google Ads & PPC Agency in Pune | Growthik Media
 
 URL: /services/ppc-google-ads
 Canonical URL: https://www.growthikmedia.com/services/ppc-google-ads/
@@ -2718,16 +2578,15 @@ Summary:
 Google Ads agency in Pune. We manage search and Performance Max campaigns to improve lead quality for Pune businesses in Baner, Hinjewadi and Kharadi.
 
 Key information:
-Title: Google Ads Agency in Pune | High ROI PPC Management | Growthik
+Title: Google Ads & PPC Agency in Pune | Growthik Media
 
 Description: Google Ads agency in Pune. We manage search and Performance Max campaigns to improve lead quality for Pune businesses in Baner, Hinjewadi and Kharadi.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - ppc-google-ads
-- Google Ads Agency in Pune | High ROI PPC Management | Growthik
+- Google Ads & PPC Agency in Pune | Growthik Media
 - Google Ads agency in Pune. We manage search and Performance Max campaigns to improve lead quality for Pune businesses in Baner, Hinjewadi and Kharadi.
 - Google Ads Agency in Pune
 - https://www.growthikmedia.com/services//
@@ -2820,21 +2679,15 @@ Description: Capture high-intent leads with specialized real estate website deve
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Real Estate Website Development in Pune | Growthik Media
 - Capture high-intent leads with specialized real estate website development in Pune. CRM integration, MLS mapping and virtual tours.
 - https://www.growthikmedia.com/services/real-estate-website-development/
+- /og-image.png
 - /services/real-estate-website-development/
 - Growthik Media
 - Real Estate Website Development
 - Real Estate Website Development in Pune
-- Lead Capture Forms
-- Property Listings
-- Interactive Maps
-- CRM Portals
-- Admin Sales Tool
-- Responsive UX
 - schema-real-estate-development
 - @context
 - https://schema.org
@@ -2847,25 +2700,14 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
 - flex items-center gap-2
 - w-4 h-4 text-green-500
-- px-6 lg:px-12 py-20 bg-(--background)
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center
-- text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)
-- w-16 h-1.5 bg-(--color-primary) mb-8
-- text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed
-- bg-(--surface) border-l-4 border-(--color-primary) p-6 rounded-r-xl shadow-sm
-- text-xl text-(--text-primary) font-bold
-- mt-2 text-(--text-secondary) font-medium
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- real-estate-website-development
 
-## Page: SEO Company in Pune for Sustainable Organic Growth | Growthik Media
+## Page: SEO Company in Pune for Organic Growth | Growthik
 
 URL: /services/seo
 Canonical URL: https://www.growthikmedia.com/services/seo/
@@ -2876,16 +2718,15 @@ Summary:
 SEO services in Pune by Growthik Media: technical SEO, local SEO, content strategy, ecommerce SEO, SaaS/B2B SEO, audits and ROI measurement.
 
 Key information:
-Title: SEO Company in Pune for Sustainable Organic Growth | Growthik Media
+Title: SEO Company in Pune for Organic Growth | Growthik
 
 Description: SEO services in Pune by Growthik Media: technical SEO, local SEO, content strategy, ecommerce SEO, SaaS/B2B SEO, audits and ROI measurement.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - /services/seo/
-- SEO Company in Pune for Sustainable Organic Growth | Growthik Media
+- SEO Company in Pune for Organic Growth | Growthik
 - SEO services in Pune by Growthik Media: technical SEO, local SEO, content strategy, ecommerce SEO, SaaS/B2B SEO, audits and ROI measurement.
 - Technical SEO
 - Crawling, indexing, rendering, status codes, canonicals, redirects, XML sitemaps, robots.txt, JavaScript SEO, structured data, Core Web Vitals and URL architecture.
@@ -2961,6 +2802,7 @@ Extracted public page content:
 - /services/website-development/
 - Lead Generation
 - /services/lead-generation/
+- Content Marketing
 
 ## Page: Bulk SMS Marketing Services in Pune | Growthik Media
 
@@ -2970,20 +2812,20 @@ Type: Service Page
 Source: app/(public)/services/(digital-marketing)/sms-marketing/page.tsx
 
 Summary:
-Scale your business with the best bulk SMS marketing services in Pune. Growthik Media delivers high-ROI promotional and transactional SMS campaigns that convert.
+Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.
 
 Key information:
 Title: Bulk SMS Marketing Services in Pune | Growthik Media
 
-Description: Scale your business with the best bulk SMS marketing services in Pune. Growthik Media delivers high-ROI promotional and transactional SMS campaigns that convert.
+Description: Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Bulk SMS Marketing Services in Pune | Growthik Media
-- Scale your business with the best bulk SMS marketing services in Pune. Growthik Media delivers high-ROI promotional and transactional SMS campaigns that convert.
+- Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.
 - https://www.growthikmedia.com/services/sms-marketing/
+- /og-image.png
 - /services/sms-marketing/
 - Growthik Media
 - SMS Marketing
@@ -3031,7 +2873,6 @@ Description: Leading social media marketing in Pune. Instagram, LinkedIn & Faceb
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - social-media-marketing
 - Social Media Marketing Agency in Pune | Growthik Media
@@ -3044,6 +2885,7 @@ Extracted public page content:
 - Community Growth
 - Influencer Collaborations
 - Viral Content Creation
+- /og-image.png
 - Growthik Media
 - Social Media Marketing
 - @context
@@ -3059,7 +2901,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
 - px-6 lg:px-12 py-20 bg-(--background)
@@ -3100,11 +2942,11 @@ Description: Boost your reach with social media promotions in Pune. Targeted ad 
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - Social Media Promotions Agency in Pune | Growthik Media
 - Boost your reach with social media promotions in Pune. Targeted ad campaigns and viral marketing for businesses of all sizes.
 - https://www.growthikmedia.com/services/social-media-promotions/
+- /og-image.png
 - /services/social-media-promotions/
 - Growthik Media
 - Social Media Promotions
@@ -3127,7 +2969,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap
 - flex items-center gap-2
@@ -3164,7 +3006,6 @@ Description: Expert custom software development in Pune. Scalable web applicatio
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - software-development
 - Custom Software Development Company in Pune | Growthik Media
@@ -3177,6 +3018,7 @@ Extracted public page content:
 - API Integrations
 - Cloud Solutions
 - Tech Consultation
+- /og-image.png
 - Growthik Media
 - Software Development
 - @context
@@ -3190,7 +3032,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds custom software systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic software doesn
+- s why Growthik Media builds custom software systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic software doesn
 - grid grid-cols-1 sm:grid-cols-2 gap-6
 - bg-(--surface) p-6 rounded-2xl border border-(--border)
 - w-10 h-10 text-(--color-primary) mb-4
@@ -3215,19 +3057,13 @@ Description: Professional video production in Pune. Brand films, product videos,
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - video-production
 - Video Production Agency in Pune | Growthik Media
 - Professional video production in Pune. Brand films, product videos, social media reels and explainer videos.
 - Video Production Agency in Pune
 - https://www.growthikmedia.com/services//
-- Brand Films
-- Product Videos
-- Social Media Reels
-- Explainer Videos
-- Corporate Videos
-- YouTube Content
+- /og-image.png
 - Growthik Media
 - Video Production
 - @context
@@ -3241,11 +3077,9 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds video production systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic videos don
-- grid grid-cols-1 sm:grid-cols-2 gap-6
-- bg-(--surface) p-6 rounded-2xl border border-(--border)
-- w-10 h-10 text-(--color-primary) mb-4
-- font-bold text-lg mb-2 text-(--text-primary)
+- flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
+- /contact/
+- px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 
 ## Page: Custom Web App Development in Pune | Growthik Media
 
@@ -3264,7 +3098,6 @@ Description: Web application company in Pune. We build custom, SEO-optimized and
 
 Extracted public page content:
 - next/link
-- next/script
 - next/image
 - lucide-react
 - Custom Web App Development in Pune | Growthik Media
@@ -3322,7 +3155,7 @@ Extracted public page content:
 - M50,25 Q30,5 5,20 L10,15 M5,20 L15,22
 - relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary) bg-(--background)
 - rounded-full px-8 py-3.5 md:px-10 md:py-4 text-sm md:text-lg font-black text-white shadow-xl hover:shadow-(--color-primary)/30 transform hover:-translate-y-1 transition-all flex items-center gap-2 bg-(--color-primary)
-- /contact
+- /contact/
 - rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2
 - relative mt-24 md:mt-32 w-full max-w-6xl mx-auto z-10 flex justify-center px-4 md:px-12 pointer-events-none
 - absolute bottom-[-15%] xl:bottom-[-25%] left-1/2 -translate-x-1/2 w-[220%] max-w-[1600px] h-[400px] md:h-[600px] opacity-25 dark:opacity-15 -z-10
@@ -3343,8 +3176,9 @@ Extracted public page content:
 - https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80
 - Enterprise Website Dashboard Mockup
 - object-cover opacity-30 transform group-hover:scale-105 transition-transform duration-1000
+- (max-width: 768px) 100vw, 850px
 
-## Page: Website Design Company in Pune | Growthik Media
+## Page: Website Design Services in Pune | Growthik Media
 
 URL: /services/website-design
 Canonical URL: https://www.growthikmedia.com/services/website-design/
@@ -3355,16 +3189,15 @@ Summary:
 Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.
 
 Key information:
-Title: Website Design Company in Pune | Growthik Media
+Title: Website Design Services in Pune | Growthik Media
 
 Description: Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - website-design
-- Website Design Company in Pune | Growthik Media
+- Website Design Services in Pune | Growthik Media
 - Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.
 - Website Design Company in Pune
 - https://www.growthikmedia.com/services//
@@ -3374,6 +3207,7 @@ Extracted public page content:
 - Custom Graphics
 - Interactive Elements
 - Brand Alignment
+- /og-image.png
 - Growthik Media
 - Website Design
 - @context
@@ -3387,7 +3221,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds website designs specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic designs don
+- s why Growthik Media builds website designs specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic designs don
 - grid grid-cols-1 sm:grid-cols-2 gap-6
 - bg-(--surface) p-6 rounded-2xl border border-(--border)
 - w-10 h-10 text-(--color-primary) mb-4
@@ -3403,20 +3237,19 @@ Type: Service Page
 Source: app/(public)/services/(technology-services)/website-design-company-pune/page.tsx
 
 Summary:
-Looking for a professional website design company in Pune? We provide custom, SEO-optimized, mobile-responsive website development services for businesses. Call Now!
+Website design company in Pune for custom, mobile-friendly and SEO-ready business websites. Talk to Growthik Media about your project.
 
 Key information:
 Title: Website Design Company in Pune | Growthik Media
 
-Description: Looking for a professional website design company in Pune? We provide custom, SEO-optimized, mobile-responsive website development services for businesses. Call Now!
+Description: Website design company in Pune for custom, mobile-friendly and SEO-ready business websites. Talk to Growthik Media about your project.
 
 Extracted public page content:
 - next/link
-- next/script
 - next/image
 - lucide-react
 - Website Design Company in Pune | Growthik Media
-- Looking for a professional website design company in Pune? We provide custom, SEO-optimized, mobile-responsive website development services for businesses. Call Now!
+- Website design company in Pune for custom, mobile-friendly and SEO-ready business websites. Talk to Growthik Media about your project.
 - Website Design Company in Pune, SEO Company in Pune, Digital Marketing Agency in Pune, Custom Website Development Pune
 - https://www.growthikmedia.com/services/website-design-company-pune/
 - Website Design Company in Pune | Custom & SEO-Friendly Websites
@@ -3473,7 +3306,7 @@ Extracted public page content:
 - M50,25 Q30,5 5,20 L10,15 M5,20 L15,22
 - relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary) bg-(--background)
 - rounded-full px-8 py-3.5 md:px-10 md:py-4 text-sm md:text-lg font-black text-white shadow-xl hover:shadow-(--color-primary)/30 transform hover:-translate-y-1 transition-all flex items-center gap-2 bg-(--color-primary)
-- /contact
+- /contact/
 - rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2
 - relative mt-24 md:mt-32 w-full max-w-6xl mx-auto z-10 flex justify-center px-4 md:px-12 pointer-events-none
 - absolute bottom-[-15%] xl:bottom-[-25%] left-1/2 -translate-x-1/2 w-[220%] max-w-[1600px] h-[400px] md:h-[600px] opacity-25 dark:opacity-15 -z-10
@@ -3491,8 +3324,9 @@ Extracted public page content:
 - text-[9px] md:text-sm font-mono font-medium md:font-bold w-[70%] bg-(--background) py-0.5 md:py-1 px-3 rounded text-center text-(--text-secondary) border border-(--border)
 - https://
 - flex-1 relative bg-black/50 overflow-hidden
+- https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80
 
-## Page: Website Development Company in Pune | Next.js Experts | Growthik
+## Page: Website Development Company in Pune | Growthik Media
 
 URL: /services/website-development
 Canonical URL: https://www.growthikmedia.com/services/website-development/
@@ -3503,16 +3337,15 @@ Summary:
 Website development company in Pune. We build high-performance, SEO-optimized Next.js websites for startups and enterprises in Hinjewadi, Baner and Magarpatta.
 
 Key information:
-Title: Website Development Company in Pune | Next.js Experts | Growthik
+Title: Website Development Company in Pune | Growthik Media
 
 Description: Website development company in Pune. We build high-performance, SEO-optimized Next.js websites for startups and enterprises in Hinjewadi, Baner and Magarpatta.
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - website-development
-- Website Development Company in Pune | Next.js Experts | Growthik
+- Website Development Company in Pune | Growthik Media
 - Website development company in Pune. We build high-performance, SEO-optimized Next.js websites for startups and enterprises in Hinjewadi, Baner and Magarpatta.
 - Website Development Company in Pune
 - https://www.growthikmedia.com/services//
@@ -3542,7 +3375,7 @@ Extracted public page content:
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4 mb-12
-- /contact
+- /contact/
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto
 - tel:+918055754054
 - px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto
@@ -3613,10 +3446,20 @@ Extracted public page content:
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto transform hover:-translate-y-1
-- /contact
+- /contact/
 - px-8 py-4 bg-(--surface) text-(--text-primary) font-bold rounded-xl border border-(--border) hover:border-(--color-primary) transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto
+- @context
+- https://schema.org
+- Full-Stack Development
+- /#localbusiness
 - px-6 lg:px-12 py-20 bg-(--background)
 - max-w-7xl mx-auto
+- text-3xl md:text-4xl font-black mb-6 text-(--text-primary)
+- text-lg text-(--text-secondary) font-medium leading-relaxed max-w-3xl mb-10
+- grid grid-cols-1 md:grid-cols-2 gap-6
+- p-6 bg-(--surface) border border-(--border) rounded-2xl
+- font-bold text-lg mb-2 text-(--text-primary)
+- text-(--text-secondary) font-medium leading-relaxed
 - text-center mb-16
 - text-3xl md:text-4xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 - w-20 h-1.5 bg-(--color-primary) mx-auto mb-6
@@ -3666,16 +3509,6 @@ Extracted public page content:
 - w-3 h-3 rounded-full bg-red-400
 - w-3 h-3 rounded-full bg-amber-400
 - w-3 h-3 rounded-full bg-green-400
-- bg-(--surface) text-xs px-4 py-2 rounded-full font-mono text-(--text-secondary) w-full text-center flex items-center justify-center font-bold truncate
-- w-3 h-3 mr-2 hidden sm:block
-- space-y-4
-- h-8 bg-(--surface) rounded-md w-3/4
-- h-4 bg-(--surface) opacity-70 rounded-md w-full
-- h-4 bg-(--surface) opacity-70 rounded-md w-5/6
-- grid grid-cols-2 gap-4 pt-4
-- h-28 bg-(--surface) border border-(--border) rounded-xl
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start
-- text-3xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 
 ## Page: Next.js Development Services in Pune | Growthik Media
 
@@ -3710,10 +3543,20 @@ Extracted public page content:
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto transform hover:-translate-y-1
-- /contact
+- /contact/
 - px-8 py-4 bg-(--surface) text-(--text-primary) font-bold rounded-xl border border-(--border) hover:border-(--color-primary) transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto
+- @context
+- https://schema.org
+- Next.js Development
+- /#localbusiness
 - px-6 lg:px-12 py-20 bg-(--background)
 - max-w-7xl mx-auto
+- text-3xl md:text-4xl font-black mb-6 text-(--text-primary)
+- text-lg text-(--text-secondary) font-medium leading-relaxed max-w-3xl mb-10
+- grid grid-cols-1 md:grid-cols-2 gap-6
+- p-6 bg-(--surface) border border-(--border) rounded-2xl
+- font-bold text-lg mb-2 text-(--text-primary)
+- text-(--text-secondary) font-medium leading-relaxed
 - text-center mb-16
 - text-3xl md:text-4xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 - w-20 h-1.5 bg-(--color-primary) mx-auto mb-6
@@ -3763,16 +3606,6 @@ Extracted public page content:
 - w-3 h-3 rounded-full bg-red-400
 - w-3 h-3 rounded-full bg-amber-400
 - w-3 h-3 rounded-full bg-green-400
-- bg-(--surface) text-xs px-4 py-2 rounded-full font-mono text-(--text-secondary) w-full text-center flex items-center justify-center font-bold truncate
-- w-3 h-3 mr-2 hidden sm:block
-- space-y-4
-- h-8 bg-(--surface) rounded-md w-3/4
-- h-4 bg-(--surface) opacity-70 rounded-md w-full
-- h-4 bg-(--surface) opacity-70 rounded-md w-5/6
-- grid grid-cols-2 gap-4 pt-4
-- h-28 bg-(--surface) border border-(--border) rounded-xl
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start
-- text-3xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 
 ## Page: React Development Services in Pune | Growthik Media
 
@@ -3807,10 +3640,20 @@ Extracted public page content:
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
 - flex flex-col sm:flex-row items-center justify-center gap-4
 - px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto transform hover:-translate-y-1
-- /contact
+- /contact/
 - px-8 py-4 bg-(--surface) text-(--text-primary) font-bold rounded-xl border border-(--border) hover:border-(--color-primary) transition-all duration-300 flex items-center justify-center gap-2 w-full sm:w-auto
+- @context
+- https://schema.org
+- React Development
+- /#localbusiness
 - px-6 lg:px-12 py-20 bg-(--background)
 - max-w-7xl mx-auto
+- text-3xl md:text-4xl font-black mb-6 text-(--text-primary)
+- text-lg text-(--text-secondary) font-medium leading-relaxed max-w-3xl mb-10
+- grid grid-cols-1 md:grid-cols-2 gap-6
+- p-6 bg-(--surface) border border-(--border) rounded-2xl
+- font-bold text-lg mb-2 text-(--text-primary)
+- text-(--text-secondary) font-medium leading-relaxed
 - text-center mb-16
 - text-3xl md:text-4xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 - w-20 h-1.5 bg-(--color-primary) mx-auto mb-6
@@ -3860,16 +3703,6 @@ Extracted public page content:
 - w-3 h-3 rounded-full bg-red-400
 - w-3 h-3 rounded-full bg-amber-400
 - w-3 h-3 rounded-full bg-green-400
-- bg-(--surface) text-xs px-4 py-2 rounded-full font-mono text-(--text-secondary) w-full text-center flex items-center justify-center font-bold truncate
-- w-3 h-3 mr-2 hidden sm:block
-- space-y-4
-- h-8 bg-(--surface) rounded-md w-3/4
-- h-4 bg-(--surface) opacity-70 rounded-md w-full
-- h-4 bg-(--surface) opacity-70 rounded-md w-5/6
-- grid grid-cols-2 gap-4 pt-4
-- h-28 bg-(--surface) border border-(--border) rounded-xl
-- max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start
-- text-3xl font-black mb-4 uppercase tracking-tight text-(--text-primary)
 
 ## Page: Website Maintenance Services Pune | Growthik Media
 
@@ -3888,7 +3721,6 @@ Description: Reliable website maintenance company in Pune. We provide custom, SE
 
 Extracted public page content:
 - next/link
-- next/script
 - next/image
 - lucide-react
 - Website Maintenance Services Pune | Growthik Media
@@ -3924,13 +3756,6 @@ Extracted public page content:
 - /services
 - Services
 - Website Maintenance Company Pune
-- Question
-- What is website maintenance?
-- Website design involves planning, creating and structuring websites for optimal user experience and functionality.
-- How long does it take to deliver results?
-- Typically 2-6 weeks depending on project complexity.
-- Is SEO included in website maintenance?
-- Yes. Our websites are SEO-optimized from the beginning.
 - bg-(--background) min-h-screen pt-10 overflow-hidden text-(--text-primary) font-sans
 - main-content
 - relative w-full pt-32 pb-40 flex flex-col items-center overflow-x-hidden min-h-[100vh] bg-(--background)
@@ -3953,7 +3778,7 @@ Extracted public page content:
 - M50,25 Q30,5 5,20 L10,15 M5,20 L15,22
 - relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary) bg-(--background)
 - rounded-full px-8 py-3.5 md:px-10 md:py-4 text-sm md:text-lg font-black text-white shadow-xl hover:shadow-(--color-primary)/30 transform hover:-translate-y-1 transition-all flex items-center gap-2 bg-(--color-primary)
-- /contact
+- /contact/
 - rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2
 - relative mt-24 md:mt-32 w-full max-w-6xl mx-auto z-10 flex justify-center px-4 md:px-12 pointer-events-none
 - absolute bottom-[-15%] xl:bottom-[-25%] left-1/2 -translate-x-1/2 w-[220%] max-w-[1600px] h-[400px] md:h-[600px] opacity-25 dark:opacity-15 -z-10
@@ -3967,6 +3792,14 @@ Extracted public page content:
 - flex gap-1 md:gap-1.5 opacity-80
 - w-2 md:w-3 h-2 md:h-3 rounded-full bg-red-500
 - w-2 md:w-3 h-2 md:h-3 rounded-full bg-yellow-500
+- w-2 md:w-3 h-2 md:h-3 rounded-full bg-green-500
+- text-[9px] md:text-sm font-mono font-medium md:font-bold w-[70%] bg-(--background) py-0.5 md:py-1 px-3 rounded text-center text-(--text-secondary) border border-(--border)
+- https://
+- flex-1 relative bg-black/50 overflow-hidden
+- https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80
+- Enterprise Website Dashboard Mockup
+- object-cover opacity-30 transform group-hover:scale-105 transition-transform duration-1000
+- (max-width: 768px) 100vw, 850px
 
 ## Page: WhatsApp Marketing Services Pune | Growthik Media
 
@@ -3985,11 +3818,11 @@ Description: Boost sales with top WhatsApp marketing services in Pune. Growthik 
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - WhatsApp Marketing Services Pune | Growthik Media
 - Boost sales with top WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.
 - https://www.growthikmedia.com/services/whatsapp-marketing/
+- /og-image.png
 - /services/whatsapp-marketing/
 - Growthik Media
 - WhatsApp Marketing
@@ -4037,7 +3870,6 @@ Description: Expert WordPress development in Pune. Custom themes, plugin develop
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - wordpress-development
 - WordPress Development Agency in Pune | Growthik Media
@@ -4050,6 +3882,7 @@ Extracted public page content:
 - Site Maintenance
 - Security Audits
 - Speed Optimization
+- /og-image.png
 - Growthik Media
 - WordPress Development
 - @context
@@ -4063,7 +3896,7 @@ Extracted public page content:
 - text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)
 - text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500
 - text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed
-- s why Growthik Media builds WordPress systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic themes don
+- s why Growthik Media builds WordPress systems designed specifically for your needs. </p> <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12"> <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link> </div> </div> </header> <section className="px-6 lg:px-12 py-20 bg-(--background)"> <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"> <div> <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Revenue With Precision {service}</h2> <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div> <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed"> Generic themes don
 - ve engineered a predictable software matrix. Our focus is entirely on increasing your site
 - grid grid-cols-1 sm:grid-cols-2 gap-6
 - bg-(--surface) p-6 rounded-2xl border border-(--border)
@@ -4089,11 +3922,11 @@ Description: Dominate video search with expert YouTube Video SEO services in Pun
 
 Extracted public page content:
 - next/link
-- next/script
 - lucide-react
 - YouTube Video SEO Services in Pune | Growthik Media
 - Dominate video search with expert YouTube Video SEO services in Pune. Growthik Media helps you rank higher, increase views and grow your channel content.
 - https://www.growthikmedia.com/services/youtube-seo/
+- /og-image.png
 - /services/youtube-seo/
 - Growthik Media
 - YouTube SEO
@@ -4157,7 +3990,7 @@ Extracted public page content:
 URL: /success-stories
 Canonical URL: https://www.growthikmedia.com/success-stories/
 Type: Success/Proof Page
-Source: app/success-stories/page.tsx
+Source: app/(public)/success-stories/page.tsx
 
 Summary:
 Read exactly how we took brands to their peak scaling milestones globally.
@@ -4183,7 +4016,7 @@ Extracted public page content:
 - Milestones Delivered.
 - Behind every robust website and explosive search campaign is a client story breaking the ceiling of our imagination.
 - Begin Your Story
-- /contact
+- /contact/
 - mb-12 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-8 items-start
 - bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-2xl p-6 md:p-8 shadow-sm
 - text-sm font-black uppercase tracking-widest text-red-600 mb-3
@@ -4202,136 +4035,180 @@ Extracted public page content:
 - text-2xl font-bold text-gray-900 dark:text-white mt-2 mb-3 leading-tight
 - text-gray-600 dark:text-gray-400 text-sm line-clamp-3
 
-## Page: Awards & Recognition | Growthik Media
+## Page: Quality Standards | Growthik Media
 
 URL: /success-stories/awards
 Canonical URL: https://www.growthikmedia.com/success-stories/awards/
 Type: Success/Proof Page
-Source: app/success-stories/awards/page.tsx
+Source: app/(public)/success-stories/awards/page.tsx
 
 Summary:
-Our agency accreditations from Google, HubSpot and Web Design institutions.
+The quality standards Growthik Media applies to websites, SEO and advertising work, and how to verify any digital agency before you hire one.
 
 Key information:
-Title: Awards & Recognition | Growthik Media
+Title: Quality Standards | Growthik Media
 
-Description: Our agency accreditations from Google, HubSpot and Web Design institutions.
+Description: The quality standards Growthik Media applies to websites, SEO and advertising work, and how to verify any digital agency before you hire one.
 
 Extracted public page content:
-- Awards & Recognition | Growthik Media
-- Our agency accreditations from Google, HubSpot and Web Design institutions.
+- next/link
+- Quality Standards | Growthik Media
+- The quality standards Growthik Media applies to websites, SEO and advertising work, and how to verify any digital agency before you hire one.
 - https://www.growthikmedia.com/success-stories/awards/
-- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative
-- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10
-- Certified Excellence.
-- A selection of our certifications mapping globally recognized standards in UI/UX and Ads Performance.
-- Review Our Accreditations
-- /contact
-- py-20 border-t border-gray-200 dark:border-gray-800
-- grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20
+- Growthik Media
+- /og-image.png
+- Website speed
+- We check pages against Google's Core Web Vitals: loading, responsiveness and visual stability. You can run the same test on any website with PageSpeed Insights.
+- Search readiness
+- Every page needs a unique title, a clear main heading, a canonical address, structured data and a place in the sitemap before launch.
+- Accessibility
+- We design for readable contrast, keyboard use, descriptive image text and layouts that work on small screens.
+- Advertising accounts
+- Campaigns are measured on enquiries, not only on clicks. We agree on what counts as a lead before spending starts.
+- Honest reporting
+- Reports show what was done, what changed and what did not work. We do not promise fixed rankings, because no agency controls search results.
+- Clear ownership
+- Before work starts, agree in writing who owns the website, ad accounts, analytics and design files.
+- Ask for live websites or campaigns the agency worked on, and visit them yourself.
+- Read reviews on its Google Business Profile, including the critical ones.
+- Ask who will own the website, ad accounts and analytics after the project.
+- If a certificate is mentioned, ask for the verification link and check the name and expiry date.
+- Be careful with guaranteed rankings or guaranteed lead numbers.
+- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black
+- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+- Quality Standards
+- The Standards We Work To
+- Good work should be easy to check. These are the standards we apply to websites, SEO and advertising.
+- Talk to Us
+- /contact/
+- py-16 border-t border-gray-200 dark:border-gray-800
+- text-3xl font-black mb-8 text-gray-900 dark:text-white
+- grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6
+- p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800
+- text-lg font-bold mb-2 text-gray-900 dark:text-white
+- text-gray-600 dark:text-gray-400 leading-relaxed
+- py-16 border-t border-gray-200 dark:border-gray-800 max-w-3xl
 - text-3xl font-black mb-6 text-gray-900 dark:text-white
 - text-lg text-gray-600 dark:text-gray-400 mb-6
-- t just a goal - it
-- text-lg text-gray-600 dark:text-gray-400
-- bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-gray-200 dark:border-zinc-800 shadow-xl
-- text-xl font-bold mb-4 text-red-500
-- space-y-4
-- Guaranteed adherence to latest platform algorithms
-- Verified expertise in conversion rate optimization
-- Access to beta features and priority platform support
-- Proven track record in high-performance web engineering
-- flex items-start gap-3
-- w-5 h-5 rounded-full bg-red-500/10 flex items-center justify-center shrink-0 mt-1
-- w-2 h-2 rounded-full bg-red-500
-- text-gray-700 dark:text-gray-300 font-medium
-- text-center bg-zinc-100 dark:bg-zinc-900/50 p-12 rounded-3xl border border-dashed border-gray-300 dark:border-zinc-800
-- text-2xl text-gray-500 font-bold mb-4 uppercase tracking-widest
-- text-gray-400 max-w-2xl mx-auto
+- list-disc pl-5 space-y-3 text-gray-700 dark:text-gray-300
+- mt-8 text-gray-600 dark:text-gray-400
+- /portfolio/
+- text-red-600 font-bold hover:underline
+- /success-stories/testimonials/
 
-## Page: Media Coverage | Growthik Media
+## Page: Media Kit & Press Contact | Growthik Media
 
 URL: /success-stories/media
 Canonical URL: https://www.growthikmedia.com/success-stories/media/
 Type: Success/Proof Page
-Source: app/success-stories/media/page.tsx
+Source: app/(public)/success-stories/media/page.tsx
 
 Summary:
-Growthik in the press across digital marketing hubs.
+Company facts, logo files and press contact for Growthik Media, a digital marketing and web development agency based in Pune, India.
 
 Key information:
-Title: Media Coverage | Growthik Media
+Title: Media Kit & Press Contact | Growthik Media
 
-Description: Growthik in the press across digital marketing hubs.
+Description: Company facts, logo files and press contact for Growthik Media, a digital marketing and web development agency based in Pune, India.
 
 Extracted public page content:
-- Media Coverage | Growthik Media
-- Growthik in the press across digital marketing hubs.
+- next/link
+- Media Kit & Press Contact | Growthik Media
+- Company facts, logo files and press contact for Growthik Media, a digital marketing and web development agency based in Pune, India.
 - https://www.growthikmedia.com/success-stories/media/
-- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative
-- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10
-- Media Coverage
-- In the Press.
-- A selection of publications detailing our exponential growth systems and scaling capabilities.
-- Press Inquiries
-- /contact
-- py-20 border-t border-gray-200 dark:border-gray-800
-- grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-20
+- Growthik Media
+- /og-image.png
+- Amol Kadam
+- Location
+- Services
+- SEO, Google Ads, Meta Ads, social media, branding and website development
+- Full logo (PNG)
+- /brand/growthik-media-transparent-logo.png
+- Wordmark (SVG)
+- /brand/growthik-media-wordmark.svg
+- Brand mark (SVG)
+- /brand/growthik-media-brand-mark.svg
+- Search visibility for local businesses in Pune
+- How AI search and AI answers change SEO
+- Google Ads and Meta Ads for small budgets
+- Building fast business websites with Next.js
+- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black
+- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
+- Media Kit
+- Media Kit and Press Contact
+- Facts, logos and contact details for journalists, event organisers and partners.
+- Press Enquiries
+- py-16 border-t border-gray-200 dark:border-gray-800 grid grid-cols-1 lg:grid-cols-2 gap-12
 - text-3xl font-black mb-6 text-gray-900 dark:text-white
-- text-lg text-gray-600 dark:text-gray-400 mb-6 font-medium
-- Growth Engineering
-- text-gray-600 dark:text-gray-400
-- s discussing the future of AI-powered marketing or detailing our technical SEO success stories, our team is frequently cited for their data-first perspective and engineering-led execution. </p> </div> <div className="grid grid-cols-1 gap-4"> {[ { title: "Scaling Startups in Pune
-- }, { title:
-- } ].map((item, i) => ( <div key={i} className=
-- > <div> <h4 className=
-- >{item.title}</h4> <span className=
-- >{item.pub}</span> </div> <div className=
-- > <div className=
-- /> </div> </div> ))} </div> </div> <div className=
-- > <h2 className=
-- >Media Archive Synchronizing</h2> <p className=
+- divide-y divide-gray-200 dark:divide-zinc-800
+- py-3 grid grid-cols-3 gap-4
+- font-bold text-gray-900 dark:text-white
+- col-span-2 text-gray-600 dark:text-gray-400
+- text-lg text-gray-600 dark:text-gray-400 leading-relaxed
+- text-2xl font-black mt-10 mb-4 text-gray-900 dark:text-white
+- flex flex-wrap gap-3
+- inline-block px-5 py-2.5 rounded-full border border-gray-300 dark:border-zinc-700 font-bold text-sm text-gray-900 dark:text-white hover:border-red-500 hover:text-red-600
+- mt-4 text-gray-600 dark:text-gray-400
+- py-16 border-t border-gray-200 dark:border-gray-800 max-w-3xl
+- list-disc pl-5 space-y-3 text-gray-700 dark:text-gray-300
+- mt-8 text-gray-600 dark:text-gray-400
+- text-red-600 font-bold hover:underline
 
 ## Page: Client Testimonials | Growthik Media
 
 URL: /success-stories/testimonials
 Canonical URL: https://www.growthikmedia.com/success-stories/testimonials/
 Type: Success/Proof Page
-Source: app/success-stories/testimonials/page.tsx
+Source: app/(public)/success-stories/testimonials/page.tsx
 
 Summary:
-What our clients in Real Estate and Healthcare say about us.
+What clients say about working with Growthik Media in Pune, with links to the website and campaign case studies behind each testimonial.
 
 Key information:
 Title: Client Testimonials | Growthik Media
 
-Description: What our clients in Real Estate and Healthcare say about us.
+Description: What clients say about working with Growthik Media in Pune, with links to the website and campaign case studies behind each testimonial.
 
 Extracted public page content:
+- next/link
 - Client Testimonials | Growthik Media
-- What our clients in Real Estate and Healthcare say about us.
+- What clients say about working with Growthik Media in Pune, with links to the website and campaign case studies behind each testimonial.
 - https://www.growthikmedia.com/success-stories/testimonials/
-- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative
-- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10
+- Growthik Media
+- /og-image.png
+- Growthik Media built our corporate gifting website and made it straightforward for Pune companies to understand our hampers and request a quotation. The site is clean, fast and easy for our team to manage.
+- Shraddha Kharate
+- Co-founder, Reet Foods, Hinjewadi, Pune
+- Corporate gifting website with quotation flow and WhatsApp enquiries.
+- /portfolio/reet-foods-corporate-gifting-website/
+- For the PULA Bazaar event we needed real footfall from Pune shoppers. The Meta Ads campaign reached 124,600 people with a ₹600 spend and drove genuine local awareness on a tight budget.
+- House of Bunkar Team
+- Ethnic fashion boutique, Bhoslenagar, Pune
+- Social media management, reels production and Meta Ads.
+- /portfolio/house-of-bunkar-digital-marketing-case-study/
+- pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black
+- max-w-7xl mx-auto px-4 sm:px-6 lg:px-8
 - Testimonials
-- Voices from the Ground.
-- Read genuine thoughts from Founders and Sales Heads scaling through Growthik's integrations.
-- Leave a Review
-- /contact
-- py-20 border-t border-gray-200 dark:border-gray-800
-- grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20
+- What Our Clients Say
+- Feedback from businesses we have worked with, linked to the work itself.
+- Start a Project
+- /contact/
+- py-16 border-t border-gray-200 dark:border-gray-800
+- text-3xl font-black mb-8 text-gray-900 dark:text-white
+- grid grid-cols-1 md:grid-cols-2 gap-8
+- p-8 rounded-3xl bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800 flex flex-col
+- text-lg text-gray-700 dark:text-gray-300 leading-relaxed
+- block font-bold text-gray-900 dark:text-white
+- block text-gray-500 dark:text-gray-400
+- mt-6 pt-6 border-t border-gray-200 dark:border-zinc-800 text-gray-600 dark:text-gray-400
+- text-gray-900 dark:text-white
+- mt-4 text-red-600 font-bold hover:underline
+- py-16 border-t border-gray-200 dark:border-gray-800 max-w-3xl
 - text-3xl font-black mb-6 text-gray-900 dark:text-white
-- text-lg text-gray-600 dark:text-gray-400 mb-6
-- text-lg text-gray-600 dark:text-gray-400 font-medium italic border-l-4 border-red-500 pl-6
-- bg-zinc-900 p-1 rounded-3xl overflow-hidden shadow-2xl
-- bg-black p-8 rounded-[22px] border border-white/10
-- flex gap-1 mb-4
-- w-5 h-5 bg-yellow-500 rounded-sm
-- text-xl font-bold text-white mb-2
-- text-gray-400 text-sm
-- text-center bg-zinc-100 dark:bg-zinc-900/50 p-12 rounded-3xl border border-dashed border-gray-300 dark:border-zinc-800
-- text-2xl text-gray-500 font-bold mb-4 uppercase tracking-widest
-- text-gray-400 max-w-2xl mx-auto
-- deep-dive
+- text-lg text-gray-600 dark:text-gray-400 leading-relaxed
+- https://share.google/0OoJEAVJyM0LuBFcT
+- noopener noreferrer
+- text-red-600 font-bold hover:underline
 
 ## Page: Terms of Service | ${CONTACT_INFO.companyName}
 
@@ -4367,15 +4244,12 @@ Type: Structured Source
 Source: constants/contact.ts
 
 Summary:
-Growthik Media https://www.growthikmedia.com support@growthikmedia.com sales@growthikmedia.com info@growthikmedia.com
+Growthik Media https://www.growthikmedia.com growthikmedia@gmail.com +91 80557 54054 +91 7709266280
 
 Key information:
 Growthik Media
 - https://www.growthikmedia.com
-- support@growthikmedia.com
-- sales@growthikmedia.com
-- info@growthikmedia.com
-- hr@growthikmedia.com
+- growthikmedia@gmail.com
 - +91 80557 54054
 - +91 7709266280
 - Akshay Palace CHS
@@ -4393,11 +4267,8 @@ Growthik Media
 - https://wa.me/918055754054
 - https://t.me/growthikmedia
 - https://pinterest.com/growthikmedia
-- https://snapchat.com/add/growthikmedia
 - https://reddit.com/user/growthikmedia
 - https://discord.gg/growthikmedia
-- https://github.com/growthikmedia
-- https://dribbble.com/growthikmedia
 - https://behance.net/growthikmedia
 - https://medium.com/@growthikmedia
 - https://www.quora.com/profile/growthikmedia
@@ -4503,6 +4374,98 @@ What services does Growthik Media offer in Pune?
 - A 'good' ROAS varies but we typically aim for 4x to 8x for e-commerce. We calculate your break-even ROAS and set realistic targets to ensure sustainable, profitable scaling for your advertising efforts.
 - Can I see my Google Ads account and own the data?
 - Yes. We believe in 100% transparency and account ownership. We set up campaigns within your account or provide full admin access, so you own all data, history, and structures at all times.
+
+## Page: constants/serviceContent.ts
+
+URL: N/A
+Canonical URL: N/A
+Type: Structured Source
+Source: constants/serviceContent.ts
+
+Summary:
+what is this service? brand-strategy Brand strategy is the plan that decides who your business is for, what it should be known for, and why someone should choose it over the alternatives. It comes before the logo, website or ads, because each of those works better when the positioning behind it is clear. You are launching a business or product and need a clear position before spending on design or ads. Customers compare you on price because the difference is not obvious.
+
+Key information:
+what is this service?
+- brand-strategy
+- Brand strategy is the plan that decides who your business is for, what it should be known for, and why someone should choose it over the alternatives. It comes before the logo, website or ads, because each of those works better when the positioning behind it is clear.
+- You are launching a business or product and need a clear position before spending on design or ads.
+- Customers compare you on price because the difference is not obvious.
+- Your website, sales team and social pages each describe the business differently.
+- Brand Positioning
+- A short statement of who you serve, the problem you solve and what makes you the better choice.
+- Audience Research
+- Profiles of your main buyers: what they want, what worries them and where they look for answers.
+- Competitive Analysis
+- A review of how local and online competitors present themselves, and the gaps you can own.
+- Messaging Framework
+- A main message, supporting points and proof that your team can reuse everywhere.
+- Brand Audit
+- A check of your current website, profiles and material against the position you want.
+- Go-to-Market Plan
+- Which channels to start with, what to say on each, and in what order.
+- Discovery
+- We talk to you and, where possible, your sales team about customers, objections and goals.
+- Research
+- We study your competitors, search demand and existing customer feedback.
+- Positioning
+- We present positioning options, explain the trade-offs and agree on one direction.
+- You get the written strategy and a list of what to change first.
+- What is the difference between brand strategy and brand identity?
+- Brand strategy decides what your business stands for and who it is for. Brand identity is how that looks: the logo, colours, typography and design rules. Strategy comes first and guides the identity.
+- Does a small business need a brand strategy?
+- Yes, but it can be short. Even a single page that defines your ideal customer, main promise and proof keeps your website, ads and sales conversations consistent.
+- What do you need from us to start?
+- Access to the person who makes decisions, a list of your main competitors, any existing brand material and honest feedback you have received from customers.
+- Can you apply the strategy after it is approved?
+- Yes. Growthik Media can carry the strategy into brand identity, website design, content and paid campaigns, or hand it to your own team.
+- Brand Identity Design
+- /services/brand-identity/
+- Branding Consulting
+- /services/branding-consulting/
+- Brand Naming
+- /services/brand-name/
+- branding-consulting
+- Branding consulting gives you an outside review of your brand and practical advice on what to keep, fix or change. It suits businesses that already have a logo and website but feel the brand no longer matches the quality of their work.
+- You are considering a rebrand and want to know whether you really need one.
+- The business has added services, locations or a new audience since the brand was created.
+- You have an in-house team or designer and need direction rather than production.
+- A review of your website, social profiles, print and sales material for clarity and consistency.
+- Rebranding Strategy
+- A clear recommendation: refresh, full rebrand or leave it alone, with the reasons.
+- Competitor Review
+- How your brand compares with the businesses your customers also consider.
+- Messaging Advice
+- Suggestions for clearer headlines, service descriptions and introductions.
+- Brand Architecture
+- How your services, sub-brands or products should be named and grouped.
+- Action Roadmap
+- A prioritised list of changes, so you can spread the work and the cost.
+- You share your goals, current material and what is not working.
+- We review each place a customer meets your brand.
+- Recommendations
+- We walk you through the findings and answer questions.
+- We stay available to review work as your team makes the changes.
+- How do I know if my business needs a rebrand?
+- Common signs are a change in audience or services, a name or logo that causes confusion, or a brand that looks weaker than your actual work. If the brand is recognised and only looks dated, a refresh is usually enough.
+- Will a rebrand affect my Google rankings?
+- It can if the domain, page addresses or business name change without a plan. Redirects, updated business listings and a Search Console check reduce that risk.
+- Can you work with our existing designer?
+- Yes. We can provide the direction and review the work while your designer handles production.
+- What is the first step?
+- A free strategy call. Share your website and social links beforehand so we can give specific comments.
+- Brand Strategy
+- /services/brand-strategy/
+- Branding Design
+- /services/branding-design/
+- Free Growth Audit
+- branding-design
+- Branding design turns your brand into a complete visual system: logo use, colours, typography, layouts and templates that work together across website, social media and print. The aim is that anything your business publishes is recognisable as yours.
+- You have a logo but every post, brochure and presentation looks different.
+- Several people or vendors create material and need shared rules.
+- You are opening an office, store or event stall and need matching material.
+- Visual Identity
+- The core look: logo versions, colour palette, typography and image style.
 
 ## Page: constants/locationData.ts
 
@@ -4669,7 +4632,7 @@ author-1
 - 2026-05-31T09:00:00Z
 - 2026-09-25T09:00:00Z
 - Cockroach Janta Party Viral Marketing Case Study 2026
-- Explore the Cockroach Janta Party viral marketing case study, how CJP gained attention in 2026, and the digital marketing lessons businesses can learn from its rise.
+- How the Cockroach Janta Party went viral in 2026, and the digital marketing lessons businesses can learn from its rise.
 - Cockroach Janta Party viral marketing case study
 - Cockroach Janta Party case study
 - Cockroach Janta Party viral campaign
@@ -4728,57 +4691,57 @@ website-dev
 - Shraddha Kharate
 - Co-founder
 - Growthik Media built our corporate gifting website and made it simple for Pune companies to understand our hampers and request a quotation. The site is clear, fast and easy for our team to use.
-- mindspa-01
-- mind-spa-global-paid-advertising-lead-generation
-- Mind Spa Global — Paid Advertising & Lead Generation
-- Mind Spa Global
-- /images/portfolio/mind-spa-global-dr-dipti.png
-- Healthcare & Wellness
-- Strategic Meta Ads, Google Search campaigns and structured lead qualification funnel for psychology consultations and Neuro Mind Gym programmes in Pune and Mumbai.
-- Mind Spa Global provides psychology-related consultations, Neuro Mind Gym programmes, mindset coaching, webinars, personal-development sessions and group training. Its advertising strategy focuses on attracting people interested in stress management, overthinking, emotional well-being, self-development and improving focus. The brand uses Dr. Dipti Panhalkar's professional presence as a central element of its marketing communications. Growthik Media developed an integrated advertising and lead-generation strategy combining Meta Ads, Google Search, language-segmented creative testing and a disciplined qualification funnel to turn traffic into confirmed consultations.
-- Enquiries were generated, but lead quality was questioned. Audience targeting lacked segmentation between Pune and pan-India, creatives needed structured testing, WhatsApp-only lead capture created operational limitations, and appointment confirmations suffered from drop-offs.
-- Engineered a multi-tiered lead qualification engine: language-segmented Meta campaigns (Marathi awareness, Hindi anxiety & overthinking educational creatives, Neuro Mind Gym webinars), Google Search campaigns targeting high-intent consultation terms, multi-step qualification intake, automated confirmation reminders and a centralised daily reporting dashboard.
+- bunkar-01
+- house-of-bunkar-digital-marketing-case-study
+- House of Bunkar — Ethnic Fashion & Digital Marketing
+- House of Bunkar
+- /images/portfolio/house-of-bunkar-logo.png
+- Ethnic Fashion & Retail
+- Complete social media management, creative design, video editing, and high-reach Meta Ads campaigns for Banarasi sarees and ethnic wear in Pune.
+- House of Bunkar is a Pune-based home boutique offering an exclusive collection of Banarasi sarees, traditional suits, dupattas, and premium ethnic wear. The brand curates its collections from the weavers of Banaras, bringing traditional craftsmanship and elegant designs to customers for festive celebrations, weddings, and special occasions. Growthik Media partnered with House of Bunkar to manage its digital presence, strengthen brand awareness, showcase its collections through engaging content, and reach potential customers through targeted advertising.
+- House of Bunkar needed to establish a consistent, premium online brand presence on Instagram and Facebook, drive local awareness for its boutique in Bhoslenagar, Pune, and generate high-visibility footfall and inquiries for festive exhibitions like PULA Bazaar with cost-efficient media spend.
+- Growthik Media implemented an end-to-end digital marketing approach: complete social media management with monthly content calendars, product-led creative designs highlighting Banaras craftsmanship, high-engagement Instagram Reels production, and targeted Meta Ads campaigns optimized for local Pune shoppers.
+- Social Media Management
+- Creative Design
+- Reels Production
 - Meta Ads
-- Google Ads
-- Lead Generation
-- Funnel Optimization
-- Conversion Tracking
-- WhatsApp CRM
-- Campaign Analytics
-- /images/portfolio/mind-spa-global-case-study.png
+- Video Editing
+- Local Pune Marketing
+- /images/portfolio/house-of-bunkar-case-study.png
 - 2025–2026
-- Strategy Outcome
-- Qualified Leads
-- Channels
-- Meta + Google Ads
-- Primary Markets
-- Pune & Mumbai
-- Delivery Period
-- Mind Spa Global provides psychology-related consultations, Neuro Mind Gym programmes, mindset coaching, webinars, personal-development sessions and group training. Its advertising strategy focuses on attracting people interested in stress management, overthinking, emotional well-being, self-development and improving focus. The brand uses Dr. Dipti Panhalkar's professional presence as a central element of its marketing communications.
-- Dr. Dipti Panhalkar — Professional Authority & Programme Director
-- Generate more qualified leads rather than simply increasing raw enquiry volume.
-- Build awareness, trust and clinical credibility for Mind Spa Global across Pune & Mumbai.
-- Promote one-to-one consultations, webinars and specialized Neuro Mind Gym sessions.
-- Improve lead follow-up, appointment confirmation and session attendance rates.
-- Establish a measurable, sustainable and cost-effective customer acquisition process.
-- Enquiries were generated previously, but enquiry quality and buyer intent was questioned.
-- Improve audience targeting and implement multi-step lead qualification forms.
-- Audience Targeting
-- Pune local activity and pan-India campaigns were mixed without language segmentation.
-- Strictly segment locations and languages (Marathi, Hindi, English) with dedicated funnels.
-- Creatives & Messaging
-- Multiple images, videos and testimonials prepared without systematic split-testing.
-- Establish a structured creative testing matrix categorized by emotional hook and format.
-- Lead Management
-- WhatsApp-only lead collection created severe operational and follow-up limitations.
-- Centralised lead tracking with instant notifications and CRM pipeline integration.
-- Conversions & Shows
-- Some initial appointments and webinar bookings did not progress further to actual attendance.
-- Automated WhatsApp/SMS reminders, calendar bookings, and attendance confirmation workflows.
-- Campaign Monitoring
-- Client requested frequent performance updates with inconsistent manual reporting.
-- Deploy a daily automated reporting dashboard tracking Meta, Google and pipeline metrics.
-- Creative A
+- https://www.instagram.com/houseofbunkar/
+- PULA Bazaar Reach
+- Total Impressions
+- Cost Per Mille (CPM)
+- Video Views (3s)
+- House of Bunkar is a Pune-based home boutique offering an exclusive collection of Banarasi sarees, traditional suits, dupattas, and premium ethnic wear. The brand curates its collections directly from the weavers of Banaras, bringing traditional craftsmanship and elegant designs to customers for festive celebrations, weddings, and special occasions.
+- Complete Instagram and Facebook page management.
+- Social media content planning and monthly content calendars.
+- Post scheduling, captions, hashtags, and content optimization.
+- Brand consistency across all social media platforms.
+- Profile optimization and audience engagement support.
+- Promotion of new collections, festive offers, exhibitions, and product launches.
+- Creative Design & Content Creation
+- Professional product creatives for sarees, suits, and ethnic collections.
+- Promotional graphics and festive campaign creatives.
+- Instagram posts, carousel designs, and promotional banners.
+- Product-focused designs featuring colours, fabric details, pricing, and key selling points.
+- Consistent visual branding to showcase the boutique's premium positioning.
+- Video Editing & Reels Management
+- Instagram Reels editing and short-form video production.
+- Product showcase videos and collection highlights.
+- Promotional videos for exhibitions and festive campaigns.
+- Video editing with suitable transitions, typography, music, and visual storytelling.
+- Reels optimized for social media engagement and brand awareness.
+- Meta Ads Management
+- Facebook and Instagram advertising campaign setup and management.
+- Campaign planning for local awareness, reach, traffic, and engagement.
+- Audience targeting based on relevant locations, demographics, and interests in Pune.
+- Ad creative selection, copywriting, and campaign execution.
+- Budget monitoring and performance optimization.
+- Placement and audience performance analysis.
+- Brand Awareness & Local Marketing
+- Targeted campaigns to increase visibility among relevant audiences in Pune.
 
 ## Page: components/PublicComponents/common/header/navigationData.ts
 
@@ -5095,12 +5058,7 @@ Key information:
 - /portfolio/ads-performance
 - /portfolio/case-studies
 - /portfolio/digital-campaigns
-- /portfolio/house-of-bunkar-digital-marketing-case-study
-- /portfolio/mind-spa-global-paid-advertising-lead-generation
-- /portfolio/pcmc-lead-generation-case-study-pune
-- /portfolio/reet-foods-corporate-gifting-website
 - /portfolio/social-media-creatives
-- /privacy-policy
 - /refund-policy
 - /shipping-policy
 - /success-stories
@@ -5108,6 +5066,7 @@ Key information:
 - /success-stories/media
 - /success-stories/testimonials
 - website-design-company-pune
+- /portfolio/
 - changeFrequency
 - local-seo
 - google-ads
@@ -5115,6 +5074,7 @@ Key information:
 - digital-marketing
 - web-development
 - ai-search
+- x-default
 
 ## Page: app/robots.ts
 
@@ -5225,7 +5185,7 @@ Master AI Search
 - 2026-05-31T09:00:00Z
 - 2026-09-25T09:00:00Z
 - Cockroach Janta Party Viral Marketing Case Study 2026
-- Explore the Cockroach Janta Party viral marketing case study, how CJP gained attention in 2026, and the digital marketing lessons businesses can learn from its rise.
+- How the Cockroach Janta Party went viral in 2026, and the digital marketing lessons businesses can learn from its rise.
 - Cockroach Janta Party viral marketing case study
 - Cockroach Janta Party case study
 - Cockroach Janta Party viral campaign
@@ -5244,6 +5204,7 @@ Master AI Search
 - What Is Marketing
 - MARKETING
 - 2026-05-07T10:00:00Z
+- What is Marketing? 2026 Guide for Pune | Growthik
 
 ## Page: What is Marketing? The Ultimate Guide for Pune Businesses (2026 Edition)
 
@@ -5260,12 +5221,13 @@ Title: What is Marketing? The Ultimate Guide for Pune Businesses (2026 Edition)
 
 Description: Marketing is more than just ads. Learn the core principles of marketing, from identifying needs to profitable fulfillment, with real-world examples for Pune businesses.
 
-CASE STUDY
+Viral Marketing Lessons
+- CASE STUDY
 - digital-marketing
 - 2026-05-31T09:00:00Z
 - 2026-09-25T09:00:00Z
 - Cockroach Janta Party Viral Marketing Case Study 2026
-- Explore the Cockroach Janta Party viral marketing case study, how CJP gained attention in 2026, and the digital marketing lessons businesses can learn from its rise.
+- How the Cockroach Janta Party went viral in 2026, and the digital marketing lessons businesses can learn from its rise.
 - Cockroach Janta Party viral marketing case study
 - Cockroach Janta Party case study
 - Cockroach Janta Party viral campaign
@@ -5362,9 +5324,10 @@ what-is-marketing-guide-pune
 - LOCAL SEO
 - local-seo
 - 2026-04-30T10:00:00Z
-- Real Estate SEO Pune: 2026 Strategy for Developers | Growthik
+- Real Estate SEO in Pune: 2026 Guide | Growthik Media
 - Dominate Pune's property search market. A deep-dive guide for real estate developers into local SEO, technical property schema and intent-led lead generation.
 - real estate SEO Pune
+- digital marketing for real estate Pune
 
 ## Page: Real Estate SEO in Pune: The 2026 Strategy to Dominate Luxury & Commercial Search
 
@@ -5405,7 +5368,7 @@ rcb-vs-gt-ipl-2026-marketing-lessons-pune
 - LOCAL SEO
 - local-seo
 - 2026-04-30T10:00:00Z
-- Real Estate SEO Pune: 2026 Strategy for Developers | Growthik
+- Real Estate SEO in Pune: 2026 Guide | Growthik Media
 - Dominate Pune's property search market. A deep-dive guide for real estate developers into local SEO, technical property schema and intent-led lead generation.
 - real estate SEO Pune
 - digital marketing for real estate Pune
@@ -5424,6 +5387,7 @@ rcb-vs-gt-ipl-2026-marketing-lessons-pune
 - Raja Shivaji movie bookings Pune
 - Pune marketing trends
 - Marathi movie marketing
+- local business marketing Pune
 
 ## Page: Raja Shivaji Movie: Pune
 

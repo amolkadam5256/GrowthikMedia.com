@@ -165,7 +165,7 @@ export default function WeSpecialiseIn() {
 
             {/* CTA Button */}
             <div className="mt-12" data-aos="zoom-in" data-aos-delay="200">
-              <Link href="/contact">
+              <Link href="/contact/">
                 <button
                   className="w-1/2 px-6 py-3 font-semibold text-white transition-all duration-300"
                   style={{

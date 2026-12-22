@@ -1,14 +1,13 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { Award, CheckCircle2, ArrowRight } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { WEBSITE_DESIGN_FAQ } from "@/constants/faqData";
 
 const slug = "website-design";
-const title = "Website Design Company in Pune | Growthik Media";
+const title = "Website Design Services in Pune | Growthik Media";
 const description = "Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.";
 const h1 = "Website Design Company in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
@@ -16,15 +15,16 @@ const features = ["Mobile-First Design", "UX/UI Design", "Conversion Optimizatio
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
-  openGraph: { title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+  openGraph: {
+    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function WebsiteDesignPage() {
   const service = "Website Design";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Service", serviceType: service, provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` }, areaServed: { "@type": "City", name: "Pune" }})}} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -38,7 +38,7 @@ export default function WebsiteDesignPage() {
               We understand that modern design is your biggest hurdle. That's why Growthik Media builds website designs specifically for your needs.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link>
             </div>
           </div>
         </header>
@@ -67,7 +67,7 @@ export default function WebsiteDesignPage() {
           title="Website Design: Expert FAQs"
           subtitle="Everything you need to know about creating high-converting, premium designs for your Pune brand."
         />
-      </main>
+      </div>
     </>
   );
 }

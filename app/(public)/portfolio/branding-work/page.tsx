@@ -36,17 +36,17 @@ export default function BrandingWorkPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
           eyebrow="Branding Work"
           title="Identities That Stick."
           description="We conceptualize minimal, impactful brand structures that convey trust instantaneously."
           ctaText="Inquire About Branding"
-          ctaLink="/contact"
+          ctaLink="/contact/"
         />
 
         <ClientPortfolioGrid initialData={branding} />
-      </main>
+      </div>
     </div>
   );
 }

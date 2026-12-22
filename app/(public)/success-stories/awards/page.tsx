@@ -1,62 +1,94 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
 
+const title = 'Quality Standards | Growthik Media';
+const description =
+  'The quality standards Growthik Media applies to websites, SEO and advertising work, and how to verify any digital agency before you hire one.';
+const url = 'https://www.growthikmedia.com/success-stories/awards/';
+
 export const metadata: Metadata = {
-  title: 'Awards & Recognition | Growthik Media',
-  description: 'Our agency accreditations from Google, HubSpot and Web Design institutions.',
-  alternates: { canonical: 'https://www.growthikmedia.com/success-stories/awards/' },
+  title,
+  description,
+  alternates: { canonical: url },
+  openGraph: { title, description, url, siteName: 'Growthik Media', images: ['/og-image.png'], type: 'website' },
 };
 
-export default function AwardsPage() {
+const standards = [
+  {
+    title: 'Website speed',
+    text: "We check pages against Google's Core Web Vitals: loading, responsiveness and visual stability. You can run the same test on any website with PageSpeed Insights.",
+  },
+  {
+    title: 'Search readiness',
+    text: 'Every page needs a unique title, a clear main heading, a canonical address, structured data and a place in the sitemap before launch.',
+  },
+  {
+    title: 'Accessibility',
+    text: 'We design for readable contrast, keyboard use, descriptive image text and layouts that work on small screens.',
+  },
+  {
+    title: 'Advertising accounts',
+    text: 'Campaigns are measured on enquiries, not only on clicks. We agree on what counts as a lead before spending starts.',
+  },
+  {
+    title: 'Honest reporting',
+    text: 'Reports show what was done, what changed and what did not work. We do not promise fixed rankings, because no agency controls search results.',
+  },
+  {
+    title: 'Clear ownership',
+    text: 'Before work starts, agree in writing who owns the website, ad accounts, analytics and design files.',
+  },
+];
+
+const checks = [
+  'Ask for live websites or campaigns the agency worked on, and visit them yourself.',
+  'Read reviews on its Google Business Profile, including the critical ones.',
+  'Ask who will own the website, ad accounts and analytics after the project.',
+  'If a certificate is mentioned, ask for the verification link and check the name and expiry date.',
+  'Be careful with guaranteed rankings or guaranteed lead numbers.',
+];
+
+export default function StandardsPage() {
   return (
-    <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black overflow-hidden relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHero
-          eyebrow="Awards"
-          title="Certified Excellence."
-          description="A selection of our certifications mapping globally recognized standards in UI/UX and Ads Performance."
-          ctaText="Review Our Accreditations"
-          ctaLink="/contact"
+          eyebrow="Quality Standards"
+          title="The Standards We Work To"
+          description="Good work should be easy to check. These are the standards we apply to websites, SEO and advertising."
+          ctaText="Talk to Us"
+          ctaLink="/contact/"
         />
 
-        <div className="py-20 border-t border-gray-200 dark:border-gray-800">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
-            <div>
-              <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">Our Commitment to Industry Standards</h2>
-              <p className="text-lg text-gray-600 dark:text-gray-400 mb-6">
-                At Growthik Media, excellence isn't just a goal - it's our baseline. We consistently invest in certifications and training to ensure our Pune-based team remains at the bleeding edge of digital marketing and web engineering.
-              </p>
-              <p className="text-lg text-gray-600 dark:text-gray-400">
-                From Google Ads Search and Display certifications to advanced Next.js architecture and UI/UX design awards, our recognition reflects our dedication to delivering measurable ROI for our clients globally.
-              </p>
-            </div>
-            <div className="bg-white dark:bg-zinc-900 p-8 rounded-3xl border border-gray-200 dark:border-zinc-800 shadow-xl">
-              <h3 className="text-xl font-bold mb-4 text-red-500">Why Certifications Matter</h3>
-              <ul className="space-y-4">
-                {[
-                  "Guaranteed adherence to latest platform algorithms",
-                  "Verified expertise in conversion rate optimization",
-                  "Access to beta features and priority platform support",
-                  "Proven track record in high-performance web engineering"
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <div className="w-5 h-5 rounded-full bg-red-500/10 flex items-center justify-center shrink-0 mt-1">
-                      <div className="w-2 h-2 rounded-full bg-red-500" />
-                    </div>
-                    <span className="text-gray-700 dark:text-gray-300 font-medium">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+        <section className="py-16 border-t border-gray-200 dark:border-gray-800">
+          <h2 className="text-3xl font-black mb-8 text-gray-900 dark:text-white">What We Check</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {standards.map((item) => (
+              <div key={item.title} className="p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-gray-200 dark:border-zinc-800">
+                <h3 className="text-lg font-bold mb-2 text-gray-900 dark:text-white">{item.title}</h3>
+                <p className="text-gray-600 dark:text-gray-400 leading-relaxed">{item.text}</p>
+              </div>
+            ))}
           </div>
+        </section>
 
-          <div className="text-center bg-zinc-100 dark:bg-zinc-900/50 p-12 rounded-3xl border border-dashed border-gray-300 dark:border-zinc-800">
-            <h2 className="text-2xl text-gray-500 font-bold mb-4 uppercase tracking-widest">Digital Accreditation Portal</h2>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              Our full gallery of digital certificates from Google, HubSpot and Meta is currently being synchronized. This portal will allow you to verify our active credentials in real-time.
-            </p>
-          </div>
-        </div>
+        <section className="py-16 border-t border-gray-200 dark:border-gray-800 max-w-3xl">
+          <h2 className="text-3xl font-black mb-6 text-gray-900 dark:text-white">How to Verify an Agency</h2>
+          <p className="text-lg text-gray-600 dark:text-gray-400 mb-6">
+            Use this list for any agency you are considering, including ours.
+          </p>
+          <ul className="list-disc pl-5 space-y-3 text-gray-700 dark:text-gray-300">
+            {checks.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p className="mt-8 text-gray-600 dark:text-gray-400">
+            See our <Link href="/portfolio/" className="text-red-600 font-bold hover:underline">portfolio</Link>, read{' '}
+            <Link href="/success-stories/testimonials/" className="text-red-600 font-bold hover:underline">client testimonials</Link> or{' '}
+            <Link href="/audit/" className="text-red-600 font-bold hover:underline">request a free audit</Link>.
+          </p>
+        </section>
       </div>
     </div>
   );

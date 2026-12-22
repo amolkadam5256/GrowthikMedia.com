@@ -42,6 +42,12 @@ const getStoredUserId = () => {
   return id;
 };
 
+// The id header lets the server mark which comments belong to this visitor.
+const fetchComments = (slug: string) =>
+  fetch(`/api/blog/${slug}/comments`, {
+    headers: { "x-comment-user": getStoredUserId() },
+  });
+
 export default function CommentSection({ slug }: CommentSectionProps) {
   const [comments, setComments] = useState<Comment[]>([]);
   const [loading, setLoading] = useState(true);
@@ -67,7 +73,7 @@ export default function CommentSection({ slug }: CommentSectionProps) {
     setCurrentUserId(getStoredUserId());
     const init = async () => {
       try {
-        const res = await fetch(`/api/blog/${slug}/comments`);
+        const res = await fetchComments(slug);
         const data = await res.json();
         if (Array.isArray(data)) {
           setComments(data);
@@ -95,7 +101,7 @@ export default function CommentSection({ slug }: CommentSectionProps) {
       
       if (res.ok) {
         setSuccess(true);
-        const freshRes = await fetch(`/api/blog/${slug}/comments`);
+        const freshRes = await fetchComments(slug);
         const freshData = await freshRes.json();
         if (Array.isArray(freshData)) {
           setComments(freshData);
@@ -123,7 +129,7 @@ export default function CommentSection({ slug }: CommentSectionProps) {
         setEditingId(null);
         // Refresh local state
         const refresh = async () => {
-          const res = await fetch(`/api/blog/${slug}/comments`);
+          const res = await fetchComments(slug);
           const data = await res.json();
           if (Array.isArray(data)) {
             setComments(data);
@@ -182,7 +188,7 @@ export default function CommentSection({ slug }: CommentSectionProps) {
   };
 
   const CommentItem = ({ comment, isReply = false }: { comment: Comment, isReply?: boolean }) => {
-    const isAuthor = comment.userId === currentUserId;
+    const isAuthor = Boolean(currentUserId) && comment.userId === currentUserId;
     const isEditing = editingId === comment.id;
     const avatarColor = stringToColor(comment.authorName);
 

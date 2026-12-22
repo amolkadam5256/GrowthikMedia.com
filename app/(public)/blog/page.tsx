@@ -1,6 +1,5 @@
 import { Metadata } from "next";
 import { redirect } from "next/navigation";
-import Script from "next/script";
 import BlogListingClient from "./BlogListingClient";
 import { BLOG_HUB_FAQS, getBlogCategoryPage, resolveCategorySlug } from "@/lib/blog/categories";
 import { BLOG_POSTS, getLatestPosts } from "@/lib/blog/data";
@@ -108,19 +107,19 @@ export default async function BlogPage({
 
   return (
     <>
-      <Script
+      <script
         id="blog-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(listingSchema) }}
       />
-      <Script
+      <script
         id="blog-breadcrumb-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(buildBreadcrumbSchema("/blog/")),
         }}
       />
-      <Script
+      <script
         id="blog-faq-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(BLOG_HUB_FAQS)) }}

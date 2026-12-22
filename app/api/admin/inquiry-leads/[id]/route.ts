@@ -1,10 +1,14 @@
 import { NextResponse } from "next/server";
 import { db as prisma } from "@/lib/db";
+import { requireAdmin } from "@/lib/admin-auth";
 
 export async function PUT(
   request: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const p = await params;
     const { id } = p;
@@ -35,6 +39,9 @@ export async function DELETE(
   request: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const p = await params;
     const { id } = p;

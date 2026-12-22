@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { sendUnifiedEmail } from "@/lib/mailer";
 import { db as prisma } from "@/lib/db";
 import { sendSlackAlert } from "@/lib/slack";
+import { validateLead } from "@/lib/form-guard";
 
 /**
  * Unified Email API Route
@@ -11,6 +12,10 @@ import { sendSlackAlert } from "@/lib/slack";
 export async function POST(req: Request) {
   try {
     const body = await req.json();
+    const invalid = validateLead(body);
+    if (invalid) {
+      return NextResponse.json({ success: false, error: invalid }, { status: 400 });
+    }
     const { name, email, phone, message, subject, formType = "General Inquiry" } = body;
 
     // 1. Validation

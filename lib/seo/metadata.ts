@@ -1,5 +1,29 @@
 import type { Metadata } from "next";
-import { CONTACT_INFO } from "@/constants/contact";
+import { BUSINESS_GEO, CONTACT_INFO } from "@/constants/contact";
+
+/**
+ * Site-wide GEO (generative engine optimisation) tags.
+ * geo.* and ICBM are legacy location hints. The ai-* names are experimental and
+ * not part of any published standard, so visible content and JSON-LD stay the
+ * primary source. Keep every value consistent with constants/contact.ts.
+ */
+const GEO_META = {
+  "geo.region": "IN-MH",
+  "geo.placename": "Pune, Maharashtra, India",
+  "geo.position": `${BUSINESS_GEO.latitude};${BUSINESS_GEO.longitude}`,
+  ICBM: `${BUSINESS_GEO.latitude}, ${BUSINESS_GEO.longitude}`,
+  "ai-entity":
+    "Growthik Media; Digital Marketing Agency; SEO; Local SEO; Google Ads; Meta Ads; Web Development; Branding; Pune; India",
+  "ai-summary":
+    "Growthik Media is a Pune-based digital marketing and web development agency offering SEO, Google Ads, Meta Ads, branding and website development.",
+  "ai-category": "Digital Marketing Agency, SEO Services, Web Development, Branding",
+  "ai-industry": "Food & Gifting, Ethnic Fashion, Healthcare & Wellness, Real Estate, Education, Ecommerce",
+  "ai-brand": "Growthik Media",
+  "ai-purpose": "Helping businesses in Pune and across India get enquiries through search, ads and better websites.",
+  "ai-keyphrase": "digital marketing agency in Pune, SEO company in Pune, Google Ads agency Pune, website development Pune",
+  "ai-context": "Digital Marketing, SEO, AEO, GEO, Paid Media, Web Development, Pune, India",
+  copyright: `© ${CONTACT_INFO.companyName}`,
+} as const;
 
 export const SITE_CONFIG = {
   name: CONTACT_INFO.companyName,
@@ -101,7 +125,7 @@ export function buildMetadata({
     },
     other: {
       "google-site-verification": "ybGEytV5_yuay3YAScOKEMjM1ZsreR4YgA1ex4oqEMs",
-      "x-robots-tag": noIndex ? "noindex" : "index,follow",
+      ...GEO_META,
       "ai-agent-discovery": "/llms.txt",
       "llms-txt": "https://www.growthikmedia.com/llms.txt",
       "google-adsense-account": "ca-pub-2209927581524030",

@@ -146,7 +146,7 @@ export const BLOG_POSTS: BlogPost[] = [
     trending: true,
     metaTitle: "Cockroach Janta Party Viral Marketing Case Study 2026",
     metaDescription:
-      "Explore the Cockroach Janta Party viral marketing case study, how CJP gained attention in 2026, and the digital marketing lessons businesses can learn from its rise.",
+      "How the Cockroach Janta Party went viral in 2026, and the digital marketing lessons businesses can learn from its rise.",
     seoKeywords: [
       "Cockroach Janta Party viral marketing case study",
       "Cockroach Janta Party case study",
@@ -243,7 +243,7 @@ export const BLOG_POSTS: BlogPost[] = [
     likesCount: 0,
     featured: true,
     trending: true,
-    metaTitle: "Real Estate SEO Pune: 2026 Strategy for Developers | Growthik",
+    metaTitle: "Real Estate SEO in Pune: 2026 Guide | Growthik Media",
     metaDescription: "Dominate Pune's property search market. A deep-dive guide for real estate developers into local SEO, technical property schema and intent-led lead generation.",
     seoKeywords: [
       "real estate SEO Pune",

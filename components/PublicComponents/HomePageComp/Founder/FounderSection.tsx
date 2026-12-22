@@ -87,7 +87,7 @@ const FounderSection = () => {
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="mailto:info@growthikmedia.com"
+                href="mailto:growthikmedia@gmail.com"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-(--color-primary) hover:border-(--color-primary) transition-all"
               >
                 <Globe className="w-5 h-5" />
@@ -170,7 +170,7 @@ const FounderSection = () => {
                   Full Story <ArrowRight className="ml-2 w-4 h-4" />
                 </Button>
               </Link>
-              <Link href="/contact">
+              <Link href="/contact/">
                 <Button
                   variant="outline"
                   className="rounded-full px-10 py-4 font-black uppercase tracking-widest text-xs border-2"

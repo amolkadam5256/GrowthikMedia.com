@@ -31,39 +31,6 @@ export default function ChatLeadDetailsPage() {
     } catch (err) {
       console.error("Error fetching lead:", err);
       setError("Could not load lead information.");
-
-      // Fallback data logic if API fails
-      const fallbackLead: ChatLead = {
-        id: leadId as string,
-        name: "Shabdbramh and Co",
-        email: "shabdbramh.co@gmail.com",
-        phone: "919876543210",
-        status: "NEW",
-        createdAt: new Date().toISOString(),
-        score: 59,
-        sessions: [
-          {
-            id: "s1",
-            createdAt: new Date().toISOString(),
-            messages: [
-              {
-                id: "m1",
-                text: "Hello, I am interested in your services.",
-                sender: "user",
-                createdAt: new Date().toISOString(),
-              },
-              {
-                id: "m2",
-                text: "Welcome! How can we help you today?",
-                sender: "bot",
-                createdAt: new Date(Date.now() + 30000).toISOString(),
-              },
-            ],
-          },
-        ],
-      };
-      setLead(fallbackLead);
-      setSelectedSessionId(fallbackLead.sessions[0].id);
     } finally {
       setLoading(false);
     }

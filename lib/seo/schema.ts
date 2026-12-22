@@ -1,4 +1,4 @@
-import { BUSINESS_GEO, CONTACT_INFO, INDEXABLE_SOCIAL_PROFILES, STRUCTURED_DATA_IDS } from "@/constants/contact";
+import { BUSINESS_GEO, CONTACT_INFO, INDEXABLE_SOCIAL_PROFILES, OPENING_HOURS_SPECIFICATION, STRUCTURED_DATA_IDS } from "@/constants/contact";
 
 export function buildOrganizationSchema() {
   return {
@@ -10,7 +10,23 @@ export function buildOrganizationSchema() {
     url: CONTACT_INFO.website,
     logo: `${CONTACT_INFO.website}/brand/growthik-media-transparent-logo.png`,
     description:
-      "Growthik Media is an AI-powered growth engineering company that builds predictable revenue systems through SEO, paid media, branding and web development.",
+      "Growthik Media is a Pune-based digital marketing and web development agency offering SEO, Google Ads, Meta Ads, branding and website development.",
+    foundingDate: "2020",
+    founder: {
+      "@type": "Person",
+      name: "Amol Kadam",
+      jobTitle: "Founder & Digital Marketing Strategist",
+      url: "https://www.linkedin.com/in/amolkadam77/",
+    },
+    knowsAbout: [
+      "Search engine optimization",
+      "Local SEO",
+      "Generative engine optimization",
+      "Google Ads",
+      "Meta Ads",
+      "Web development",
+      "Branding",
+    ],
     email: CONTACT_INFO.email.info,
     telephone: CONTACT_INFO.phone.primary,
     address: {
@@ -58,6 +74,11 @@ export function buildLocalBusinessSchema() {
     url: CONTACT_INFO.website,
     telephone: CONTACT_INFO.phone.primary,
     priceRange: "$$",
+    openingHoursSpecification: OPENING_HOURS_SPECIFICATION,
+    areaServed: [
+      { "@type": "City", name: "Pune" },
+      { "@type": "Country", name: "India" },
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: `${CONTACT_INFO.address.line1}, ${CONTACT_INFO.address.line2}, Warje`,

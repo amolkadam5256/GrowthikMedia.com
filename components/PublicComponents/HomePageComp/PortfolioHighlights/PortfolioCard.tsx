@@ -1,15 +1,11 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-
-import { StaticImageData } from "next/image";
 
 interface PortfolioCardProps {
   category: string;
   title: string;
-  image: string | StaticImageData;
   link: string;
   metric?: string;
   delay?: number;
@@ -18,7 +14,6 @@ interface PortfolioCardProps {
 export default function PortfolioCard({
   category,
   title,
-  image,
   link,
   metric,
   delay = 0,
@@ -27,7 +22,7 @@ export default function PortfolioCard({
 
   return (
     <div
-      className="relative group h-[520px] w-full"
+      className="relative group h-full min-h-[340px] w-full"
       data-aos="fade-up"
       data-aos-delay={delay}
       onMouseEnter={() => setIsHovered(true)}
@@ -82,23 +77,14 @@ export default function PortfolioCard({
           </h3>
         </div>
 
-        {/* Image Area */}
-        <div className="relative flex-grow mx-8 overflow-hidden bg-(--surface-secondary) group-hover:shadow-lg transition-all duration-700">
-          <Image
-            src={image}
-            alt={title}
-            fill
-            className="object-cover transition-transform duration-1000 group-hover:scale-110"
-          />
-          {/* Performance Metric Badge */}
+        {/* Performance Metric */}
+        <div className="flex-grow px-8 flex items-end">
           {metric && (
-            <div className="absolute top-4 left-4 bg-(--color-primary) text-white p-3 shadow-xl z-20 group-hover:scale-110 transition-transform duration-500">
+            <div className="bg-(--color-primary) text-white p-3 shadow-xl">
               <span className="text-xs font-bold uppercase tracking-widest block opacity-70 mb-0.5">
                 Performance
               </span>
-              <span className="text-lg font-black whitespace-nowrap">
-                {metric}
-              </span>
+              <span className="text-lg font-black">{metric}</span>
             </div>
           )}
         </div>

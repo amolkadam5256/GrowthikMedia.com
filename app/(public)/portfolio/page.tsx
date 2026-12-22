@@ -5,9 +5,9 @@ import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientP
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
 export const metadata: Metadata = {
-  title: 'Web Design & Digital Marketing Portfolio | Growthik Media - Pune',
+  title: 'Web Design & Marketing Portfolio | Growthik Media Pune',
   description:
-    'See Growthik Media\'s portfolio of 30+ web design, SEO & digital marketing projects across Pune and India. Real results for real businesses. View our client work!',
+    'See web design, SEO and digital marketing work by Growthik Media for businesses in Pune and across India, with case studies and campaign results.',
   keywords:
     'digital marketing portfolio pune, web design portfolio pune, SEO case studies pune, Growthik Media projects, website development portfolio India, marketing agency work samples, web app portfolio pune, branding portfolio India',
   alternates: {
@@ -72,7 +72,7 @@ export default function PortfolioPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(portfolioSchema) }}
       />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Header Section */}
         <section className="text-center md:text-left mb-16 flex flex-col md:flex-row items-end justify-between gap-8 pt-8">
@@ -117,7 +117,7 @@ export default function PortfolioPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/contact"
+              href="/contact/"
               className="inline-block px-8 py-4 bg-red-600 text-white font-bold rounded-xl hover:bg-red-700 transition-colors"
             >
               Start Your Project
@@ -131,7 +131,7 @@ export default function PortfolioPage() {
           </div>
         </section>
 
-      </main>
+      </div>
     </div>
   );
 }

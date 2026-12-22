@@ -1,28 +1,28 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
-import { Award, CheckCircle2, ArrowRight } from "lucide-react";
+import { Award, ArrowRight } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
+import ServiceDetails from "@/components/PublicComponents/common/ServiceDetails";
 
 const slug = "branding-consulting";
 const title = "Brand Consulting Agency in Pune | Growthik Media";
 const description = "Expert branding consulting for Pune businesses. Brand audits, rebranding strategy and actionable brand growth roadmaps.";
 const h1 = "Brand Consulting Agency in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
-const features = ["Brand Audit", "Rebranding Strategy", "Brand Roadmap", "Competitor Benchmarking", "Brand Health Check", "Consulting Sessions"];
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
-  openGraph: { title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+  openGraph: {
+    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function BrandingConsultingPage() {
   const service = "Branding Consulting";
   return (
     <>
-      <Script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      <script id={`schema-${slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Service", serviceType: service, provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` }, areaServed: { "@type": "City", name: "Pune" }})}} />
-      <main className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
+      <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
@@ -36,30 +36,12 @@ export default function BrandingConsultingPage() {
               We understand that brand consistency is your biggest hurdle. That's why Growthik Media builds branding systems designed specifically for your needs.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-              <Link href="/contact" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link>
+              <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Book Your Free Strategy Call <ArrowRight className="w-5 h-5" /></Link>
             </div>
           </div>
         </header>
-        <section className="px-6 lg:px-12 py-20 bg-(--background)">
-          <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)">Scale Your Brand With Precision {service}</h2>
-              <div className="w-16 h-1.5 bg-(--color-primary) mb-8"></div>
-              <p className="text-(--text-secondary) font-medium text-lg mb-6 leading-relaxed">
-                Generic consulting doesn't work. As a specialist operating in this sector, we've engineered a predictable branding matrix. Our focus is entirely on increasing your brand value.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {features.map((feature, idx) => (
-                <div key={idx} className="bg-(--surface) p-6 rounded-2xl border border-(--border)">
-                  <CheckCircle2 className="w-10 h-10 text-(--color-primary) mb-4" />
-                  <h3 className="font-bold text-lg mb-2 text-(--text-primary)">{feature}</h3>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      </main>
+        <ServiceDetails slug="branding-consulting" name="Branding Consulting" />
+      </div>
     </>
   );
 }

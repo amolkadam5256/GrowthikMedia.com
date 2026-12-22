@@ -9,6 +9,7 @@ const pageRoots = [path.join(root, "app")];
 const contentFiles = [
   "constants/contact.ts",
   "constants/faqData.ts",
+  "constants/serviceContent.ts",
   "constants/locationData.ts",
   "lib/blog/data.ts",
   "lib/data/portfolio.ts",
@@ -37,6 +38,10 @@ function routeFromPage(file) {
   if (parts.some((part) => part.startsWith("_"))) return null;
   parts = parts.filter((part) => !part.startsWith("("));
   if (parts.includes("[leadId]")) return null;
+  // Permanently redirected to /services/ in next.config.ts.
+  if (parts.join("/") === "services/digital-marketing") return null;
+  // Returns 404 until a branding project is added to lib/data/portfolio.ts.
+  if (parts.join("/") === "portfolio/branding-work") return null;
   parts = parts.map((part) => {
     if (part === "[slug]") return "[slug]";
     if (part === "[seoStrategy]") return "[seoStrategy]";

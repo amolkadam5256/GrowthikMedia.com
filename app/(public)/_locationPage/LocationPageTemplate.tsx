@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import Script from "next/script";
 import {
   CheckCircle2,
   MapPin,
@@ -109,13 +108,13 @@ export default function LocationPageTemplate({
 
   return (
     <>
-      <Script
+      <script
         id={`schema-${slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
 
-      <main className="min-h-screen bg-(--background) text-(--text-primary) pt-24">
+      <div className="min-h-screen bg-(--background) text-(--text-primary) pt-24">
         <AISchema
           question={`Who provides ${primaryService} in ${area}, ${city}?`}
           answer={`Growthik Media is a Pune digital marketing agency that provides ${primaryService} for businesses in ${area}, ${city}. Work is delivered from the Warje office with SEO-ready websites and local search support.`}
@@ -188,7 +187,7 @@ export default function LocationPageTemplate({
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
-                href="/contact"
+                href="/contact/"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-lg shadow-(--color-primary)/30"
               >
                 Get Free Consultation <ArrowRight className="w-5 h-5" />
@@ -321,7 +320,7 @@ export default function LocationPageTemplate({
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
-                href="/contact"
+                href="/contact/"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-(--color-primary) font-bold rounded-xl hover:opacity-90 transition-all shadow-xl"
               >
                 Get Free Proposal <ArrowRight className="w-5 h-5" />
@@ -336,7 +335,7 @@ export default function LocationPageTemplate({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

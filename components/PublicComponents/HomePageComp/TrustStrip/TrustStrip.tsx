@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Star } from "lucide-react";
@@ -13,9 +12,7 @@ export interface ClientItem {
   headline: string;
   highlightText: string;
   description: string;
-  caseStudyUrl: string;
-  logo?: string;
-  logoBg?: string;
+  caseStudyUrl?: string;
 }
 
 export const namedClients: ClientItem[] = [
@@ -26,18 +23,13 @@ export const namedClients: ClientItem[] = [
     highlightText: "built in Pune",
     description: "Corporate gifting site, quotation flow and WhatsApp enquiries.",
     caseStudyUrl: "/portfolio/reet-foods-corporate-gifting-website",
-    logo: "/images/portfolio/reet-foods-logo.png",
-    logoBg: "bg-black",
   },
   {
-    id: "mind-spa-global",
-    name: "Mind Spa Global",
-    headline: "Mind Spa Global,",
-    highlightText: "Healthcare & Wellness",
+    id: "healthcare-wellness",
+    name: "Healthcare & Wellness",
+    headline: "Healthcare",
+    highlightText: "& Wellness",
     description: "Paid advertising, Meta & Google Ads and qualified lead generation.",
-    caseStudyUrl: "/portfolio/mind-spa-global-paid-advertising-lead-generation",
-    logo: "/images/portfolio/mind-spa-global-dr-dipti.png",
-    logoBg: "bg-gray-200",
   },
   {
     id: "house-of-bunkar",
@@ -46,8 +38,6 @@ export const namedClients: ClientItem[] = [
     highlightText: "Ethnic Fashion & Sarees",
     description: "Social media management, reels production and Meta Ads campaigns.",
     caseStudyUrl: "/portfolio/house-of-bunkar-digital-marketing-case-study",
-    logo: "/images/portfolio/house-of-bunkar-logo.png",
-    logoBg: "bg-white p-0.5",
   },
   {
     id: "pcmc-lead-gen",
@@ -59,18 +49,17 @@ export const namedClients: ClientItem[] = [
   },
 ];
 
-const logos: { name: string; logo?: string; logoBg?: string }[] = [
-  { name: "Reet Foods", logo: "/images/portfolio/reet-foods-logo.png", logoBg: "bg-black" },
-  { name: "Mind Spa Global", logo: "/images/portfolio/mind-spa-global-dr-dipti.png", logoBg: "bg-white" },
-  { name: "House of Bunkar", logo: "/images/portfolio/house-of-bunkar-logo.png", logoBg: "bg-white" },
-  { name: "Ethnic Fashion" },
-  { name: "Healthcare & Wellness" },
-  { name: "Pune Startups" },
-  { name: "Real Estate" },
-  { name: "Ecommerce Brands" },
-  { name: "Food & Beverage" },
-  { name: "Education" },
-  { name: "B2B Companies" },
+const clientsAndIndustries: string[] = [
+  "Reet Foods",
+  "House of Bunkar",
+  "Ethnic Fashion",
+  "Healthcare & Wellness",
+  "Pune Startups",
+  "Real Estate",
+  "Ecommerce Brands",
+  "Food & Beverage",
+  "Education",
+  "B2B Companies",
 ];
 
 const TrustStrip = React.memo(() => {
@@ -155,19 +144,7 @@ const TrustStrip = React.memo(() => {
               transition={{ duration: 0.18 }}
             >
               <div className="flex items-center justify-center md:justify-start gap-2.5 mb-2.5">
-                {activeClient.logo ? (
-                  <div className={`relative w-8 h-8 rounded-full overflow-hidden border border-(--border) shadow-xs shrink-0 ${activeClient.logoBg || "bg-white"}`}>
-                    <Image
-                      src={activeClient.logo}
-                      alt={`${activeClient.name} logo`}
-                      width={32}
-                      height={32}
-                      className="object-contain w-full h-full"
-                    />
-                  </div>
-                ) : (
-                  <span className="w-2 h-2 rounded-full bg-(--color-primary)" />
-                )}
+                <span className="w-2 h-2 rounded-full bg-(--color-primary)" />
                 <span className="text-xs font-bold uppercase tracking-wider text-(--text-secondary)">
                   {activeClient.name}
                 </span>
@@ -183,12 +160,14 @@ const TrustStrip = React.memo(() => {
               </p>
 
               <div className="mt-4 flex items-center justify-center md:justify-start gap-4">
-                <Link
-                  href={activeClient.caseStudyUrl}
-                  className="inline-flex text-sm font-bold text-(--color-primary) hover:underline"
-                >
-                  View case study &rarr;
-                </Link>
+                {activeClient.caseStudyUrl && (
+                  <Link
+                    href={activeClient.caseStudyUrl}
+                    className="inline-flex text-sm font-bold text-(--color-primary) hover:underline"
+                  >
+                    View case study &rarr;
+                  </Link>
+                )}
                 <Link
                   href="/portfolio"
                   className="inline-flex text-xs font-semibold text-(--text-secondary) hover:text-(--color-primary) transition-colors"
@@ -264,29 +243,14 @@ const TrustStrip = React.memo(() => {
                 duration: 40,
               }}
             >
-              {[...logos, ...logos].map((item, index) => (
+              {[...clientsAndIndustries, ...clientsAndIndustries].map((item, index) => (
                 <span
                   key={index}
                   className="inline-flex items-center grayscale hover:grayscale-0 hover:text-(--text-primary) transition-all duration-300 cursor-default select-none"
                 >
-                  {item.logo ? (
-                    <span
-                      className={`relative w-12 h-12 md:w-14 md:h-14 rounded-2xl overflow-hidden border border-(--border) shadow-xs shrink-0 inline-flex items-center justify-center p-1.5 ${item.logoBg || "bg-white"}`}
-                      title={item.name}
-                    >
-                      <Image
-                        src={item.logo}
-                        alt={item.name}
-                        width={56}
-                        height={56}
-                        className="object-contain w-full h-full"
-                      />
-                    </span>
-                  ) : (
-                    <span className="text-2xl md:text-3xl font-bold text-(--text-secondary)">
-                      {item.name}
-                    </span>
-                  )}
+                  <span className="text-2xl md:text-3xl font-bold text-(--text-secondary)">
+                    {item}
+                  </span>
                 </span>
               ))}
             </motion.div>

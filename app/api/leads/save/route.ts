@@ -1,12 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
 import { db as prisma } from "@/lib/db";
 import { sendEmail, TEAM_EMAILS, getAdminNotificationHTML, getUserAutoReplyHTML } from "@/lib/mailer";
+import { validateLead } from "@/lib/form-guard";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: NextRequest) {
   try {
-    const { name, email, phone, service } = await request.json();
+    const data = await request.json();
+    const invalid = validateLead(data);
+    if (invalid) return NextResponse.json({ error: invalid }, { status: 400 });
+    const { name, email, phone, service } = data;
 
     // 1. Save to DB
     const inquiry = await prisma.inquiry.create({

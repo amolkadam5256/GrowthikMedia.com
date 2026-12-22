@@ -31,7 +31,7 @@ const data = JSON.parse(fs.readFileSync(latestJsonPath, 'utf8'));
 const BRAND = {
   name: 'Growthik Media',
   website: 'https://www.growthikmedia.com',
-  email: 'info@growthikmedia.com',
+  email: 'growthikmedia@gmail.com',
   phone: '+91 80557 54054',
   address: 'Warje, Pune, Maharashtra 411058, India',
   gradientStart: '#D90B1C',

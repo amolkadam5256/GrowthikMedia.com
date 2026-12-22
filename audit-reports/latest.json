@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
   "summary": {
-    "total": 97,
+    "total": 96,
     "healthy": 91,
     "errors": 0,
-    "warnings": 7,
+    "warnings": 6,
     "new": 0,
     "fixed": 0,
     "healthScore": 98
@@ -159,23 +159,6 @@
       "noindex": false,
       "errors": [],
       "warnings": []
-    },
-    {
-      "url": "https://www.growthikmedia.com/portfolio/mind-spa-global-paid-advertising-lead-generation/",
-      "status": 200,
-      "responseTime": 195,
-      "title": "Mind Spa Global — Paid Advertising & Lead Generation - Case Study | Growthik Media",
-      "metaDesc": "Strategic Meta Ads, Google Search campaigns and structured lead qualification funnel for psychology consultations and Neuro Mind Gym programmes in Pune and Mumbai.",
-      "h1": "Mind Spa Global — Paid Advertising & Lead Generation",
-      "canonical": "https://www.growthikmedia.com/portfolio/mind-spa-global-paid-advertising-lead-generation/",
-      "wordCount": 4437,
-      "links": 53,
-      "missingAlt": 0,
-      "noindex": false,
-      "errors": [],
-      "warnings": [
-        "Title too long (>70 chars)"
-      ]
     },
     {
       "url": "https://www.growthikmedia.com/portfolio/reet-foods-corporate-gifting-website/",

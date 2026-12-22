@@ -1,10 +1,9 @@
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
-import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: `Refund & Cancellation Policy | Growthik Media - SEO & Digital Marketing Agency Pune`,
-  description: `Read the Refund and Cancellation Policy for Growthik Media. We provide transparent, results-driven SEO and digital marketing services in Pune, India. Learn about our local SEO and digital service refund terms.`,
+  title: `Refund & Cancellation Policy | Growthik Media`,
+  description: `Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.`,
   alternates: {
     canonical: "https://www.growthikmedia.com/refund-policy/",
   },
@@ -50,7 +49,7 @@ export default function RefundPolicy() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": CONTACT_INFO.companyName,
-    "image": "https://www.growthikmedia.com/logo.png",
+    "image": "https://www.growthikmedia.com/brand/growthik-media-transparent-logo.png",
     "@id": "https://www.growthikmedia.com/",
     "url": "https://www.growthikmedia.com/",
     "telephone": CONTACT_INFO.phone.primary,
@@ -82,12 +81,12 @@ export default function RefundPolicy() {
 
   return (
     <>
-      <Script
+      <script
         id="faq-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <Script
+      <script
         id="local-business-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}

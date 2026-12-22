@@ -190,7 +190,6 @@ export const navigationData: {
             items: [
               { href: "/portfolio", label: "All Portfolio", featured: true },
               { href: "/portfolio/website-projects", label: "Website Projects" },
-              { href: "/portfolio/branding-work", label: "Branding Work" },
               {
                 href: "/portfolio/social-media-creatives",
                 label: "Social Media Creatives",
@@ -213,8 +212,8 @@ export const navigationData: {
                 label: "Client Success Stories",
               },
               { href: "/success-stories/testimonials", label: "Client Testimonials" },
-              { href: "/success-stories/awards", label: "Awards & Recognition" },
-              { href: "/success-stories/media", label: "Media Coverage" },
+              { href: "/success-stories/awards", label: "Quality Standards" },
+              { href: "/success-stories/media", label: "Media Kit" },
             ],
           },
         ],
@@ -368,12 +367,11 @@ export const navigationData: {
         items: [
           { href: "/portfolio", label: "All Portfolio" },
           { href: "/portfolio/website-projects", label: "Website Projects" },
-          { href: "/portfolio/branding-work", label: "Branding Work" },
           { href: "/portfolio/social-media-creatives", label: "Social Media" },
           { href: "/portfolio/case-studies", label: "Case Studies" },
           { href: "/success-stories", label: "Success Stories" },
           { href: "/success-stories/testimonials", label: "Testimonials" },
-          { href: "/success-stories/awards", label: "Awards" },
+          { href: "/success-stories/awards", label: "Quality Standards" },
         ],
       },
     ],

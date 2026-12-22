@@ -1,10 +1,14 @@
 import { NextResponse } from "next/server";
 import { sendEmail, TEAM_EMAILS } from "@/lib/mailer";
+import { requireAdmin } from "@/lib/admin-auth";
 
 /**
  * API to send a test email from the Admin Template System
  */
 export async function POST(req: Request) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const { subject, body, recipient, type } = await req.json();
 

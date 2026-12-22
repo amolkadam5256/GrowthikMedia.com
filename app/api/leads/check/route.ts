@@ -21,10 +21,8 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    return NextResponse.json({
-      exists: !!existingInquiry,
-      name: existingInquiry?.name || null,
-    });
+    // Public endpoint: never return who the lead is, only that one exists.
+    return NextResponse.json({ exists: !!existingInquiry });
   } catch (error) {
     console.error("Check lead error:", error);
     return NextResponse.json(

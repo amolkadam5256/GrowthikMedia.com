@@ -108,7 +108,7 @@ export default function Footer() {
       icon: FiShoppingCart,
     },
     {
-      href: "/services/google-ads/",
+      href: "/services/ppc-google-ads/",
       label: "Google Ads agency",
       icon: FiGlobe,
     },
@@ -315,7 +315,7 @@ export default function Footer() {
               </div>
 
               <Link
-                href="/contact"
+                href="/contact/"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-[#D90B1C] hover:bg-[#F22E52] text-white rounded-xl font-semibold transition-all shadow-lg hover:shadow-xl hover:scale-105 group"
               >
                 Get Started Today
@@ -372,6 +372,26 @@ export default function Footer() {
                     } transition-colors`}
                 >
                   Terms & Conditions
+                </Link>
+                <span className={isDark ? "text-gray-700" : "text-gray-300"}>
+                  •
+                </span>
+                <Link
+                  href="/refund-policy/"
+                  className={`${isDark ? "hover:text-[#D90B1C]" : "hover:text-[#D90B1C]"
+                    } transition-colors`}
+                >
+                  Refund Policy
+                </Link>
+                <span className={isDark ? "text-gray-700" : "text-gray-300"}>
+                  •
+                </span>
+                <Link
+                  href="/shipping-policy/"
+                  className={`${isDark ? "hover:text-[#D90B1C]" : "hover:text-[#D90B1C]"
+                    } transition-colors`}
+                >
+                  Shipping Policy
                 </Link>
               </div>
 

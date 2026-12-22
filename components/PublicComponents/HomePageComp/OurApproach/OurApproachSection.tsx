@@ -164,7 +164,7 @@ export default function OurApproachSection() {
 
             {/* CTA Button */}
             <div className="pt-4" data-aos="fade-up" data-aos-delay="200">
-              <Link href="/contact"
+              <Link href="/contact/"
                 className="inline-block px-8 py-4 font-semibold text-white transition-all duration-300 hover:shadow-lg hover:scale-105"
                 style={{
                   backgroundColor: "var(--color-primary)",
