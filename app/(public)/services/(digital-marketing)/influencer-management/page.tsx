@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/influencer-management/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "Influencer Management Agency Pune | Growthik Media",
     description: "Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
     url: `${CONTACT_INFO.website}/services/influencer-management/`,

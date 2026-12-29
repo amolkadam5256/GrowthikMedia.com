@@ -196,9 +196,9 @@ export default function ServicePage() {
               ))}
             </ul>
             <div className="p-6 bg-(--background) rounded-xl border border-(--border)">
-              <h4 className="font-bold mb-4 text-sm uppercase tracking-widest text-(--text-primary)">
+              <h3 className="font-bold mb-4 text-sm uppercase tracking-widest text-(--text-primary)">
                 We help you rank for:
-              </h4>
+              </h3>
               <div className="flex flex-wrap gap-2">
                 {[
                   "Full-Stack Solutions Company in Pune",

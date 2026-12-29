@@ -95,7 +95,7 @@ const HeroHeadline = () => {
                   size="lg"
                   className="rounded-full px-8 py-3 md:px-12 md:py-4 text-base md:text-lg font-bold text-white shadow-2xl hover:shadow-3xl transition-all transform hover:-translate-y-1 flex items-center gap-2 border-0"
                   style={{ backgroundColor: "#d90b1c" }}
-                  fbEvent="Contact"
+                  fbEvent="cta_intent"
                   fbEventData={{ content_name: 'Hero Strategy Call' }}
                 >
                   Book Your Free Strategy Call

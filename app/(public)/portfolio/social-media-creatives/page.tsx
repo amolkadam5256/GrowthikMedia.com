@@ -6,7 +6,7 @@ import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/co
 
 export const metadata: Metadata = {
   title: 'Social Media Creatives & Ads | Growthik Media',
-  description: 'High-performing social media campaigns bridging aesthetics and conversion.',
+  description: 'See social media creatives, reels and Meta Ads campaigns by Growthik Media for Pune businesses, with the case study behind each project.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/social-media-creatives/',
   },
@@ -34,7 +34,7 @@ export default function SocialMediaPage() {
         <PageHero
           eyebrow="Social Media Creatives"
           title="Scroll-Stopping Content."
-          description="A selection of high-impact visual campaigns built for Instagram, LinkedIn and Facebook."
+          description="A selection of high-impact visual campaigns built for Instagram and Facebook."
           ctaText="Discuss Campaigns"
           ctaLink="/contact/"
         />

@@ -81,12 +81,14 @@ const TestimonialSection = React.memo(() => {
           <div className="flex gap-4" data-aos="fade-left">
             <button
               onClick={prev}
+              aria-label="Previous testimonial"
               className="w-14 h-14 border-2 border-(--color-primary) text-(--color-primary) hover:bg-(--color-primary) hover:text-white transition-all duration-300 flex items-center justify-center group"
             >
               <ChevronLeft className="w-6 h-6 group-hover:-translate-x-1 transition-transform" />
             </button>
             <button
               onClick={next}
+              aria-label="Next testimonial"
               className="w-14 h-14 border-2 border-(--color-primary) text-(--color-primary) hover:bg-(--color-primary) hover:text-white transition-all duration-300 flex items-center justify-center group"
             >
               <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />

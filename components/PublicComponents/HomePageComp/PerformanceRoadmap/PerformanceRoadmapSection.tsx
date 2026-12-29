@@ -128,7 +128,7 @@ const PerformanceRoadmapSection = () => {
         <div className="mt-16 text-center" data-aos="fade-up">
           <Link
             href="/contact/"
-            onClick={() => trackEvent("Lead", { content_name: "90-Day Growth Plan CTA" })}
+            onClick={() => trackEvent("cta_intent", { content_name: "90-Day Growth Plan CTA" })}
             className="inline-block border-2 border-(--color-primary) text-(--text-primary) px-10 py-4 font-bold uppercase tracking-wider hover:bg-(--color-primary) hover:text-white transition-all duration-300"
           >
             Start Your 90-Day Growth Plan

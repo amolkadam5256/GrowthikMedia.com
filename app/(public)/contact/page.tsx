@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-cover.png",
         width: 1200,
         height: 630,
         alt: "Contact Growthik Media - Digital Marketing Agency Pune",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Contact Digital Marketing Agency in Pune | Growthik Media",
     description:
       "Connect with Growthik Media - Pune's top digital marketing agency for SEO, Google Ads, social media & web design. Book your free strategy consultation today!",
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     creator: "@growthikmedia",
   },
   robots: {

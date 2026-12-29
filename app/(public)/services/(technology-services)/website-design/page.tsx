@@ -16,7 +16,7 @@ const features = ["Mobile-First Design", "UX/UI Design", "Conversion Optimizatio
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function WebsiteDesignPage() {
   const service = "Website Design";

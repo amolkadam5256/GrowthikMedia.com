@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FiPlus, FiMinus } from "react-icons/fi";
 import { MdPhone, MdEmail, MdLocationOn } from "react-icons/md";
 import { CONTACT_INFO } from "@/constants/contact";
+import { ThemeToggleButton } from "./ThemeToggleButton";
 import React, { useState, useEffect } from "react";
 
 interface NavItemData {
@@ -179,6 +180,10 @@ export function MobileNavigation({
             <span className="text-sm font-medium">
               {CONTACT_INFO.address.full}
             </span>
+          </div>
+          <div className="flex items-center justify-between md:hidden">
+            <span className="text-sm font-medium">Light / dark mode</span>
+            <ThemeToggleButton />
           </div>
         </div>
       </div>

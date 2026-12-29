@@ -49,9 +49,17 @@ export async function GET(request: Request) {
       const header = [
         "ID,Name,Email,Phone,Subject,Message,Status,Created At,Updated At",
       ];
-      const rows = inquiries.map((i: any) => {
-        return `"${i.id}","${(i.name || "").replace(/"/g, '""')}","${(i.email || "").replace(/"/g, '""')}","${i.phone || ""}","${(i.subject || "").replace(/"/g, '""')}","${(i.message || "").replace(/"/g, '""')}","${i.status}","${i.createdAt.toISOString()}","${i.updatedAt.toISOString()}"`;
-      });
+      // Quote every cell. A leading ' stops Excel running visitor text as a formula.
+      const cell = (value: unknown) => {
+        const text = String(value ?? "");
+        const safe = /^[=+\-@\t\r]/.test(text) && !/^\+?[\d\s()-]+$/.test(text) ? `'${text}` : text;
+        return `"${safe.replace(/"/g, '""')}"`;
+      };
+      const rows = inquiries.map((i) =>
+        [i.id, i.name, i.email, i.phone, i.subject, i.message, i.status, i.createdAt.toISOString(), i.updatedAt.toISOString()]
+          .map(cell)
+          .join(","),
+      );
       const csv = [header, ...rows].join("\n");
       return new NextResponse(csv, {
         headers: {

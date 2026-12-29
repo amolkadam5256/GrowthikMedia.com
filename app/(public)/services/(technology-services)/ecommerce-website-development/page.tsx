@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "E-commerce Development Pune" }]
+    images: [{ url: "/og-cover.png", width: 1200, height: 630, alt: "E-commerce Development Pune" }]
   }};
 
 export default function EcommerceWebsiteDevelopmentPage() {

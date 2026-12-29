@@ -83,7 +83,7 @@ export async function generateMetadata({
         type: "website",
         images: [
           {
-            url: "/og-image.png",
+            url: "/og-cover.png",
             width: 1200,
             height: 630,
             alt: category.h1,
@@ -94,7 +94,7 @@ export async function generateMetadata({
         card: "summary_large_image",
         title: category.metaTitle,
         description: category.metaDescription,
-        images: ["/og-image.png"],
+        images: ["/og-cover.png"],
       },
     };
   }
@@ -559,7 +559,7 @@ export default async function BlogDetailPage({
               <CommentSection slug={slug} />
             </article>
 
-            <BlogArticleRail related={related} category={serviceCategory} />
+            <BlogArticleRail related={related} category={serviceCategory} hasFaq={faqs.length > 0} />
           </div>
         </div>
 

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Send, PhoneIncoming } from "lucide-react";
+import { getLeadSource } from "@/lib/attribution";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -26,7 +27,7 @@ export default function ContactForm() {
       const res = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, formType: "Contact Form (Quick)" }),
+        body: JSON.stringify({ ...formData, formType: "Contact Form (Quick)", lead_source: getLeadSource() }),
       });
 
       if (res.ok) {

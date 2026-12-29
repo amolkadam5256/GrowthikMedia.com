@@ -152,7 +152,7 @@ export const metadata: Metadata = {
   alternates: { canonical: canonicalUrl },
   robots: { index: true, follow: true },
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title,
     description,
     url: canonicalUrl,

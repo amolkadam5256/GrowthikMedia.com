@@ -4,7 +4,6 @@ import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Star } from "lucide-react";
-import { Counter } from "@/components/PublicComponents/ui/GCounter";
 
 export interface ClientItem {
   id: string;
@@ -190,21 +189,17 @@ const TrustStrip = React.memo(() => {
               rel="noopener noreferrer"
               className="group flex items-center gap-3 bg-(--surface) px-5 py-3 rounded-full shadow-sm border border-(--border) hover:border-(--color-primary) hover:shadow-md transition-all duration-300 cursor-pointer shrink-0"
             >
-              <div className="flex gap-1">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star
-                    key={star}
-                    size={20}
-                    className="fill-yellow-400 text-yellow-400"
-                  />
-                ))}
-              </div>
+              <Star
+                size={20}
+                aria-hidden="true"
+                className="fill-yellow-400 text-yellow-400"
+              />
               <div className="flex flex-col leading-none">
                 <span className="text-sm font-bold text-(--text-primary) group-hover:text-(--color-primary) transition-colors">
-                  <Counter value={5} suffix=".0 Rating" />
+                  Read Our Reviews
                 </span>
                 <span className="text-[10px] text-(--text-secondary) uppercase tracking-wider transition-colors">
-                  Google Reviews
+                  On Google
                 </span>
               </div>
             </a>

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { sendEmail, TEAM_EMAILS } from "@/lib/mailer";
 import { sendSlackAlert } from "@/lib/slack";
+import { db } from "@/lib/db";
 import { escapeHtml, validateLead } from "@/lib/form-guard";
 
 export async function POST(req: Request) {
@@ -12,12 +13,35 @@ export async function POST(req: Request) {
     }
     const { email, name } = data;
 
+    // Keep subscribers with the other inquiries, so they show in the admin panel.
+    let stored = false;
+    try {
+      await db.inquiry.create({
+        data: {
+          name: name?.trim() || "Newsletter subscriber",
+          email,
+          subject: "Newsletter Subscription",
+          message: "Source: Newsletter form",
+        },
+      });
+      stored = true;
+    } catch (dbError) {
+      console.error("Subscribe DB error:", dbError);
+    }
+
     // 1. Notification to Team
-    await sendEmail({
+    const teamResult = await sendEmail({
       to: TEAM_EMAILS[0],
       subject: `New Blog Subscriber: ${email}`,
       html: `<p>New newsletter subscriber: <strong>${escapeHtml(email)}</strong>${name ? ` (Name: ${escapeHtml(name)})` : ""}</p>`,
     });
+
+    if (!stored && !teamResult.success) {
+      return NextResponse.json(
+        { success: false, error: "We could not subscribe you right now. Please try again later." },
+        { status: 503 },
+      );
+    }
 
     // 2. Welcome to User
     const userHtml = `

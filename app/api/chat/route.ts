@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+import { after, NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { formatKnowledgeContext, retrieveKnowledge } from "@/lib/ai/knowledge/retriever";
 
@@ -407,8 +407,9 @@ export async function POST(req: NextRequest) {
     if (sessionId && !sessionId.startsWith("fallback-")) {
       const lastUserMessage = messages[messages.length - 1];
 
-      // We run this in the background to keep the UI fast
-      (async () => {
+      // Runs after the reply is sent. after() keeps the serverless function
+      // alive until it finishes; a bare promise is cut off on Vercel.
+      after(async () => {
         try {
           // Verify session exists
           const session = await db.chatSession.findUnique({
@@ -489,7 +490,7 @@ export async function POST(req: NextRequest) {
         } catch (dbError) {
           console.error("Delayed DB Logging Error:", dbError);
         }
-      })();
+      });
     }
 
     return NextResponse.json({ reply });

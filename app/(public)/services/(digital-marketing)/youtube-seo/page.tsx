@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/youtube-seo/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "YouTube Video SEO Services in Pune | Growthik Media",
     description:
       "Dominate video search with expert YouTube Video SEO services in Pune. Growthik Media helps you rank higher, increase views and grow your channel content.",

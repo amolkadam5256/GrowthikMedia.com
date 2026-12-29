@@ -45,6 +45,7 @@ export default function GrowthAudit() {
             Most businesses fly blind when it comes to their digital growth. Our experts manually analyze 50+ data points to build your roadmap to market dominance in Pune.
           </p>
           
+          <h2 className="sr-only">What you get</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
              <div className="p-4 bg-(--background) border border-(--border) rounded-2xl">
                 <ShieldCheck className="w-8 h-8 text-(--color-primary) mb-3" />

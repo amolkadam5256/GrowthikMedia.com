@@ -25,7 +25,7 @@ export const metadata: Metadata = buildMetadata({
     "Pune digital marketing agency",
     "Growthik Media",
   ],
-  image: "/og-image.png",
+  image: "/og-cover.png",
   type: "website",
 });
 

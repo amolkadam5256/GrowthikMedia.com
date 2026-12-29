@@ -7,7 +7,7 @@ export async function POST(request: NextRequest) {
   try {
     const { identifier } = await request.json();
 
-    if (!identifier) {
+    if (typeof identifier !== "string" || !identifier.trim()) {
       return NextResponse.json(
         { error: "Missing identifier" },
         { status: 400 },
@@ -17,7 +17,10 @@ export async function POST(request: NextRequest) {
     // Search for a lead with this email OR phone in the inquiries table
     const existingInquiry = await prisma.inquiry.findFirst({
       where: {
-        OR: [{ email: identifier }, { phone: identifier }],
+        OR: [
+          { email: { equals: identifier.trim(), mode: "insensitive" } },
+          { phone: identifier.trim() },
+        ],
       },
     });
 

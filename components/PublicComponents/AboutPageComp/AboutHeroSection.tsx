@@ -172,9 +172,9 @@ const AboutHeroSection = () => {
                       {service.icon}
                     </div>
                     <div>
-                      <h4 className="font-bold text-(--text-primary) text-xs leading-tight">
+                      <h3 className="font-bold text-(--text-primary) text-xs leading-tight">
                         {service.title}
-                      </h4>
+                      </h3>
                       <p className="text-[10px] text-(--text-secondary) leading-tight">
                         {service.desc}
                       </p>

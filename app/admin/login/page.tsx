@@ -29,11 +29,7 @@ export default function AdminLoginPage() {
         setLoginSuccess(true);
         router.push("/admin/dashboard");
       } else {
-        setError(
-          data.details
-            ? `${data.error}: ${data.details}`
-            : data.error || "Login failed",
-        );
+        setError(data.error || "Login failed");
       }
     } catch {
       setError("An error occurred. Please try again.");

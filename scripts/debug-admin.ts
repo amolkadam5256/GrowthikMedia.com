@@ -3,7 +3,7 @@ import bcrypt from "bcryptjs";
 
 async function checkAdmin() {
   const email = "admingrowthikmedia.com";
-  const password = "Admin@123";
+  const password = process.env.ADMIN_PASSWORD ?? "";
 
   console.log("Checking admin in DB...");
   const admin = await db.admin.findUnique({

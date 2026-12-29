@@ -3,7 +3,7 @@ import bcrypt from "bcryptjs";
 
 async function resetAdmin() {
   const email = "admingrowthikmedia.com";
-  const newPassword = "Admin@123";
+  const newPassword = process.env.ADMIN_PASSWORD ?? "";
   const hashedPassword = await bcrypt.hash(newPassword, 10);
 
   console.log("Resetting admin password for:", email);

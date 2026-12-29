@@ -16,7 +16,7 @@ const features = ["Instagram Reel Strategy", "LinkedIn Authority Building", "Met
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function SocialMediaMarketingPage() {
   const service = "Social Media Marketing";
@@ -59,7 +59,7 @@ export default function SocialMediaMarketingPage() {
                  ].map((item, idx) => (
                    <div key={idx} className="p-4 bg-(--surface) rounded-2xl border border-(--border)">
                      <item.icon className="w-6 h-6 text-(--color-primary) mb-2" />
-                     <h4 className="font-bold text-sm">{item.title}</h4>
+                     <h3 className="font-bold text-sm">{item.title}</h3>
                      <p className="text-xs text-(--text-secondary)">{item.desc}</p>
                    </div>
                  ))}

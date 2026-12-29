@@ -103,7 +103,7 @@ export default function HeroSection() {
                   <div className="w-3 h-3 bg-green-500 rounded-full"></div>
                 </div>
                 <div className="text-(--text-secondary) font-mono text-[10px] uppercase tracking-widest font-bold">
-                  Growth Analytics &bull; Live
+                  What We Track
                 </div>
               </div>
 
@@ -116,14 +116,14 @@ export default function HeroSection() {
                       <Users className="w-5 h-5 text-red-600" />
                     </div>
                     <p className="text-[10px] text-(--text-secondary) font-bold tracking-widest uppercase mb-1">
-                      Traffic Growth
+                      Every Month
                     </p>
                     <p className="text-4xl font-black text-(--text-primary)">
-                      +312%
+                      Leads
                     </p>
                     <div className="mt-2 text-[10px] font-bold text-green-500 flex items-center gap-1">
                       <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-ping"></span>
-                      Real-time scaling
+                      Calls, forms, WhatsApp
                     </div>
                   </div>
                 </div>
@@ -138,7 +138,7 @@ export default function HeroSection() {
                     <div className="rounded-full w-full bg-red-600/60 h-[65%] hover:scale-y-110 transition-transform origin-bottom cursor-pointer"></div>
                   </div>
                   <div className="mt-2 text-[10px] text-(--text-secondary) font-bold text-center uppercase tracking-tighter">
-                    Revenue Milestone
+                    Example Chart
                   </div>
                 </div>
 

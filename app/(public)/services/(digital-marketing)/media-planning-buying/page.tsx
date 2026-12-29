@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/media-planning-buying/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "Expert Media Planning and Buying Pune | Growthik Media",
     description: "Maximize your ad spend with expert media planning and buying in Pune. Our data-driven digital media strategy ensures your brand reaches the right audience.",
     url: `${CONTACT_INFO.website}/services/media-planning-buying/`,

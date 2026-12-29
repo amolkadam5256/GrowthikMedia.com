@@ -29,7 +29,7 @@ const processSteps = [
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function BrandNamePage() {
   const service = "Brand Naming";
@@ -99,7 +99,7 @@ export default function BrandNamePage() {
                 <div className="relative z-20 bg-(--surface) border border-(--border) p-8 rounded-full shadow-[0_0_60px_-15px_var(--color-primary)] w-64 h-64 flex flex-col items-center justify-center text-center transform hover:scale-105 transition-transform duration-500">
                   <Sparkles className="w-10 h-10 text-(--color-primary) mb-3 animate-pulse" />
                   <div className="text-[10px] font-bold text-(--text-secondary) uppercase tracking-widest mb-1">Generated Name</div>
-                  <h3 className="text-3xl font-black text-(--text-primary) bg-clip-text text-transparent bg-linear-to-r from-(--text-primary) to-(--text-secondary)">Growthik</h3>
+                  <p className="text-3xl font-black text-(--text-primary) bg-clip-text text-transparent bg-linear-to-r from-(--text-primary) to-(--text-secondary)">Growthik</p>
                   <div className="mt-4 px-3 py-1 bg-(--surface-secondary) rounded-full text-[10px] font-bold text-green-500 uppercase border border-(--border)">100% Unique</div>
                 </div>
 

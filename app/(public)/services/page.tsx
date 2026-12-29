@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-cover.png",
         width: 1200,
         height: 630,
         alt: "Digital Marketing & Web Development Services in Pune - Growthik Media"}]},
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: "Digital Marketing & Web Development Services in Pune",
     description:
       "Digital marketing and web development services for Pune businesses.",
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     creator: "@growthikmedia"}};
 
 export default function ServicesPage() {

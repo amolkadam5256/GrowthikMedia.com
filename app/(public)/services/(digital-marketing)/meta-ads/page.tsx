@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Meta Ads Agency Pune" }]
+    images: [{ url: "/og-cover.png", width: 1200, height: 630, alt: "Meta Ads Agency Pune" }]
   }};
 
 export default function MetaAdsPage() {
@@ -77,7 +77,7 @@ export default function MetaAdsPage() {
                  ].map((item, idx) => (
                     <div key={idx} className="p-4 bg-(--surface) rounded-2xl border border-(--border)">
                       <item.icon className="w-6 h-6 text-(--color-primary) mb-2" />
-                      <h4 className="font-bold text-sm">{item.title}</h4>
+                      <h3 className="font-bold text-sm">{item.title}</h3>
                       <p className="text-xs text-(--text-secondary)">{item.desc}</p>
                     </div>
                  ))}

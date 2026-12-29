@@ -2,7 +2,8 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { trackEvent, trackMetaStandardEvent, trackWhatsAppClick, trackPhoneCall, fireGoogleAdsConversion, GOOGLE_ADS_CONVERSIONS } from "@/lib/analytics";
+import { trackEvent, trackWhatsAppClick, trackPhoneCall, fireGoogleAdsConversion, GOOGLE_ADS_CONVERSIONS } from "@/lib/analytics";
+import { captureLeadSource } from "@/lib/attribution";
 
 function getPageGroup(pathname: string) {
   if (pathname === "/") return "home";
@@ -62,10 +63,6 @@ function getReferrerSource(referrer: string) {
   }
 }
 
-function textIncludes(value: string, terms: string[]) {
-  return terms.some((term) => value.includes(term));
-}
-
 function getElementLabel(element: HTMLElement) {
   return (
     element.getAttribute("aria-label") ||
@@ -79,6 +76,7 @@ export default function PageViewTracker() {
   const pathname = usePathname();
 
   useEffect(() => {
+    captureLeadSource();
     const page_group = getPageGroup(pathname);
     const referrer_source =
       typeof document !== "undefined"
@@ -182,9 +180,6 @@ export default function PageViewTracker() {
       const href =
         clickable instanceof HTMLAnchorElement ? clickable.href || "" : "";
       const label = getElementLabel(clickable);
-      const actionText = `${label} ${href} ${
-        clickable.dataset.analyticsEvent || ""
-      }`.toLowerCase();
       const commonParams = {
         page_path: pathname,
         page_group: getPageGroup(pathname),
@@ -219,13 +214,11 @@ export default function PageViewTracker() {
           cta_text: label,
         });
 
-        // Map to Meta Pixel 'Contact' or 'Lead'
-        if (href.includes("/audit")) {
-          trackEvent("Lead", { content_name: `Audit Request: ${label}` });
-          fireGoogleAdsConversion(GOOGLE_ADS_CONVERSIONS.lead, { content_name: `Audit Request: ${label}` });
-        } else if (!href.includes("wa.me") && !href.includes("api.whatsapp.com") && !href.startsWith("tel:")) {
-          trackEvent("Contact", { content_name: `Contact Click: ${label}` });
-          fireGoogleAdsConversion(GOOGLE_ADS_CONVERSIONS.contact, { content_name: `Contact Click: ${label}` });
+        // A click is only interest. "Lead" is sent by trackLead() after a form
+        // is accepted; WhatsApp and phone clicks send "Contact" below.
+        if (href.startsWith("mailto:")) {
+          trackEvent("Contact", { content_name: "Email Click", content_category: "email" });
+          fireGoogleAdsConversion(GOOGLE_ADS_CONVERSIONS.contact, { content_name: "Email Click" });
         }
       }
 
@@ -235,57 +228,6 @@ export default function PageViewTracker() {
           content_name: label,
           content_category: href.includes("/services/") ? "Service" : href.includes("/portfolio/") ? "Portfolio" : "Blog",
           content_type: "product",
-        });
-      }
-
-      if (textIncludes(actionText, ["add to cart", "cart"])) {
-        trackMetaStandardEvent("AddToCart", {
-          ...commonParams,
-          content_category: "Commerce",
-        });
-      }
-
-      if (textIncludes(actionText, ["wishlist", "save for later", "bookmark"])) {
-        trackMetaStandardEvent("AddToWishlist", {
-          ...commonParams,
-          content_category: "Commerce",
-        });
-      }
-
-      if (
-        textIncludes(actionText, [
-          "checkout",
-          "book consultation",
-          "book a call",
-          "schedule call",
-          "claim my free growth audit",
-        ])
-      ) {
-        trackMetaStandardEvent("InitiateCheckout", {
-          ...commonParams,
-          content_category: "Lead Funnel",
-        });
-      }
-
-      if (textIncludes(actionText, ["payment", "billing", "card details"])) {
-        trackMetaStandardEvent("AddPaymentInfo", {
-          ...commonParams,
-          content_category: "Commerce",
-        });
-      }
-
-      if (textIncludes(actionText, ["purchase", "buy now", "pay now", "order"])) {
-        trackMetaStandardEvent("Purchase", {
-          ...commonParams,
-          content_category: "Commerce",
-          currency: "INR",
-        });
-      }
-
-      if (textIncludes(actionText, ["donate", "donation", "contribute"])) {
-        trackMetaStandardEvent("Donate", {
-          ...commonParams,
-          content_category: "Donation",
         });
       }
 

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/real-estate-website-development/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "Real Estate Website Development in Pune | Growthik Media",
     description: "Capture high-intent leads with specialized real estate website development in Pune. CRM integration, MLS mapping and virtual tours.",
     url: `${CONTACT_INFO.website}/services/real-estate-website-development/`,

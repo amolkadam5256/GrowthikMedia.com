@@ -50,7 +50,7 @@ const TechStackSection = () => {
   ];
 
   return (
-    <section className="py-24 border-b border-(--border) bg-(--background) overflow-hidden relative">
+    <section id="tech" className="scroll-mt-24 py-24 border-b border-(--border) bg-(--background) overflow-hidden relative">
       {/* Subtle Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[300px] bg-(--color-primary)/5 blur-[100px] pointer-events-none" />
 

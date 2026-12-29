@@ -6,7 +6,7 @@ import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/co
 
 export const metadata: Metadata = {
   title: 'In-Depth Case Studies | Growthik Media',
-  description: 'A deep dive into how we constructed robust software solutions and scaled digital agencies.',
+  description: 'Read Growthik Media case studies: a corporate gifting website, social media for an ethnic wear store, and Meta Ads lead generation in PCMC.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/case-studies/',
   },
@@ -33,7 +33,7 @@ export default function CaseStudiesPage() {
         <PageHero
           eyebrow="Case Studies"
           title="See The Deep Method."
-          description="Read full architectural breakdowns and growth stories for our biggest projects in Real Estate, E-Commerce and Healthcare."
+          description="Read how we planned, built and measured our work in corporate gifting, ethnic fashion and retirement living."
           ctaText="Discuss Complex Tech"
           ctaLink="/contact/"
         />

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Send, Target, Globe, Wallet } from "lucide-react";
+import { getLeadSource } from "@/lib/attribution";
 
 export default function AuditRequestForm() {
   const [formData, setFormData] = useState({
@@ -28,7 +29,7 @@ export default function AuditRequestForm() {
       const res = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, formType: "Audit Request (Minimal)" }),
+        body: JSON.stringify({ ...formData, formType: "Audit Request (Minimal)", lead_source: getLeadSource() }),
       });
 
       if (res.ok) {

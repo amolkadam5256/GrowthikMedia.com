@@ -5,7 +5,6 @@ import {
   MapPin,
   ArrowRight,
   Phone,
-  Star,
   Award,
   Users,
   TrendingUp,
@@ -168,9 +167,9 @@ export default function LocationPageTemplate({
                   color: "text-green-500",
                 },
                 {
-                  icon: Star,
-                  label: "5-Star Rated Agency",
-                  color: "text-yellow-500",
+                  icon: CheckCircle2,
+                  label: "Pune-Based Team",
+                  color: "text-green-500",
                 },
                 {
                   icon: Award,

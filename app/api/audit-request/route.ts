@@ -32,8 +32,8 @@ export async function POST(req: Request) {
         data: {
           name,
           email,
-          phone: phone || null,
-          subject: `Audit: ${finalBusiness}`,
+          phone: phone ? String(phone).slice(0, 191) : null,
+          subject: `Audit: ${finalBusiness}`.slice(0, 191),
           message: fullMessage,
           status: "NEW",
         },
@@ -43,7 +43,7 @@ export async function POST(req: Request) {
       console.error("❌ DB Logging Error:", e);
     }
 
-    await sendUnifiedEmail({
+    const { adminResult } = await sendUnifiedEmail({
       userEmail: email,
       userName: name,
       adminSubject: `New Audit Request: ${finalBusiness} [${finalWebsite}]`,
@@ -68,6 +68,14 @@ export async function POST(req: Request) {
         { label: "Goal", value: finalGoal },
       ],
     });
+
+    // The lead must reach us by at least one route before we confirm it.
+    if (!inquiryId && !adminResult.success) {
+      return NextResponse.json(
+        { success: false, error: "We could not send your request. Please call or WhatsApp us on +91 80557 54054." },
+        { status: 503 },
+      );
+    }
 
     return NextResponse.json({ success: true, message: "Audit booked! Check your email for confirmation." });
   } catch (error) {

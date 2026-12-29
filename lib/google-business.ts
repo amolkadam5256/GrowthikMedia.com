@@ -82,27 +82,43 @@ export async function replyToReview(authClient: any, reviewName: string, replyTe
   }
 }
 
+/** Uses Groq, the same provider as the site chat, or Gemini when Groq is not set up. */
+async function generateText(prompt: string): Promise<string> {
+  if (process.env.GROQ_API_KEY) {
+    const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${process.env.GROQ_API_KEY}`,
+      },
+      body: JSON.stringify({
+        model: process.env.GROQ_MODEL || "openai/gpt-oss-20b",
+        messages: [{ role: "user", content: prompt }],
+        temperature: 0.7,
+        max_completion_tokens: 700,
+        reasoning_effort: "low",
+        include_reasoning: false,
+      }),
+    });
+    if (!response.ok) throw new Error(`Groq returned ${response.status}`);
+    const data = await response.json();
+    return (data.choices?.[0]?.message?.content ?? "").trim();
+  }
+
+  const apiKey = process.env.GEMINI_API_KEY;
+  if (!apiKey) throw new Error("Set GROQ_API_KEY or GEMINI_API_KEY to generate review replies.");
+  const model = new GoogleGenerativeAI(apiKey).getGenerativeModel({
+    model: process.env.GEMINI_MODEL || "gemini-1.5-flash",
+    generationConfig: { temperature: 0.7, topK: 40, topP: 0.95, maxOutputTokens: 200 },
+  });
+  return (await model.generateContent(prompt)).response.text().trim();
+}
+
 /**
  * Generates a professional, locally-aware AI response for a review.
  * Adapts tone based on rating and ensures Google Policy compliance.
  */
 export async function generateAIResponse(rating: string, comment: string | null) {
-  const apiKey = process.env.GEMINI_API_KEY;
-  if (!apiKey || apiKey === "PASTE_YOUR_GEMINI_KEY_HERE") {
-    throw new Error("GEMINI_API_KEY is not configured or is using the placeholder.");
-  }
-
-  const genAI = new GoogleGenerativeAI(apiKey);
-  const model = genAI.getGenerativeModel({
-    model: "gemini-1.5-flash",
-    generationConfig: {
-      temperature: 0.7,
-      topK: 40,
-      topP: 0.95,
-      maxOutputTokens: 200,
-    }
-  });
-
   const prompt = `
 You are the owner of Growthik Media, a Pune-based digital marketing and branding agency, replying to a Google review.
 
@@ -184,8 +200,7 @@ Reply:
 `;
 
   try {
-    const result = await model.generateContent(prompt);
-    const text = result.response.text().trim();
+    const text = await generateText(prompt);
 
     // Safety check: Ensure we didn't get an empty or broken response
     if (!text || text.length < 5) {
@@ -194,7 +209,7 @@ Reply:
 
     return text;
   } catch (error: any) {
-    console.error("Gemini Generation Error:", error.message);
+    console.error("Review reply generation error:", error.message);
     throw new Error(`AI Response Generation Failed: ${error.message}`);
   }
 }

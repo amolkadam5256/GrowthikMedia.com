@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI-Powered SEO & Backlink Strategy for Pune Businesses",
     description: "The ultimate guide to generating high-authority backlinks for Pune-based AI and SEO services.",
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
   },
 };
 

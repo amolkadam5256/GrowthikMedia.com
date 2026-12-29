@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import { Send, CheckCircle2, ChevronDown } from "lucide-react";
 import { trackContact, trackEvent, trackLead } from "@/lib/analytics";
+import { getLeadSource } from "@/lib/attribution";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -49,7 +50,7 @@ export default function ContactForm() {
         headers: { "Content-Type" : "application/json" },
         body: JSON.stringify({
           ...formData,
-          formType: "Detailed Contact Form",
+          formType: "Detailed Contact Form", lead_source: getLeadSource(),
           subject: `Enquiry from ${formData.name} about ${formData.service || "General"}`
         }),
       });

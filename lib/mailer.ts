@@ -514,7 +514,9 @@ export function getAdminReplyHTML(bodyText: string): string {
 // ═══════════════════════════════════════════════════════════════════════════════
 // TEMPLATE 4 - Review Thank You (sent when a Google review is processed)
 // ═══════════════════════════════════════════════════════════════════════════════
-export function getReviewThankYouHTML(name: string, rating: string, reply: string): string {
+export function getReviewThankYouHTML(rawName: string, rating: string, rawReply: string): string {
+  const name = escapeHtml(rawName);
+  const reply = escapeHtml(rawReply);
   const stars = "★".repeat(parseInt(rating) || 5) + "☆".repeat(5 - (parseInt(rating) || 5));
 
   const inner = `

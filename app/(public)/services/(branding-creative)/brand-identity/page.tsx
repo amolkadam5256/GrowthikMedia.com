@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: canonical},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: title,
     description: description,
     url: canonical,

@@ -16,7 +16,7 @@ export const metadata: Metadata = buildMetadata({
     "digital marketing agency Pune",
     "Growthik Media",
   ],
-  image: "/og-image.png",
+  image: "/og-cover.png",
   type: "website",
 });
 
@@ -51,7 +51,7 @@ export default function Home() {
               "name": "Growthik Media",
               "alternateName": "Growthik Media Digital Marketing Agency Pune",
               "description": "Growthik Media is a Pune-based digital marketing agency offering SEO, Google Ads, Meta Ads, performance marketing and website development for businesses across Pune and India.",
-              "image": "https://www.growthikmedia.com/og-image.png",
+              "image": "https://www.growthikmedia.com/og-cover.png",
               "url": "https://www.growthikmedia.com",
               "telephone": "+918055754054",
               "email": "growthikmedia@gmail.com",

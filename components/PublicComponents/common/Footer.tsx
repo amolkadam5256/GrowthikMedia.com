@@ -493,7 +493,7 @@ export default function Footer() {
       {showScrollTop && (
         <button
           onClick={scrollToTop}
-          className={`fixed bottom-1 right-3 sm:bottom-1 sm:right-6 p-2 sm:p-3 transition-all transform hover:scale-110 z-50 group ${isDark ? "text-white" : "text-black"
+          className={`fixed bottom-20 right-4 sm:bottom-1 sm:right-6 p-2 sm:p-3 transition-all transform hover:scale-110 z-50 group ${isDark ? "text-white" : "text-black"
             }`}
           aria-label="Scroll to top"
         >

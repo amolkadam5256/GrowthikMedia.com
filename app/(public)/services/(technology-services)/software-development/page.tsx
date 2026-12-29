@@ -16,7 +16,7 @@ const features = ["Custom Web Apps", "SaaS Development", "Enterprise Software", 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-image.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function SoftwareDevelopmentPage() {
   const service = "Software Development";

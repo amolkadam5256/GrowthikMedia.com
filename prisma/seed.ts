@@ -4,8 +4,12 @@ import bcrypt from "bcryptjs";
 const prisma = new PrismaClient();
 
 async function main() {
-  const adminEmail = "admin@growthikmedia.com";
-  const adminPassword = "Admin@123";
+  // No default password: anyone who can read this file could sign in with it.
+  const adminEmail = process.env.SEED_ADMIN_EMAIL?.trim().toLowerCase();
+  const adminPassword = process.env.SEED_ADMIN_PASSWORD;
+  if (!adminEmail || !adminPassword || adminPassword.length < 12) {
+    throw new Error("Set SEED_ADMIN_EMAIL and SEED_ADMIN_PASSWORD (12 or more characters) first.");
+  }
 
   // Check if admin already exists
   const existingAdmin = await prisma.admin.findUnique({

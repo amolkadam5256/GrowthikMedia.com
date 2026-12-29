@@ -3,8 +3,11 @@ generator client {
 }
 
 datasource db {
-  provider = "mysql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  // Supabase transaction pooler (port 6543), used by the website
+  url       = env("DATABASE_URL")
+  // Supabase session pooler (port 5432), used only to create or change tables
+  directUrl = env("DIRECT_URL")
 }
 
 // -------------------------------------------------------------
@@ -61,7 +64,7 @@ model Service {
   name        String
   slug        String           @unique
   description String?          @db.Text
-  content     String?          @db.LongText
+  content     String?          @db.Text
   image       String?          // Featured image
   isFeatured  Boolean          @default(false)
   order       Int              @default(0)
@@ -90,10 +93,10 @@ model PortfolioProject {
   title       String
   slug        String             @unique
   description String?            @db.Text
-  content     String?            @db.LongText
+  content     String?            @db.Text
   client      String?
   image       String?            // Main project image
-  gallery     Json?              // Array of image URLs (using Json for MySQL)
+  gallery     Json?              // Array of image URLs (stored as Json)
   date        DateTime?
   isFeatured  Boolean            @default(false)
   createdAt   DateTime           @default(now())
@@ -108,10 +111,10 @@ model BlogPost {
   title       String
   slug        String    @unique
   excerpt     String?   @db.Text
-  content     String?   @db.LongText
+  content     String?   @db.Text
   author      String?
   image       String?
-  tags        Json?     // Array of tags (using Json for MySQL)
+  tags        Json?     // Array of tags (stored as Json)
   isPublished Boolean   @default(false)
   publishedAt DateTime?
   views       Int       @default(0)

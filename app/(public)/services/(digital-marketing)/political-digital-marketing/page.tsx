@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/political-digital-marketing/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "Political Digital Marketing Pune | Growthik Media",
     description: "Win elections with the top political digital marketing agency in Pune. Professional social media management, sentiment analysis and voter outreach strategies.",
     url: `${CONTACT_INFO.website}/services/political-digital-marketing/`,

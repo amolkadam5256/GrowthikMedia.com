@@ -18,6 +18,8 @@ export async function POST(req: Request) {
     }
     const { name, email, phone, message, subject, formType = "General Inquiry" } = body;
 
+    const leadSource = typeof body.lead_source === "string" ? body.lead_source.slice(0, 1500) : "";
+
     // 1. Validation
     if (!name || !email) {
       return NextResponse.json(
@@ -33,9 +35,9 @@ export async function POST(req: Request) {
         data: {
           name,
           email,
-          phone: phone || null,
-          subject: subject || formType,
-          message: message || `Source: ${formType}`,
+          phone: phone ? String(phone).slice(0, 191) : null,
+          subject: String(subject || formType).slice(0, 191),
+          message: [message || `Source: ${formType}`, leadSource && `Lead source: ${leadSource}`].filter(Boolean).join("\n\n"),
           status: "NEW",
         },
       });
@@ -57,7 +59,7 @@ export async function POST(req: Request) {
     };
 
     // 4. Send Emails (Unified Parallel Sequence)
-    const { adminResult, userResult } = await sendUnifiedEmail({
+    const { adminResult } = await sendUnifiedEmail({
       userEmail: email,
       userName: name,
       adminSubject: adminSubject,
@@ -79,13 +81,13 @@ export async function POST(req: Request) {
     });
 
     // 6. Final Status Check
-    // If BOTH fail, it's a critical failure
-    if (!adminResult.success && !userResult.success) {
+    // The lead must be stored or emailed to the team before we confirm it.
+    // A confirmation email to the visitor alone would hide a lost lead.
+    if (!adminResult.success && !inquiryId) {
       return NextResponse.json({ 
         success: false, 
-        error: "Failed to send notification emails. Please contact us directly.",
-        inquiryId
-      }, { status: 500 });
+        error: "We could not send your request. Please call or WhatsApp us on +91 80557 54054.",
+      }, { status: 503 });
     }
 
     return NextResponse.json({ 

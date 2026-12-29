@@ -22,25 +22,25 @@ const AIPhilosophySection = () => {
               </p>
               <div className="space-y-4 border-l-2 border-(--border) pl-6">
                 <div>
-                  <h4 className="font-bold text-(--text-primary) uppercase text-sm">
+                  <h3 className="font-bold text-(--text-primary) uppercase text-sm">
                     AI SEO Optimization
-                  </h4>
+                  </h3>
                   <p className="text-xs text-(--text-secondary)">
                     Advanced semantic analysis for ranking domination.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-(--text-primary) uppercase text-sm">
+                  <h3 className="font-bold text-(--text-primary) uppercase text-sm">
                     Predictive Ads Scaling
-                  </h4>
+                  </h3>
                   <p className="text-xs text-(--text-secondary)">
                     Algorithmic bidding strategies for max ROI.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-(--text-primary) uppercase text-sm">
+                  <h3 className="font-bold text-(--text-primary) uppercase text-sm">
                     Conversion Intelligence
-                  </h4>
+                  </h3>
                   <p className="text-xs text-(--text-secondary)">
                     User behavior analysis to optimize funnels.
                   </p>

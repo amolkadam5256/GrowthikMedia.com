@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, Check, Send, Sparkles, Loader2 } from "lucide-react";
 import { trackEvent, trackLead, trackRegistration } from "@/lib/analytics";
+import { getLeadSource } from "@/lib/attribution";
 
 const STEPS = {
   IDENTIFY: 1, // Start with Email or Phone
@@ -190,7 +191,7 @@ const ProgressiveLeadCapture = () => {
 
     setIsLoading(true);
     try {
-      await fetch("/api/send-email", {
+      const res = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -198,9 +199,10 @@ const ProgressiveLeadCapture = () => {
           email: formData.email,
           phone: formData.phone.replace(/\D/g, ""),
           message: `Service interest: ${formData.service}`,
-          formType: "Progressive Lead Capture",
+          formType: "Progressive Lead Capture", lead_source: getLeadSource(),
         }),
       });
+      if (!res.ok) throw new Error("Lead was not accepted");
 
       localStorage.setItem("lead_completed", "true");
       trackLead("Progressive Lead Capture Success", {

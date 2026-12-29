@@ -45,7 +45,7 @@ export async function generateMetadata({
       canonical: `${CONTACT_INFO.website}/services/${seoStrategy}/`,
     },
     openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
       title: data.ogTitle,
       description: data.ogDescription,
       url: `${CONTACT_INFO.website}/services/${seoStrategy}/`,

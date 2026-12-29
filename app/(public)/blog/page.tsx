@@ -63,7 +63,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: "/og-image.png",
+          url: "/og-cover.png",
           width: 1200,
           height: 630,
           alt: "Growthik Media Blog - Digital Marketing and SEO Insights for Pune Businesses",
@@ -75,7 +75,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: PAGE_TITLE,
       description: PAGE_DESCRIPTION,
-      images: ["/og-image.png"],
+      images: ["/og-cover.png"],
       creator: "@growthikmedia",
     },
   };

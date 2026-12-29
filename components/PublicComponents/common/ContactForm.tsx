@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Send } from "lucide-react";
 import { trackContact, trackLead } from "@/lib/analytics";
+import { getLeadSource } from "@/lib/attribution";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -38,7 +39,7 @@ export default function ContactForm() {
       const response = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, formType: "Contact Form" }),
+        body: JSON.stringify({ ...formData, formType: "Contact Form", lead_source: getLeadSource() }),
       });
 
       if (response.ok) {

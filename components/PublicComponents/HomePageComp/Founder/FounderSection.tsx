@@ -56,6 +56,7 @@ const FounderSection = () => {
             <div className="mt-12 flex items-center gap-4">
               <a
                 href="https://www.linkedin.com/in/amolkadam77/"
+                aria-label="Amol Kadam on LinkedIn"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-(--color-primary) hover:border-(--color-primary) transition-all"
@@ -64,6 +65,7 @@ const FounderSection = () => {
               </a>
               <a
                 href="https://www.instagram.com/adflux_77/"
+                aria-label="Amol Kadam on Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-[#E1306C] hover:border-[#E1306C] transition-all"
@@ -72,6 +74,7 @@ const FounderSection = () => {
               </a>
               <a
                 href="https://www.facebook.com/profile.php?id=61595067885489"
+                aria-label="Amol Kadam on Facebook"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-[#1877F2] hover:border-[#1877F2] transition-all"
@@ -80,6 +83,7 @@ const FounderSection = () => {
               </a>
               <a
                 href="https://github.com/amolkadam5256"
+                aria-label="Amol Kadam on GitHub"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-(--color-primary) hover:border-(--color-primary) transition-all"
@@ -88,6 +92,7 @@ const FounderSection = () => {
               </a>
               <a
                 href="mailto:growthikmedia@gmail.com"
+                aria-label="Email Growthik Media"
                 className="p-3 bg-(--surface) border border-(--border) text-(--text-secondary) hover:text-(--color-primary) hover:border-(--color-primary) transition-all"
               >
                 <Globe className="w-5 h-5" />
@@ -125,9 +130,9 @@ const FounderSection = () => {
                 <div className="w-10 h-10 bg-(--color-primary)/10 flex items-center justify-center mb-4 group-hover:bg-(--color-primary) group-hover:text-white transition-all">
                   <Monitor className="w-5 h-5" />
                 </div>
-                <h4 className="font-black uppercase tracking-widest text-xs mb-2 text-(--text-primary)">
+                <h3 className="font-black uppercase tracking-widest text-xs mb-2 text-(--text-primary)">
                   Full Stack Developer
-                </h4>
+                </h3>
                 <p className="text-[10px] text-(--text-secondary) leading-relaxed">
                   Building fast websites and web apps in Next.js and React - the kind that actually convert visitors into customers.
                 </p>
@@ -138,9 +143,9 @@ const FounderSection = () => {
                 <div className="w-10 h-10 bg-(--color-primary)/10 flex items-center justify-center mb-4 group-hover:bg-(--color-primary) group-hover:text-white transition-all">
                   <TrendingUp className="w-5 h-5" />
                 </div>
-                <h4 className="font-black uppercase tracking-widest text-xs mb-2 text-(--text-primary)">
+                <h3 className="font-black uppercase tracking-widest text-xs mb-2 text-(--text-primary)">
                   Digital Marketing Strategy
-                </h4>
+                </h3>
                 <p className="text-[10px] text-(--text-secondary) leading-relaxed">
                   Running SEO and Google Ads campaigns that bring in real leads - not just impressions and clicks.
                 </p>
@@ -174,7 +179,7 @@ const FounderSection = () => {
                 <Button
                   variant="outline"
                   className="rounded-full px-10 py-4 font-black uppercase tracking-widest text-xs border-2"
-                  fbEvent="Contact"
+                  fbEvent="cta_intent"
                   fbEventData={{ content_name: "Founder Let's Connect" }}
                 >
                   Let&apos;s Connect

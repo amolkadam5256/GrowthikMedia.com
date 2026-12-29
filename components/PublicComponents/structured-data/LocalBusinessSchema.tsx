@@ -32,7 +32,7 @@ export default function LocalBusinessSchema() {
         "name": CONTACT_INFO.companyName,
         "url": CONTACT_INFO.website,
         "logo": `${CONTACT_INFO.website}/brand/growthik-media-transparent-logo.png`,
-        "image": `${CONTACT_INFO.website}/og-image.png`,
+        "image": `${CONTACT_INFO.website}/og-cover.png`,
         "description": "Premium Digital Marketing Agency in Pune specialized in helping brands grow through SEO, PPC and High-Performance Web Development.",
         "telephone": CONTACT_INFO.phone.primary,
         "email": CONTACT_INFO.email.info,

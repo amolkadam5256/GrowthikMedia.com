@@ -3,6 +3,7 @@
 import React, { useRef, useState } from "react";
 import { Send, Globe, Target, User, Mail } from "lucide-react";
 import { trackEvent, trackLead } from "@/lib/analytics";
+import { getLeadSource } from "@/lib/attribution";
 
 export default function AuditRequestForm() {
   const [formData, setFormData] = useState({
@@ -38,7 +39,7 @@ export default function AuditRequestForm() {
       const response = await fetch("/api/send-email", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, formType: "Audit Request (Detailed)" }),
+        body: JSON.stringify({ ...formData, formType: "Audit Request (Detailed)", lead_source: getLeadSource() }),
       });
 
       if (response.ok) {
@@ -46,12 +47,6 @@ export default function AuditRequestForm() {
         trackLead("Free SEO Audit", {
           form_type: "Audit Request (Detailed)",
           content_category: "Audit Request",
-          goal: formData.goal,
-        });
-        trackEvent("InitiateCheckout", {
-          form_type: "Audit Request (Detailed)",
-          content_category: "Lead Funnel",
-          content_name: "Free SEO Audit",
           goal: formData.goal,
         });
         setFormData({ name: "", email: "", phone: "", website: "", goal: "SEO Audit" });

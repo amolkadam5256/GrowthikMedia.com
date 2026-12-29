@@ -5,8 +5,8 @@ import PageHero from '@/components/PublicComponents/ui/PageHero';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
 export const metadata: Metadata = {
-  title: 'PPC & Meta Ads Performance Portfolio | Growthik Media',
-  description: 'View the metrics and direct lead structures of our most powerful Real Estate and Healthcare ad campaigns.',
+  title: 'Meta Ads Performance Portfolio | Growthik Media',
+  description: 'See Meta Ads campaigns by Growthik Media in Pune: reach for an ethnic fashion store and lead generation for a PCMC retirement community.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/ads-performance/',
   },
@@ -33,7 +33,7 @@ export default function AdsPerformancePage() {
         <PageHero
           eyebrow="Ads Performance"
           title="Conversion by The Numbers."
-          description="A selection of high-ROI paid media campaigns built securely over Facebook Meta, Google Ads and Native placements."
+          description="A selection of paid campaigns we ran on Facebook and Instagram, with the numbers behind them."
           ctaText="Audit My Ad Campaigns"
           ctaLink="/contact/"
         />

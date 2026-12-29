@@ -45,6 +45,13 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    if (!admin.isActive) {
+      return NextResponse.json(
+        { success: false, error: "Account is disabled" },
+        { status: 403 }
+      );
+    }
+
     // Mark OTP as used
     await db.otp.update({
       where: { id: otpRecord.id },
@@ -55,7 +62,7 @@ export async function POST(request: NextRequest) {
     const token = await createToken({
       id: admin.id,
       email: admin.email,
-      role: "ADMIN",
+      role: admin.role,
     });
 
     const response = NextResponse.json(
@@ -66,7 +73,7 @@ export async function POST(request: NextRequest) {
           id: admin.id,
           email: admin.email,
           name: admin.name,
-          role: "ADMIN",
+          role: admin.role,
         },
       },
       { status: 200 }

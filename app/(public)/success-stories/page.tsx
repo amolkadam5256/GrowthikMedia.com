@@ -7,7 +7,7 @@ import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/co
 
 export const metadata: Metadata = {
   title: 'Client Success Stories | Growthik Media',
-  description: 'Read exactly how we took brands to their peak scaling milestones globally.',
+  description: 'See how Growthik Media helped Pune businesses with websites, social media and Meta Ads, with the case study behind each success story.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/success-stories/',
   },

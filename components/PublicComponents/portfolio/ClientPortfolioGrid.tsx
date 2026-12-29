@@ -47,6 +47,7 @@ export default function ClientPortfolioGrid({ initialData }: { initialData: Port
 
   return (
     <>
+      <h2 className="sr-only">Projects</h2>
       {/* Only show filter tabs if there are multiple categories or location filters make sense */}
       {categories.length > 1 && (
         <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 mb-12">

@@ -135,6 +135,7 @@ export default function BlogCategoryPage({
 
               {posts.length > 0 ? (
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                  <h2 className="sr-only">Articles</h2>
                   {posts.map((post, idx) => (
                     <BlogCard key={post.id} post={post} variant="default" priority={idx < 2} />
                   ))}

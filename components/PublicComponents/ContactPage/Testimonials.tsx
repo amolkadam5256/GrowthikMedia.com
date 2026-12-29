@@ -56,12 +56,14 @@ export default function Testimonials() {
           <div className="flex gap-2">
             <button
               onClick={prevTestimonial}
+              aria-label="Previous testimonial"
               className="w-10 h-10 rounded-full border border-(--border) flex items-center justify-center text-(--text-primary) hover:bg-red-600 hover:text-white hover:border-red-600 transition-colors"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
             <button
               onClick={nextTestimonial}
+              aria-label="Next testimonial"
               className="w-10 h-10 rounded-full border border-(--border) flex items-center justify-center text-(--text-primary) hover:bg-red-600 hover:text-white hover:border-red-600 transition-colors"
             >
               <ChevronRight className="w-5 h-5" />
@@ -112,6 +114,8 @@ export default function Testimonials() {
             <button
               key={idx}
               onClick={() => setCurrentIndex(idx)}
+              aria-label={`Show testimonial ${idx + 1}`}
+              aria-current={idx === currentIndex}
               className={`w-2.5 h-2.5 rounded-full transition-all ${
                 idx === currentIndex
                   ? "bg-red-600 w-8"

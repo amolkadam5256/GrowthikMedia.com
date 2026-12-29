@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/social-media-promotions/"},
   openGraph: {
-    images: ["/og-image.png"],
+    images: ["/og-cover.png"],
     title: "Social Media Promotions Agency in Pune | Growthik Media",
     description: "Boost your reach with social media promotions in Pune. Targeted ad campaigns and viral marketing for businesses of all sizes.",
     url: `${CONTACT_INFO.website}/services/social-media-promotions/`,

@@ -676,41 +676,6 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
   ),
   "complete-beginner-guide-to-seo-2026": (
     <div className="blog-content">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "What is SEO?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Search Engine Optimization (SEO) is the process of improving a website's visibility on search engines like Google through organic (non-paid) results.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "Is SEO free?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "While you don't pay search engines to rank, professional SEO requires investment in strategy, content and technical optimization to achieve high rankings.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "How does local SEO help Pune businesses?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Local SEO optimizes your presence for area-specific searches like 'SEO services in Pune', helping local customers find you in the Google Map Pack.",
-                },
-              },
-            ],
-          }),
-        }}
-      />
       <p className="lead">
         Search engines are the single largest source of high-intent leads in Pune. But if you are still using 2022 tactics for a 2026 market, your business is invisible for searches like <strong>SEO services in Pune</strong>, <strong>SEO company Pune</strong> and <strong>local SEO Pune</strong>. Whether you run a startup in Baner or an established company in Viman Nagar, the old rules of "just write content" are dead.
       </p>
@@ -874,49 +839,6 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
   ),
   "search-engine-submission-guide-pune": (
     <div className="blog-content">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is search engine submission?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Search engine submission is the process of registering a website with search engines so they can crawl and index its pages."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Why is SEO important for businesses?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "SEO improves website visibility, attracts organic traffic and helps businesses reach potential customers online."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How long does SEO take to show results?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "SEO typically takes 3 to 6 months to produce noticeable ranking improvements depending on competition and strategy."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Why are backlinks important?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Backlinks signal trust and authority to search engines, helping websites achieve higher rankings."
-                }
-              }
-            ]
-          })
-        }}
-      />
       <p className="lead">
         Building a website and "waiting for traffic" is the fastest way to waste a marketing budget. In the competitive Pune market, if Google has not indexed your latest service page, location page or landing page, you effectively do not exist.
       </p>
@@ -1629,33 +1551,6 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
   ),
   "raja-shivaji-marathi-movie-bookings-pune-marketing-trend": (
     <div className="blog-content">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "Are Raja Shivaji movie bookings open in Pune?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Check BookMyShow or local theatre listings for the latest Raja Shivaji movie bookings, show timings and screens in Pune.",
-                },
-              },
-              {
-                "@type": "Question",
-                name: "How can Pune businesses use this movie trend for marketing?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Pune businesses can use local SEO pages, Marathi-first social posts, timely Meta ads, WhatsApp campaigns and respectful culture-aware offers to turn trend attention into leads.",
-                },
-              },
-            ],
-          }),
-        }}
-      />
       <p className="lead">
         In Pune, <strong>Raja Shivaji Marathi movie bookings</strong> are more than an entertainment topic. They combine cultural attention, local pride and search demand. Chhatrapati Shivaji Maharaj are an emotion for Maharashtra and smart Pune businesses can learn how attention turns into action.
       </p>
@@ -1977,32 +1872,6 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
             "@context": "https://schema.org",
             "@graph": [
               {
-                "@type": "BlogPosting",
-                "@id": "https://www.growthikmedia.com/blog/what-is-marketing-guide-pune/#article",
-                "headline": "What is Marketing? The Complete Master Guide for Pune & Warje Businesses (2026 Edition)",
-                "description": "Understand real marketing in 2026. A complete guide for businesses in Pune, Warje, and beyond covering advertising, direct marketing, personal selling, guerrilla marketing, and digital marketing strategies.",
-                "image": "https://www.growthikmedia.com/images/blog/What-Is-Marketing-Blog-Thumbnail-2026.jpg",
-                "datePublished": "2026-05-07T10:00:00Z",
-                "dateModified": "2026-05-10T10:00:00Z",
-                "author": {
-                  "@type": "Person",
-                  "name": "Amol Kadam",
-                  "url": "https://www.growthikmedia.com/about/"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "Growthik Media",
-                  "logo": {
-                    "@type": "ImageObject",
-                    "url": "https://www.growthikmedia.com/brand/growthik-media-transparent-logo.png"
-                  }
-                },
-                "mainEntityOfPage": {
-                  "@type": "WebPage",
-                  "@id": "https://www.growthikmedia.com/blog/what-is-marketing-guide-pune"
-                }
-              },
-              {
                 "@type": "FAQPage",
                 "mainEntity": [
                   {
@@ -2084,29 +1953,6 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
                       "@type": "Answer",
                       "text": "B2B (Business-to-Business) focuses on logic and long-term value for professional buyers, while B2C (Business-to-Consumer) often focuses on emotion and immediate personal benefits."
                     }
-                  }
-                ]
-              },
-              {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://www.growthikmedia.com"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Blog",
-                    "item": "https://www.growthikmedia.com/blog"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "What is Marketing Guide",
-                    "item": "https://www.growthikmedia.com/blog/what-is-marketing-guide-pune"
                   }
                 ]
               }

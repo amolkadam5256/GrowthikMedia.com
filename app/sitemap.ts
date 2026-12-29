@@ -63,6 +63,7 @@ const staticRoutes = [
   "/portfolio/case-studies",
   "/portfolio/digital-campaigns",
   "/portfolio/social-media-creatives",
+  "/portfolio/website-projects",
   "/refund-policy",
   "/shipping-policy",
   "/success-stories",
@@ -74,8 +75,9 @@ const staticRoutes = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = CONTACT_INFO.website;
-  const now = new Date();
 
+  // Only blog posts carry lastModified, because only they have a real date.
+  // Stamping every page with the build time teaches Google to ignore the field.
   const locationRoutes = Object.keys(locationMapping)
     .filter((slug) => slug !== "website-design-company-pune")
     .map((slug) => `/${slug}`);
@@ -88,7 +90,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return {
       url: `${baseUrl}${route === "" ? "" : route}/`,
-      lastModified: now,
       changeFrequency,
       priority: route === "" ? 1.0 : route === "/blog" || route === "/services" ? 0.9 : 0.8,
     };
@@ -104,7 +105,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "ai-search",
   ].map((slug) => ({
     url: `${baseUrl}/blog/${slug}/`,
-    lastModified: now,
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));

@@ -5,7 +5,7 @@
       "name": "growthik-local-safe",
       "runtimeExecutable": "env",
       "runtimeArgs": [
-        "DATABASE_URL=mysql://audit:audit@127.0.0.1:3306/audit_none",
+        "DATABASE_URL=postgresql://audit:audit@127.0.0.1:5999/audit_none",
         "EMAIL_USER=", "EMAIL_PASS=", "EMAIL_PASSWORD=", "SMTP_USER=", "SMTP_PASS=", "SLACK_WEBHOOK_URL=",
         "node", "node_modules/next/dist/bin/next", "start", "-p", "3000"
       ],

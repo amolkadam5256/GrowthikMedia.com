@@ -53,7 +53,8 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    const { name, email, password, role } = await req.json();
+    const { name, email: rawEmail, password, role } = await req.json();
+    const email = String(rawEmail ?? "").trim().toLowerCase();
 
     if (!name || !email || !password || !role) {
       return NextResponse.json(
@@ -62,8 +63,8 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const existingUser = await prisma.admin.findUnique({
-      where: { email },
+    const existingUser = await prisma.admin.findFirst({
+      where: { email: { equals: email, mode: "insensitive" } },
     });
 
     if (existingUser) {

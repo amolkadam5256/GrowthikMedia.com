@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, siteName: 'Growthik Media', images: ['/og-image.png'], type: 'website' },
+  openGraph: { title, description, url, siteName: 'Growthik Media', images: ['/og-cover.png'], type: 'website' },
 };
 
 const testimonials = [

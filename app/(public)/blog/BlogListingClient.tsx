@@ -124,6 +124,7 @@ export default function BlogListingPage({ posts }: { posts: BlogPost[] }) {
                   articles
                 </div>
 
+                <h2 className="sr-only">Articles</h2>
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                   {visiblePosts.map((post, idx) => (
                     <BlogCard

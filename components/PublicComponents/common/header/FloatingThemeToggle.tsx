@@ -15,7 +15,7 @@ export function FloatingThemeToggle() {
   if (!mounted) return null;
 
   return (
-    <div className="fixed right-0 top-1/2 -translate-y-1/2 z-100">
+    <div className="hidden md:block fixed right-0 top-1/2 -translate-y-1/2 z-100">
       <ThemeToggleButton />
     </div>
   );

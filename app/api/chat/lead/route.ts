@@ -1,9 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
+import { validateLead } from "@/lib/form-guard";
+import { getAdminNotificationHTML, sendEmail, TEAM_EMAILS } from "@/lib/mailer";
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, initialMessage } = await req.json();
+    const body = await req.json();
+    const invalid = validateLead(body);
+    if (invalid) {
+      return NextResponse.json({ error: invalid }, { status: 400 });
+    }
+    const { name, email, initialMessage } = body;
+    const phone = String(body.phone ?? "").trim().slice(0, 30);
+    if (!phone) {
+      return NextResponse.json({ error: "Please enter your contact number." }, { status: 400 });
+    }
 
     if (!name || !email || !phone) {
       return NextResponse.json(
@@ -23,7 +34,7 @@ export async function POST(req: NextRequest) {
       // 1. Find or Update Lead by Email OR Phone
       const existingLead = await db.chatLead.findFirst({
         where: {
-          OR: [{ email }, { phone }],
+          OR: [{ email: { equals: email, mode: "insensitive" } }, { phone }],
         },
       });
 
@@ -97,6 +108,20 @@ export async function POST(req: NextRequest) {
         "Database connection failed. Proceeding in fallback mode:",
         dbError.message,
       );
+
+      // Nothing was stored, so email the team or this lead is lost.
+      await sendEmail({
+        to: TEAM_EMAILS,
+        subject: `New chat lead (not saved in database): ${name}`,
+        html: getAdminNotificationHTML({
+          name,
+          email,
+          phone,
+          source: "AI Chat",
+          inquiry_id: "Not logged in DB",
+        }),
+        replyTo: email,
+      });
 
       const fallbackId = `fallback-${Date.now()}`;
       return NextResponse.json({

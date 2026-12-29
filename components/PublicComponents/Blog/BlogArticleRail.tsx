@@ -7,9 +7,11 @@ import BlogCard from "./BlogCard";
 export default function BlogArticleRail({
   related,
   category,
+  hasFaq = false,
 }: {
   related: BlogPost[];
   category?: BlogCategoryPage;
+  hasFaq?: boolean;
 }) {
   return (
     <aside className="space-y-6 lg:sticky lg:top-28">
@@ -24,9 +26,11 @@ export default function BlogArticleRail({
           <a href="#article-body" className="block text-(--text-secondary) hover:text-(--color-primary)">
             Article
           </a>
-          <a href="#article-faq" className="block text-(--text-secondary) hover:text-(--color-primary)">
-            Questions
-          </a>
+          {hasFaq && (
+            <a href="#article-faq" className="block text-(--text-secondary) hover:text-(--color-primary)">
+              Questions
+            </a>
+          )}
           <a href="#related-articles" className="block text-(--text-secondary) hover:text-(--color-primary)">
             Related reading
           </a>

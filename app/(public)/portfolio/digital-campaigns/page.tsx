@@ -6,7 +6,7 @@ import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/co
 
 export const metadata: Metadata = {
   title: 'Holistic Digital Campaigns | Growthik Media',
-  description: 'Full-spectrum campaigns bridging Organic SEO, paid advertising and conversion funnels.',
+  description: 'Digital campaigns by Growthik Media in Pune that combine websites, social media and Meta Ads. See the work, the approach and the results.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/digital-campaigns/',
   },

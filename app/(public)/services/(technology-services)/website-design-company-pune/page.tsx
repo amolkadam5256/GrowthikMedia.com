@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-cover.png",
         width: 1200,
         height: 630,
         alt: "Growthik Media - Website Design Company in Pune"}],
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     title: "Website Design Company in Pune",
     description:
       "Custom, SEO-optimized, mobile-responsive website development.",
-    images: ["/og-image.png"]},
+    images: ["/og-cover.png"]},
   robots: {
     index: true,
     follow: true,
@@ -266,9 +266,9 @@ export default function WebsiteDesignPunePage() {
                   {/* Inner Mockup Blocks */}
                   <div className="relative z-10 flex flex-col items-center justify-center p-6 md:p-12 h-full text-white text-center">
                     <Shield className="w-10 h-10 md:w-16 md:h-16 text-(--color-primary) mb-4 drop-shadow-lg" />
-                    <h3 className="text-xl md:text-4xl font-black mb-3">
+                    <p className="text-xl md:text-4xl font-black mb-3">
                       Enterprise Standard <br /> Web Development
-                    </h3>
+                    </p>
                     <div className="flex gap-4 mt-6">
                       <div className="bg-white/10 backdrop-blur-md px-4 py-2 rounded-lg font-bold text-xs md:text-sm border border-white/20">
                         ISO 9001:2015
@@ -464,9 +464,9 @@ export default function WebsiteDesignPunePage() {
                 ))}
               </ul>
               <div className="p-6 bg-(--surface) rounded-xl border border-(--border)">
-                <h4 className="font-bold mb-4 text-sm uppercase tracking-widest text-(--text-primary)">
+                <h3 className="font-bold mb-4 text-sm uppercase tracking-widest text-(--text-primary)">
                   We help you rank for:
-                </h4>
+                </h3>
                 <div className="flex flex-wrap gap-2">
                   {[
                     "Website Design Company in Pune",
@@ -617,16 +617,6 @@ export default function WebsiteDesignPunePage() {
                   key={i}
                   className="bg-(--surface) p-8 rounded-3xl border border-(--border) relative hover:shadow-lg transition-shadow"
                 >
-                  <div
-                    className="flex gap-1 mb-6 text-yellow-500"
-                    aria-label="5 out of 5 stars"
-                  >
-                    {"★★★★★".split("").map((star, idx) => (
-                      <span key={idx} className="text-xl" aria-hidden="true">
-                        {star}
-                      </span>
-                    ))}
-                  </div>
                   <blockquote className="text-(--text-secondary) font-medium italic mb-8 leading-relaxed">
                     "{t.text}"
                   </blockquote>

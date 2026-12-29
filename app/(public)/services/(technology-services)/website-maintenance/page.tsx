@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "Growthik Media",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-cover.png",
         width: 1200,
         height: 630,
         alt: "Growthik Media - Website Maintenance in Pune"}],
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Website Maintenance in Pune",
     description:
       "Custom, SEO-optimized, mobile-responsive website development.",
-    images: ["/og-image.png"]},
+    images: ["/og-cover.png"]},
   robots: {
     index: true,
     follow: true,
@@ -240,9 +240,9 @@ export default function ServicePage() {
                   {/* Inner Mockup Blocks */}
                   <div className="relative z-10 flex flex-col items-center justify-center p-6 md:p-12 h-full text-white text-center">
                     <Shield className="w-10 h-10 md:w-16 md:h-16 text-(--color-primary) mb-4 drop-shadow-lg" />
-                    <h3 className="text-xl md:text-4xl font-black mb-3">
+                    <p className="text-xl md:text-4xl font-black mb-3">
                       Enterprise Standard <br /> Web Development
-                    </h3>
+                    </p>
                     <div className="flex gap-4 mt-6">
                       <div className="bg-white/10 backdrop-blur-md px-4 py-2 rounded-lg font-bold text-xs md:text-sm border border-white/20">
                         ISO 9001:2015

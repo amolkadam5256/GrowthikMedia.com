@@ -16,16 +16,16 @@ export const metadata: Metadata = {
 export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen py-32 px-4">
-      <div className="max-w-4xl mx-auto prose prose-invert">
-        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-white">
+      <div className="max-w-4xl mx-auto prose dark:prose-invert">
+        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-(--text-primary)">
           Privacy Policy
         </h1>
         <p className="text-(--text-secondary) mb-6">
-          Last updated: {new Date().toLocaleDateString()}
+          Last updated: 30 December 2026
         </p>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             1. Introduction
           </h2>
           <p className="text-(--text-secondary)">
@@ -37,7 +37,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             2. Data We Collect
           </h2>
           <p className="text-(--text-secondary)">
@@ -53,7 +53,7 @@ export default function PrivacyPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             3. How We Use Your Data
           </h2>
           <p className="text-(--text-secondary)">
@@ -69,7 +69,37 @@ export default function PrivacyPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">4. Contact Us</h2>
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
+            4. Cookies, Analytics and Advertising
+          </h2>
+          <p className="text-(--text-secondary)">
+            When you first visit, we ask whether you accept cookies. Your choice
+            is saved in your browser. To change it, clear this site&apos;s data in
+            your browser settings and visit again.
+          </p>
+          <ul className="list-disc ml-6 text-(--text-secondary)">
+            <li>
+              Google Tag Manager and Google Analytics measure visits, clicks and
+              form activity. If you decline, Google receives limited signals
+              without analytics or advertising cookies.
+            </li>
+            <li>
+              Meta Pixel measures our Facebook and Instagram ads. It loads only
+              after you accept.
+            </li>
+            <li>
+              Our own visit log stores the page, the referring site, the browser
+              type and a shortened IP address.
+            </li>
+            <li>
+              When you send a website form, we also record how you reached us,
+              such as the campaign link or referring site.
+            </li>
+          </ul>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">5. Contact Us</h2>
           <p className="text-(--text-secondary)">
             If you have any questions about this privacy policy or our privacy
             practices, please contact us at:

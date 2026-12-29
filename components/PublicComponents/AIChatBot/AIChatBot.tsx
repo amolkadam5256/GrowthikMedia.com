@@ -33,6 +33,7 @@ const AIChatBot = () => {
   const [showLeadForm, setShowLeadForm] = useState(true);
   const [leadData, setLeadData] = useState({ name: "", email: "", phone: "" });
   const [isSubmittingLead, setIsSubmittingLead] = useState(false);
+  const [leadError, setLeadError] = useState("");
 
   const scrollRef = useRef<HTMLDivElement>(null);
 
@@ -66,6 +67,7 @@ const AIChatBot = () => {
     if (!leadData.name || !leadData.email || !leadData.phone) return;
 
     setIsSubmittingLead(true);
+    setLeadError("");
     try {
       const response = await fetch("/api/chat/lead", {
         method: "POST",
@@ -97,9 +99,12 @@ const AIChatBot = () => {
           timestamp: new Date(),
         };
         setMessages([welcomeMsg]);
+      } else {
+        setLeadError(data.error || "Something went wrong. Please try again.");
       }
     } catch (error) {
       console.error("Lead Error:", error);
+      setLeadError("Something went wrong. Please try again.");
       trackEvent("form_submit_error", {
         form_type: "AI Chat Lead",
         error_type: "api_failure",
@@ -245,6 +250,8 @@ const AIChatBot = () => {
                     <input
                       type="text"
                       placeholder="Your Name"
+                      aria-label="Your name"
+                      autoComplete="name"
                       required
                       value={leadData.name}
                       onChange={(e) =>
@@ -255,6 +262,8 @@ const AIChatBot = () => {
                     <input
                       type="email"
                       placeholder="Email Address"
+                      aria-label="Email address"
+                      autoComplete="email"
                       required
                       value={leadData.email}
                       onChange={(e) =>
@@ -265,6 +274,8 @@ const AIChatBot = () => {
                     <input
                       type="tel"
                       placeholder="Contact Number"
+                      aria-label="Contact number"
+                      autoComplete="tel"
                       required
                       value={leadData.phone}
                       onChange={(e) =>
@@ -272,6 +283,11 @@ const AIChatBot = () => {
                       }
                       className="w-full bg-(--background) border border-(--border) px-4 py-3 text-sm focus:border-(--color-primary) outline-none transition-all"
                     />
+                    {leadError && (
+                      <p role="alert" className="text-xs font-semibold text-(--color-primary)">
+                        {leadError}
+                      </p>
+                    )}
                     <button
                       type="submit"
                       disabled={isSubmittingLead}
