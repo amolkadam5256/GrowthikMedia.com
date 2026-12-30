@@ -49,12 +49,12 @@ export async function generateMetadata({
 
   const exactOverrides: Record<string, string> = {
     "lead-generation-company-in-pune":
-      "Best Lead Generation Agency in Pune | Growthik Media"};
+      "Lead Generation Agency in Pune | Growthik Media"};
 
   const metaTitle =
     exactOverrides[seoStrategy] ||
     (isLocal
-      ? `Best ${service} Agency in ${locationOrIndustry} | Growthik Media`
+      ? `${service} Agency in ${locationOrIndustry} | Growthik Media`
       : `Expert ${service} for ${locationOrIndustry} Brands | Growthik Media`);
 
   const metaDescription = isLocal

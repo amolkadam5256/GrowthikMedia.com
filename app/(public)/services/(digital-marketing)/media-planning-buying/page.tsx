@@ -87,7 +87,7 @@ export default function MediaPlanningBuyingPage() {
             <div className="bg-(--surface) p-8 md:p-12 rounded-4xl border border-(--border) text-center">
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mb-4">Ready to Get Started?</h2>
               <p className="text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium">
-                Stop guessing and start growing with a scientific approach to media allocation. Partner with the top media planning agency in Pune today.
+                Stop guessing and start growing with a scientific approach to media allocation. Partner with our media planning team in Pune today.
               </p>
               <Link href="/audit" className="px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2">
                 Claim Your Free Growth Audit <ArrowRight className="w-5 h-5" />

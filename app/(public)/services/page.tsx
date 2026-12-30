@@ -619,19 +619,16 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl font-black mb-3">What Pune Clients Say</h2>
-            <p className="text-(--text-secondary) font-medium">Real feedback from local founders and marketing leaders.</p>
+            <p className="text-(--text-secondary) font-medium">Feedback from clients whose projects are published in our portfolio.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                name: "Anjali, SaaS Founder (Baner)",
-                quote: "Growthik took us from page 3 to top 3 for our core SaaS terms and halved our CAC in 5 months."},
+                name: "Shraddha Kharate, Co-founder, Reet Foods (Hinjewadi)",
+                quote: "Growthik Media built our corporate gifting website and made it straightforward for Pune companies to understand our hampers and request a quotation. The site is clean, fast and easy for our team to manage."},
               {
-                name: "Rahul, D2C CEO (Wakad)",
-                quote: "5x ROAS on Google Ads with landing page CRO. Weekly reporting kept the team aligned."},
-              {
-                name: "Meera, Clinic Owner (Aundh)",
-                quote: "Local SEO + GMB optimization drove a 3x increase in appointment calls within 10 weeks."}].map((item, idx) => (
+                name: "House of Bunkar Team, Ethnic Fashion Boutique (Bhoslenagar)",
+                quote: "For the PULA Bazaar event we needed real footfall from Pune shoppers. The Meta Ads campaign reached 124,600 people with a ₹600 spend and drove genuine local awareness on a tight budget."}].map((item, idx) => (
               <div key={idx} className="p-6 rounded-2xl border border-(--border) bg-(--surface) shadow-sm">
                 <p className="text-(--text-primary) font-semibold mb-3 leading-relaxed">“{item.quote}”</p>
                 <span className="text-(--text-secondary) text-sm font-bold">{item.name}</span>

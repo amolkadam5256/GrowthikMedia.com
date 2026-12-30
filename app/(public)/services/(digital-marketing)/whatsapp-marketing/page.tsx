@@ -11,13 +11,13 @@ import { WHATSAPP_MARKETING_FAQ } from "@/constants/faqData";
 
 export const metadata: Metadata = {
   title: "WhatsApp Marketing Services Pune | Growthik Media",
-  description: "Boost sales with top WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.",
+  description: "Boost sales with WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.",
   alternates: {
     canonical: "https://www.growthikmedia.com/services/whatsapp-marketing/"},
   openGraph: {
     images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "WhatsApp Marketing Services Pune | Growthik Media",
-    description: "Boost sales with top WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.",
+    description: "Boost sales with WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.",
     url: `${CONTACT_INFO.website}/services/whatsapp-marketing/`,
     siteName: "Growthik Media",
     locale: "en_IN",
@@ -87,7 +87,7 @@ export default function WhatsappMarketingPage() {
             <div className="bg-(--surface) p-8 md:p-12 rounded-4xl border border-(--border) text-center">
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mb-4">Ready to Get Started?</h2>
               <p className="text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium">
-                Stop using outdated communication methods and meet your customers where they are. Growthik Media is the leading partner for WhatsApp marketing services in Pune.
+                Stop using outdated communication methods and meet your customers where they are. Growthik Media is your partner for WhatsApp marketing services in Pune.
               </p>
               <Link href="/audit" className="px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2">
                 Claim Your Free Growth Audit <ArrowRight className="w-5 h-5" />

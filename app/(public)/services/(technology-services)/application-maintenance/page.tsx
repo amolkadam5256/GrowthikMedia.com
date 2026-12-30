@@ -321,7 +321,7 @@ export default function ServicePage() {
               Contact Us
             </h2>
             <p className="text-xl md:text-2xl text-(--text-secondary) font-medium mb-12 max-w-2xl mx-auto">
-              Partner with the best Application Maintenance in Pune to build a
+              Partner with our application maintenance team in Pune to build a
               high-performance digital presence.
             </p>
 

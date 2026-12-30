@@ -571,10 +571,10 @@ export const locationMapping: Record<string, LocationData> = {
   },
   "website-design-company-pune": {
     title: "Website Design Company in Pune | Growthik Media",
-    description: "Leading website design company in Pune. We create stunning, mobile-responsive and conversion-focused designs.",
+    description: "Website design company in Pune. We create stunning, mobile-responsive and conversion-focused designs.",
     keywords: "website design company pune, web design pune, website design pune",
     ogTitle: "Website Design Company in Pune | Growthik Media",
-    ogDescription: "Leading website design company in Pune. We create stunning, mobile-responsive and conversion-focused designs.",
+    ogDescription: "Website design company in Pune. We create stunning, mobile-responsive and conversion-focused designs.",
     area: "Pune",
     city: "Pune",
     primaryService: "Website Design",

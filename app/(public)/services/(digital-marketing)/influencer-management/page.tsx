@@ -11,13 +11,13 @@ import { INFLUENCER_FAQ } from "@/constants/faqData";
 
 export const metadata: Metadata = {
   title: "Influencer Management Agency Pune | Growthik Media",
-  description: "Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
+  description: "Scale your brand with an influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
   alternates: {
     canonical: "https://www.growthikmedia.com/services/influencer-management/"},
   openGraph: {
     images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Influencer Management Agency Pune | Growthik Media",
-    description: "Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
+    description: "Scale your brand with an influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.",
     url: `${CONTACT_INFO.website}/services/influencer-management/`,
     siteName: "Growthik Media",
     locale: "en_IN",
@@ -64,7 +64,7 @@ export default function InfluencerManagementPage() {
             <div className="prose prose-lg dark:prose-invert max-w-none">
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight">Authentic Brand Storytelling with Influencer Marketing in Pune</h2>
               <p className="text-(--text-secondary) leading-relaxed">
-                As a leading influencer agency India, we believe that authenticity is the currency of the digital age. For brands in Pune, this means moving beyond simple celebrity endorsements to meaningful partnerships with micro and nano-influencers who have a real connection with the local community. We identify creators who align with your brand values and have an active, engaged following in Pune and across India.
+                As an influencer agency in India, we believe that authenticity is the currency of the digital age. For brands in Pune, this means moving beyond simple celebrity endorsements to meaningful partnerships with micro and nano-influencers who have a real connection with the local community. We identify creators who align with your brand values and have an active, engaged following in Pune and across India.
               </p>
 
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mt-12">End-to-End Influencer Campaign Management</h2>
@@ -87,7 +87,7 @@ export default function InfluencerManagementPage() {
             <div className="bg-(--surface) p-8 md:p-12 rounded-4xl border border-(--border) text-center">
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mb-4">Ready to Get Started?</h2>
               <p className="text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium">
-                Tap into the power of community trust. Work with the best influencer management agency in Pune to humanize your brand and drive results.
+                Tap into the power of community trust. Work with an influencer management agency in Pune to humanize your brand and drive results.
               </p>
               <Link href="/audit" className="px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2">
                 Claim Your Free Growth Audit <ArrowRight className="w-5 h-5" />

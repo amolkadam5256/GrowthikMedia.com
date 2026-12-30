@@ -6,13 +6,13 @@ import { CONTACT_INFO } from "@/constants/contact";
 
 export const metadata: Metadata = {
   title: "Business Card Design Company Pune | Growthik Media",
-  description: "Make a powerful first impression with the best business card design in Pune. Premium, professional visiting card designs that reflect your brand identity.",
+  description: "Make a powerful first impression with professional business card design in Pune. Premium visiting card designs that reflect your brand identity.",
   alternates: {
     canonical: "https://www.growthikmedia.com/services/business-card-design/"},
   openGraph: {
     images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Business Card Design Company Pune | Growthik Media",
-    description: "Make a powerful first impression with the best business card design in Pune. Premium, professional visiting card designs that reflect your brand identity.",
+    description: "Make a powerful first impression with professional business card design in Pune. Premium visiting card designs that reflect your brand identity.",
     url: `${CONTACT_INFO.website}/services/business-card-design/`,
     siteName: "Growthik Media",
     locale: "en_IN",
@@ -69,7 +69,7 @@ export default function BusinessCardDesignPage() {
 
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mt-12">Integrating Digital and Physical Identity</h2>
               <p className="text-(--text-secondary) leading-relaxed">
-                Modern business cards are a bridge to your digital presence. We integrate QR codes, social media handles and clean CTAs to ensure your physical card leads directly to your digital portfolio or website. Growthik Media is the leading business card design company Pune for professionals who want to merge traditional networking with modern marketing technology. We ensure your brand consistency is maintained across all stationery, making your corporate identity seamless and professional.
+                Modern business cards are a bridge to your digital presence. We integrate QR codes, social media handles and clean CTAs to ensure your physical card leads directly to your digital portfolio or website. Growthik Media is a business card design company Pune for professionals who want to merge traditional networking with modern marketing technology. We ensure your brand consistency is maintained across all stationery, making your corporate identity seamless and professional.
               </p>
             </div>
 
@@ -94,7 +94,7 @@ export default function BusinessCardDesignPage() {
             <div className="bg-(--surface) p-8 md:p-12 rounded-4xl border border-(--border) text-center">
               <h2 className="text-3xl font-black text-(--text-primary) uppercase tracking-tight mb-4">Ready to Get Started?</h2>
               <p className="text-lg text-(--text-secondary) mb-8 max-w-2xl mx-auto font-medium">
-                Elevate your professional networking with a card that speaks volumes about your brand. Work with Pune&apos;s leading design team today.
+                Elevate your professional networking with a card that speaks volumes about your brand. Work with our Pune design team today.
               </p>
               <Link href="/audit" className="px-10 py-5 bg-(--color-primary) text-white font-black rounded-2xl hover:bg-black transition-all shadow-xl inline-flex items-center gap-2">
                 Claim Your Free Growth Audit <ArrowRight className="w-5 h-5" />

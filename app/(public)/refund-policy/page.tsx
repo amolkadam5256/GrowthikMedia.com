@@ -109,7 +109,7 @@ export default function RefundPolicy() {
               1. Overview of Digital Service Delivery
             </h2>
             <p className="text-(--text-secondary)">
-              At <strong>{CONTACT_INFO.companyName}</strong>, we are committed to delivering the best <strong>digital marketing and SEO services in Pune</strong> and across India. We believe in complete transparency regarding our refund and cancellation processes. Because our work involves highly customized digital marketing strategies—including <strong>local SEO</strong>, <strong>technical SEO</strong>, <strong>content marketing</strong>, and <strong>performance marketing</strong>—refunds are processed under specific, strict terms and conditions.
+              At <strong>{CONTACT_INFO.companyName}</strong>, we are committed to delivering careful <strong>digital marketing and SEO services in Pune</strong> and across India. We believe in complete transparency regarding our refund and cancellation processes. Because our work involves highly customized digital marketing strategies—including <strong>local SEO</strong>, <strong>technical SEO</strong>, <strong>content marketing</strong>, and <strong>performance marketing</strong>—refunds are processed under specific, strict terms and conditions.
             </p>
           </section>
 
@@ -118,7 +118,7 @@ export default function RefundPolicy() {
               2. Cancellation Policy for Marketing Campaigns
             </h2>
             <p className="text-(--text-secondary)">
-              Clients seeking to cancel their ongoing marketing, website design, or SEO campaigns must provide written notice to our team. As a top <strong>SEO company in Pune</strong>, we allocate extensive resources to your project from day one.
+              Clients seeking to cancel their ongoing marketing, website design, or SEO campaigns must provide written notice to our team. As an <strong>SEO company in Pune</strong>, we allocate extensive resources to your project from day one.
             </p>
             <ul className="list-disc ml-6 text-(--text-secondary)">
               <li><strong>Notice Period:</strong> We require a 30-day notice period for the cancellation of any monthly retainer services (such as our <strong>local SEO packages</strong>, national SEO campaigns, or ongoing social media marketing).</li>

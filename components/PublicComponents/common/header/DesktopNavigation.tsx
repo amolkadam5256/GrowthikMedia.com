@@ -87,7 +87,7 @@ const RecursiveNavItem = ({ item, depth }: RecursiveNavItemProps) => {
     <div className="flex items-center space-x-2.5">
       {item.icon && (
         <item.icon
-          className={`transition-colors ${isTopLevel ? "text-[#D90B1C]" : "text-(--text-tertiary) group-hover/link:text-[#D90B1C]"}`}
+          className={`transition-colors ${isTopLevel ? "hidden xl:block text-[#D90B1C]" : "text-(--text-tertiary) group-hover/link:text-[#D90B1C]"}`}
         />
       )}
       <span className="font-medium whitespace-nowrap">{item.label}</span>

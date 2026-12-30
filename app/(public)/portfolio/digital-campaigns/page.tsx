@@ -51,19 +51,19 @@ export default function DigitalCampaignsPage() {
           sections={[
             {
               title: "Website and Enquiries: Reet Foods",
-              text: "A campaign needs somewhere useful to send people. For Reet Foods we built the website first, with separate paths for corporate buyers who want a quotation and shoppers who want to talk on WhatsApp.",
+              text: "The Reet Foods website gives corporate buyers a quotation form and a WhatsApp contact, so every enquiry has a clear place to go.",
             },
             {
               title: "Content and Ads: House of Bunkar",
-              text: "Organic posts and paid ads were planned together. The same product stories ran as posts, Reels and Meta Ads, so people who saw an ad also found an active page behind it.",
+              text: "Organic content and paid ads are coordinated. Monthly content calendars cover posts and Reels, while Meta Ads promote the boutique and its exhibitions to shoppers in Pune.",
             },
             {
               title: "One Goal in Seven Days: PCMC",
               text: "The retirement community campaign had one job: collect enquiries from people aged 50 and above in PCMC. It ran from 4 to 11 July 2026 and brought in 40 leads.",
             },
             {
-              title: "How We Plan a Campaign",
-              text: "The steps stay the same, whatever the channel.",
+              title: "How to Plan a Campaign",
+              text: "These steps suit most channels and budgets.",
               items: [
                 "Agree on the one action a customer should take",
                 "Choose the area and audience",

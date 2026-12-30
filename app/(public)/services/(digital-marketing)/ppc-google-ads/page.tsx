@@ -58,7 +58,7 @@ export default function GoogleAdsPage() {
               <Link href="/audit" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Get Free Ad Audit <ArrowRight className="w-5 h-5" /></Link>
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Talk to Strategist</Link>
             </div>
-            <p className="text-sm text-(--text-secondary)">Average Result: 22% reduction in Cost-Per-Lead (CPL) within the first 30 days of management.</p>
+            <p className="text-sm text-(--text-secondary)">We report cost per lead every month, so you can see what each enquiry costs.</p>
           </div>
         </header>
 

@@ -61,16 +61,16 @@ export default function SocialMediaPage() {
               ],
             },
             {
-              title: "Creatives That Worked in Ads",
-              text: "The PULA Bazaar campaign used this content in Meta Ads. It recorded 9,226 three-second video views, 1,300 ThruPlays and 9,500 post engagements.",
+              title: "Video Results From One Campaign",
+              text: "The PULA Bazaar campaign ran on Meta Ads for awareness and footfall. It recorded 9,226 three-second video views, 1,300 ThruPlays and 9,500 post engagements.",
             },
             {
               title: "Ads for an Older Audience: PCMC",
-              text: "The retirement community campaign spoke to people aged 50 and above. A clear message and a short form mattered more than effects, because the aim was for people to leave their details.",
+              text: "The retirement community campaign spoke to retired professionals aged 50 and above in PCMC. It used a lead form, because the aim was for interested people to leave their details.",
             },
             {
-              title: "How We Judge a Creative",
-              text: "A good-looking post is only the start. We look at what people did after seeing it.",
+              title: "How to Judge a Creative",
+              text: "A good-looking post is only the start. Look at what people did after seeing it.",
               items: [
                 "Did people stop and watch?",
                 "Is the offer clear without sound?",

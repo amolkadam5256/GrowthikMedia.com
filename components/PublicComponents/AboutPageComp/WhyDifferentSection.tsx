@@ -99,10 +99,10 @@ const WhyDifferentSection = () => {
               Engineering
             </h3>
             <p className="text-(--text-secondary) mb-6 leading-relaxed">
-              We don't rely on templated solutions. As a premier Conversion Rate
+              We don't rely on templated solutions. As a Conversion Rate
               Optimization Agency, we design high-converting Next.js web
-              applications that guarantee maximal engagement and measurable
-              profitability.
+              applications built for engagement and measurable
+              enquiries.
             </p>
             <div className="space-y-4">
               {[

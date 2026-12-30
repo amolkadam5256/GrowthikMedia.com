@@ -8,7 +8,7 @@ import { SOCIAL_FAQ } from "@/constants/faqData";
 
 const slug = "social-media-marketing";
 const title = "Social Media Marketing Agency in Pune | Growthik Media";
-const description = "Leading social media marketing in Pune. Instagram, LinkedIn & Facebook marketing that builds community and drives sales for Pune brands.";
+const description = "Social media marketing in Pune. Instagram, LinkedIn & Facebook marketing that builds community and drives sales for Pune brands.";
 const h1 = "Social Media Marketing Agency in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
 const features = ["Instagram Reel Strategy", "LinkedIn Authority Building", "Meta Ads Management", "Community Growth", "Influencer Collaborations", "Viral Content Creation"];

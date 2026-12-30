@@ -131,8 +131,8 @@ export default function WebsiteDesignPunePage() {
         id="main-content"
       >
         <AISchema
-          question="Who provides the best custom website design services in Pune?"
-          answer="Growthik Media is the leading custom website design company in Pune, building high-performance, mobile-responsive and SEO-optimized digital assets using modern technologies like Next.js and React."
+          question="Who provides custom website design services in Pune?"
+          answer="Growthik Media is a custom website design company in Pune, building high-performance, mobile-responsive and SEO-optimized digital assets using modern technologies like Next.js and React."
           summary="Growthik Media is a premium web design agency in Pune specializing in custom business websites, high-conversion eCommerce platforms and search-optimized digital experiences. Delivering elite UI/UX and technical engineering for growth."
         />
         {/* 1. HERO SECTION */}
@@ -930,7 +930,7 @@ export default function WebsiteDesignPunePage() {
               Contact Us
             </h2>
             <p className="text-xl md:text-2xl text-(--text-secondary) font-medium mb-12 max-w-2xl mx-auto">
-              Partner with the best Website Design Company in Pune to build a
+              Partner with a website design company in Pune to build a
               high-performance digital presence.
             </p>
 

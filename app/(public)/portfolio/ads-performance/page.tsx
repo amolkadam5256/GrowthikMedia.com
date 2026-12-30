@@ -56,7 +56,7 @@ export default function AdsPerformancePage() {
                 "Reach: 124,600 people",
                 "Impressions: 161,100",
                 "Link clicks: 166",
-                "Cost per 1,000 impressions: ₹3.13",
+                "Post engagements: 9,500",
               ],
             },
             {
@@ -71,11 +71,11 @@ export default function AdsPerformancePage() {
             },
             {
               title: "Why the Two Results Look So Different",
-              text: "The first campaign was bought for reach, so it reached many people at a low cost and few of them clicked. The second asked for personal details from a narrow age group, so it reached far fewer people and collected leads. Choose the goal first, then judge the campaign on that goal.",
+              text: "The first campaign was for awareness, so it reached many people and few of them clicked. The second asked for personal details from a narrow age group, so it reached far fewer people and collected leads. Choose the goal first, then judge the campaign on that goal.",
             },
             {
-              title: "What We Track in an Ad Account",
-              text: "We agree on one main result before launch and report it alongside the supporting numbers.",
+              title: "What to Track in an Ad Account",
+              text: "Choose one main result before launch, then read it alongside the supporting numbers.",
               items: [
                 "Leads or enquiries, and the cost of each",
                 "Reach and frequency in the chosen area",

@@ -61,7 +61,7 @@ export default function ServicePage() {
           <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
             Looking for professional React Development in Pune? We create
             custom, data-driven, SEO-optimized solutions that help businesses
-            generate leads, increase visibility and grow revenue. As a leading
+            generate leads, increase visibility and grow revenue. As a
             Digital Marketing Agency in Pune, we don’t just deliver services -
             we build high-performance digital assets that rank on Google and
             convert visitors into customers.
@@ -549,7 +549,7 @@ export default function ServicePage() {
             Ready to Supercharge Your Business?
           </h2>
           <p className="text-xl text-white/90 font-medium mb-12">
-            Partner with the leading growth engineering company in Pune and
+            Partner with a growth engineering company in Pune and
             transform your digital trajectory immediately.
           </p>
 

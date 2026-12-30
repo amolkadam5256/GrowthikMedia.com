@@ -8,7 +8,7 @@ import { MOBILE_APP_FAQ } from "@/constants/faqData";
 
 const slug = "mobile-app-development";
 const title = "Mobile App Development Company in Pune | Growthik Media";
-const description = "Top mobile app development in Pune. iOS and Android app development using React Native and Flutter for startups and enterprises.";
+const description = "Mobile app development in Pune. iOS and Android app development using React Native and Flutter for startups and enterprises.";
 const h1 = "Mobile App Development in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
 const features = ["iOS App Development", "Android Development", "React Native Apps", "Flutter Apps", "App Store Optimization", "Backend Integration"];

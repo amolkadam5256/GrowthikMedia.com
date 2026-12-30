@@ -73,16 +73,16 @@ export default function WebsiteProjectsPage() {
             },
             {
               title: "What the Client Says",
-              text: "Shraddha Kharate, co-founder of Reet Foods, says: “Growthik Media built our corporate gifting website and made it simple for Pune companies to understand our hampers and request a quotation. The site is clear, fast and easy for our team to use.”",
+              text: "Shraddha Kharate, co-founder of Reet Foods, says: “Growthik Media built our corporate gifting website and made it straightforward for Pune companies to understand our hampers and request a quotation. The site is clean, fast and easy for our team to manage.”",
             },
             {
-              title: "How a Website Project Runs",
-              text: "You see and approve the work at each step.",
+              title: "What to Prepare for a Website Project",
+              text: "Having these ready helps a website project start quickly.",
               items: [
-                "We agree on pages, content and the main enquiry action",
-                "You review the design before development starts",
-                "We build, connect forms and set up tracking",
-                "We test on phones and computers, then go live",
+                "A list of pages and the one action a visitor should take",
+                "Product or service details, prices you can publish and real photos",
+                "Your logo, brand colours and business contact details",
+                "Access to your domain and any existing website",
               ],
             },
           ]}

@@ -102,8 +102,8 @@ export default function YoutubeSeoPage() {
                 Ranking is just the first step; building a loyal community is
                 what creates long-term value. We help you implement interactive
                 elements like Cards, End Screens and Community Tab posts to
-                keep viewers on your channel longer. Growthik Media is the
-                leading YouTube video SEO partner in Pune for brands that want
+                keep viewers on your channel longer. Growthik Media is a
+                YouTube video SEO partner in Pune for brands that want
                 measurable, sustainable channel growth rather than just vanity
                 metrics.
               </p>
