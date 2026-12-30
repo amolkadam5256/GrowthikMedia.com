@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     site: "@growthikmedia",
     title: "Contact Digital Marketing Agency in Pune | Growthik Media",
     description:
-      "Connect with Growthik Media - Pune's top digital marketing agency for SEO, Google Ads, social media & web design. Book your free strategy consultation today!",
+      "Connect with Growthik Media, a digital marketing agency in Pune, for SEO, Google Ads, social media & web design. Book your free strategy consultation today!",
     images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     creator: "@growthikmedia",
   },
@@ -114,7 +114,7 @@ const contactPageSchema = {
   name: "Contact Growthik Media - Digital Marketing Agency Pune",
   url: `${CONTACT_INFO.website}/contact/`,
   description:
-    "Contact page for Growthik Media, Pune's leading digital marketing agency specialising in SEO, Google Ads, social media marketing and web development.",
+    "Contact page for Growthik Media, a Pune digital marketing agency specialising in SEO, Google Ads, social media marketing and web development.",
   isPartOf: {
     "@id": STRUCTURED_DATA_IDS.website,
   },

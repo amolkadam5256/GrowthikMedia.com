@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
+import PortfolioNotes from '@/components/PublicComponents/portfolio/PortfolioNotes';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
@@ -46,13 +47,51 @@ export default function WebsiteProjectsPage() {
         <PageHero
           eyebrow="Website Projects"
           title="Digital Experiences Crafted for Growth."
-          description="We've built high-converting websites connecting businesses in Pune and Dubai with their ideal customers. From Real Estate to Logistics, our solutions scale."
+          description="Websites we designed and built for businesses in Pune, with the problem, the work and the result explained."
           ctaText="Start Your Web Project"
           ctaLink="/contact/"
         />
 
         {/* Since ClientPortfolioGrid filters from initial data, we pass only 'website-dev' ones to narrow it. */}
         <ClientPortfolioGrid initialData={websites} />
+
+        <PortfolioNotes
+          sections={[
+            {
+              title: "The Project: Reet Foods",
+              text: "Reet Foods is a dry fruit and corporate gifting brand based in Hinjewadi. It serves companies in Pune and ships across India. The founders, Shraddha Kharate and Harshad Kharate, needed a website where a company could review hampers and ask for a bulk quotation.",
+            },
+            {
+              title: "What We Built",
+              text: "We designed and developed the website in Next.js.",
+              items: [
+                "Product categories for dry fruits, hampers and corporate gifts",
+                "Quotation request forms for bulk orders",
+                "WhatsApp contact with the founders",
+                "Business details for local search in Pune",
+              ],
+            },
+            {
+              title: "What the Client Says",
+              text: "Shraddha Kharate, co-founder of Reet Foods, says: “Growthik Media built our corporate gifting website and made it simple for Pune companies to understand our hampers and request a quotation. The site is clear, fast and easy for our team to use.”",
+            },
+            {
+              title: "How a Website Project Runs",
+              text: "You see and approve the work at each step.",
+              items: [
+                "We agree on pages, content and the main enquiry action",
+                "You review the design before development starts",
+                "We build, connect forms and set up tracking",
+                "We test on phones and computers, then go live",
+              ],
+            },
+          ]}
+          links={[
+            { label: "Read the Reet Foods project", href: "/portfolio/reet-foods-corporate-gifting-website/" },
+            { label: "Website development services", href: "/services/website-development/" },
+            { label: "Website cost in Pune", href: "/blog/website-cost-in-pune/" },
+          ]}
+        />
       </div>
     </div>
   );

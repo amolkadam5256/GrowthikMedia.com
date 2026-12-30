@@ -2,6 +2,7 @@ import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
+import PortfolioNotes from '@/components/PublicComponents/portfolio/PortfolioNotes';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
@@ -45,6 +46,40 @@ export default function DigitalCampaignsPage() {
         />
 
         <ClientPortfolioGrid initialData={campaigns} />
+
+        <PortfolioNotes
+          sections={[
+            {
+              title: "Website and Enquiries: Reet Foods",
+              text: "A campaign needs somewhere useful to send people. For Reet Foods we built the website first, with separate paths for corporate buyers who want a quotation and shoppers who want to talk on WhatsApp.",
+            },
+            {
+              title: "Content and Ads: House of Bunkar",
+              text: "Organic posts and paid ads were planned together. The same product stories ran as posts, Reels and Meta Ads, so people who saw an ad also found an active page behind it.",
+            },
+            {
+              title: "One Goal in Seven Days: PCMC",
+              text: "The retirement community campaign had one job: collect enquiries from people aged 50 and above in PCMC. It ran from 4 to 11 July 2026 and brought in 40 leads.",
+            },
+            {
+              title: "How We Plan a Campaign",
+              text: "The steps stay the same, whatever the channel.",
+              items: [
+                "Agree on the one action a customer should take",
+                "Choose the area and audience",
+                "Prepare the page or form before the ads",
+                "Set up tracking, then launch",
+                "Review results and move budget to what works",
+              ],
+            },
+          ]}
+          links={[
+            { label: "Read the Reet Foods project", href: "/portfolio/reet-foods-corporate-gifting-website/" },
+            { label: "Read the House of Bunkar project", href: "/portfolio/house-of-bunkar-digital-marketing-case-study/" },
+            { label: "Read the PCMC lead generation project", href: "/portfolio/pcmc-lead-generation-case-study-pune/" },
+            { label: "Performance marketing services", href: "/services/performance-marketing/" },
+          ]}
+        />
       </div>
     </div>
   );

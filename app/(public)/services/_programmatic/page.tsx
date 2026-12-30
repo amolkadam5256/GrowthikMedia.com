@@ -58,7 +58,7 @@ export async function generateMetadata({
       : `Expert ${service} for ${locationOrIndustry} Brands | Growthik Media`);
 
   const metaDescription = isLocal
-    ? `Top-rated ${service} company in ${locationOrIndustry}. We guarantee data-driven growth, better rankings and higher ROI. Get your free strategy call today.`
+    ? `${service} for businesses in ${locationOrIndustry}, planned around enquiries and measured clearly. Book a free strategy call with Growthik Media.`
     : `Scale your ${locationOrIndustry} business with our specialized ${service}. Data-driven performance marketing tailored for your industry.`;
 
   return {

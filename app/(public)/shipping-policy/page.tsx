@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 export default function ShippingPolicy() {
   return (
     <div className="min-h-screen py-32 px-4">
-      <div className="max-w-4xl mx-auto prose prose-invert">
-        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-white">
+      <div className="max-w-4xl mx-auto prose dark:prose-invert">
+        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-(--text-primary)">
           Shipping and Delivery Policy
         </h1>
         <p className="text-(--text-secondary) mb-6">
@@ -27,7 +27,7 @@ export default function ShippingPolicy() {
         </p>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             1. Digital Delivery
           </h2>
           <p className="text-(--text-secondary)">
@@ -38,7 +38,7 @@ export default function ShippingPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             2. Delivery and Handling Time
           </h2>
           <p className="text-(--text-secondary)">
@@ -53,7 +53,7 @@ export default function ShippingPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             3. Estimated Delivery Time
           </h2>
           <p className="text-(--text-secondary)">
@@ -62,7 +62,7 @@ export default function ShippingPolicy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             4. Shipping Costs
           </h2>
           <p className="text-(--text-secondary)">
@@ -73,7 +73,7 @@ export default function ShippingPolicy() {
         </section>
         
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">5. Contact Us</h2>
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">5. Contact Us</h2>
           <p className="text-(--text-secondary)">
             If you have any questions regarding our digital delivery or onboarding process, please contact us at:
             <br /><br />

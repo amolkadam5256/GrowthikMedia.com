@@ -13,6 +13,8 @@ const caveat = Caveat({
   subsets: ["latin"],
   variable: "--font-caveat",
   display: "swap",
+  // Used only for small handwritten accents, so it must not delay the first paint.
+  preload: false,
 });
 
 export const viewport: Viewport = {

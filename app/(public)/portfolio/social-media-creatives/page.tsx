@@ -2,6 +2,7 @@ import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
+import PortfolioNotes from '@/components/PublicComponents/portfolio/PortfolioNotes';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
@@ -46,6 +47,44 @@ export default function SocialMediaPage() {
         />
 
         <ClientPortfolioGrid initialData={socials} />
+
+        <PortfolioNotes
+          sections={[
+            {
+              title: "What We Make for House of Bunkar",
+              text: "The boutique sells Banarasi sarees, suits and dupattas, so the creatives have to show colour, fabric and detail clearly on a phone.",
+              items: [
+                "Product posts and carousels",
+                "Festive and exhibition graphics",
+                "Instagram Reels and product videos",
+                "Captions, hashtags and a monthly content calendar",
+              ],
+            },
+            {
+              title: "Creatives That Worked in Ads",
+              text: "The PULA Bazaar campaign used this content in Meta Ads. It recorded 9,226 three-second video views, 1,300 ThruPlays and 9,500 post engagements.",
+            },
+            {
+              title: "Ads for an Older Audience: PCMC",
+              text: "The retirement community campaign spoke to people aged 50 and above. A clear message and a short form mattered more than effects, because the aim was for people to leave their details.",
+            },
+            {
+              title: "How We Judge a Creative",
+              text: "A good-looking post is only the start. We look at what people did after seeing it.",
+              items: [
+                "Did people stop and watch?",
+                "Is the offer clear without sound?",
+                "Does it look like the same brand every time?",
+                "Did it bring a message, a click or a visit?",
+              ],
+            },
+          ]}
+          links={[
+            { label: "Read the House of Bunkar project", href: "/portfolio/house-of-bunkar-digital-marketing-case-study/" },
+            { label: "Read the PCMC lead generation project", href: "/portfolio/pcmc-lead-generation-case-study-pune/" },
+            { label: "Social media marketing services", href: "/services/social-media-marketing/" },
+          ]}
+        />
       </div>
     </div>
   );

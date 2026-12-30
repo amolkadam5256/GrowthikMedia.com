@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
+import PortfolioNotes from '@/components/PublicComponents/portfolio/PortfolioNotes';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
 
 export const metadata: Metadata = {
@@ -98,19 +99,42 @@ export default function PortfolioPage() {
             </div>
             <div className="w-px bg-gray-200 dark:bg-gray-800" />
             <div className="text-center">
-              <span className="block text-3xl font-black text-gray-900 dark:text-white">10+</span>
-              <span className="text-xs text-gray-500 uppercase font-semibold">Industries</span>
+              <span className="block text-3xl font-black text-gray-900 dark:text-white">3</span>
+              <span className="text-xs text-gray-500 uppercase font-semibold">Industries Shown</span>
             </div>
             <div className="w-px bg-gray-200 dark:bg-gray-800" />
             <div className="text-center">
-              <span className="block text-3xl font-black text-gray-900 dark:text-white">2</span>
-              <span className="text-xs text-gray-500 uppercase font-semibold">Global Markets</span>
+              <span className="block text-3xl font-black text-gray-900 dark:text-white">3</span>
+              <span className="text-xs text-gray-500 uppercase font-semibold">Full Case Studies</span>
             </div>
           </div>
         </section>
 
         {/* Client Side Grid with Filtering */}
         <ClientPortfolioGrid initialData={portfolioData} />
+
+        <PortfolioNotes
+          sections={[
+            {
+              title: "What This Portfolio Shows",
+              text: "Three client projects are published here in full. Each one covers a different kind of work, so you can start with the one closest to your business.",
+              items: [
+                "Reet Foods: a Next.js website with corporate gifting enquiry and quotation flows",
+                "House of Bunkar: social media management, creatives, Reels and Meta Ads",
+                "PCMC retirement community: a seven-day Meta Ads lead generation campaign",
+              ],
+            },
+            {
+              title: "How to Read the Numbers",
+              text: "Every figure belongs to one named campaign and period. Reach and impressions show how many people saw an ad. Leads show how many people sent their details. Results from one campaign do not predict another, because budget, offer and season all change the outcome.",
+            },
+          ]}
+          links={[
+            { label: "Read the Reet Foods project", href: "/portfolio/reet-foods-corporate-gifting-website/" },
+            { label: "Read the House of Bunkar project", href: "/portfolio/house-of-bunkar-digital-marketing-case-study/" },
+            { label: "Read the PCMC lead generation project", href: "/portfolio/pcmc-lead-generation-case-study-pune/" },
+          ]}
+        />
 
         {/* Internal CTA Links */}
         <section className="mt-20 text-center">

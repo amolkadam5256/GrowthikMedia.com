@@ -19,7 +19,7 @@ const slides: Slide[] = [
     subtitle: "Practical growth for Pune brands",
     description: "We don't just plan; we execute. Get the results your business deserves.",
     image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2670&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: 2,
@@ -27,7 +27,7 @@ const slides: Slide[] = [
     subtitle: "No jargon, just performance",
     description: "Build a brand that people actually care about and buy from.",
     image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2670&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=70&w=1200&auto=format&fit=crop",
   },
   {
     id: 3,
@@ -35,7 +35,7 @@ const slides: Slide[] = [
     subtitle: "SEO & Ads that convert",
     description: "Reach your local Pune customers exactly when they are looking for you.",
     image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=70&w=1200&auto=format&fit=crop",
   },
 ];
 

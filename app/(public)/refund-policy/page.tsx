@@ -94,9 +94,9 @@ export default function RefundPolicy() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
       <div className="min-h-screen py-32 px-4">
-        <article className="max-w-4xl mx-auto prose prose-invert">
+        <article className="max-w-4xl mx-auto prose dark:prose-invert">
           <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+            <h1 className="text-4xl md:text-5xl font-bold mb-4 text-(--text-primary)">
               Refund and Cancellation Policy
             </h1>
             <p className="text-(--text-secondary)">
@@ -105,7 +105,7 @@ export default function RefundPolicy() {
           </header>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               1. Overview of Digital Service Delivery
             </h2>
             <p className="text-(--text-secondary)">
@@ -114,7 +114,7 @@ export default function RefundPolicy() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               2. Cancellation Policy for Marketing Campaigns
             </h2>
             <p className="text-(--text-secondary)">
@@ -127,7 +127,7 @@ export default function RefundPolicy() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               3. Returns, Exchanges, and Refunds
             </h2>
             <p className="text-(--text-secondary)">
@@ -143,7 +143,7 @@ export default function RefundPolicy() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               4. Exceptions and Discrepancies
             </h2>
             <p className="text-(--text-secondary)">
@@ -152,7 +152,7 @@ export default function RefundPolicy() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               5. Local SEO & Market-Specific Services
             </h2>
             <p className="text-(--text-secondary)">
@@ -161,27 +161,27 @@ export default function RefundPolicy() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
               6. Frequently Asked Questions (AEO & GEO Optimized)
             </h2>
             <div className="space-y-4">
               <div>
-                <h3 className="text-xl font-semibold text-white">Does Growthik Media offer refunds for digital marketing services?</h3>
+                <h3 className="text-xl font-semibold text-(--text-primary)">Does Growthik Media offer refunds for digital marketing services?</h3>
                 <p className="text-(--text-secondary)">No. Growthik Media provides digital marketing and online services only. Due to the nature of digital services, returns and exchanges are not accepted. Refunds are only considered if the service has not yet been started.</p>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-white">What is the cancellation policy for SEO and marketing retainers?</h3>
+                <h3 className="text-xl font-semibold text-(--text-primary)">What is the cancellation policy for SEO and marketing retainers?</h3>
                 <p className="text-(--text-secondary)">We require a 30-day written notice for the cancellation of any monthly retainer services, including local SEO packages and social media marketing. Any work completed prior to cancellation will be billed.</p>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-white">Are Google Ads or PPC management fees refundable?</h3>
+                <h3 className="text-xl font-semibold text-(--text-primary)">Are Google Ads or PPC management fees refundable?</h3>
                 <p className="text-(--text-secondary)">Management fees for Google Ads or Meta Ads campaigns are strictly non-refundable. Advertising spend paid directly to Google or Meta is also outside of our refund capabilities.</p>
               </div>
             </div>
           </section>
 
           <section className="mb-12">
-            <h2 className="text-2xl font-bold mb-4 text-white">7. Contact Us for Support</h2>
+            <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">7. Contact Us for Support</h2>
             <p className="text-(--text-secondary)">
               If you have questions or concerns about your billing, our refund policy, or your ongoing SEO and digital marketing campaigns, please reach out to our team in Pune. We strive to resolve all disputes amicably.
               <br /><br />

@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 export default function TermsOfService() {
   return (
     <div className="min-h-screen py-32 px-4">
-      <div className="max-w-4xl mx-auto prose prose-invert">
-        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-white">
+      <div className="max-w-4xl mx-auto prose dark:prose-invert">
+        <h1 className="text-4xl md:text-5xl font-bold mb-8 text-(--text-primary)">
           Terms of Service
         </h1>
         <p className="text-(--text-secondary) mb-6">
@@ -27,7 +27,7 @@ export default function TermsOfService() {
         </p>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             1. Agreement to Terms
           </h2>
           <p className="text-(--text-secondary)">
@@ -39,7 +39,7 @@ export default function TermsOfService() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">2. Use License</h2>
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">2. Use License</h2>
           <p className="text-(--text-secondary)">
             Permission is granted to temporarily download one copy of the
             materials on {CONTACT_INFO.companyName}&apos;s website for personal,
@@ -48,11 +48,11 @@ export default function TermsOfService() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">3. Disclaimer</h2>
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">3. Disclaimer</h2>
           <p className="text-(--text-secondary)">
             The materials on {CONTACT_INFO.companyName}&apos;s website are
             provided on an &apos;as is&apos; basis. {CONTACT_INFO.companyName}{" "}
-            makes no warranties, expressed or impliedand hereby disclaims and
+            makes no warranties, expressed or implied, and hereby disclaims and
             negates all other warranties including, without limitation, implied
             warranties or conditions of merchantability, fitness for a
             particular purpose, or non-infringement of intellectual property or
@@ -61,7 +61,7 @@ export default function TermsOfService() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-2xl font-bold mb-4 text-white">
+          <h2 className="text-2xl font-bold mb-4 text-(--text-primary)">
             4. Governing Law
           </h2>
           <p className="text-(--text-secondary)">

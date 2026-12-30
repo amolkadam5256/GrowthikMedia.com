@@ -80,9 +80,9 @@ const AboutHeroSection = () => {
               {/* SEO Text Block */}
               <div className="mb-8">
                 <p className="text-sm text-(--text-secondary) leading-relaxed opacity-80">
-                  We're one of Pune's top-rated{" "}
+                  We're a Pune{" "}
                   <strong className="text-(--text-primary)">
-                    digital marketing agencies
+                    digital marketing agency
                   </strong>
                   , known for{" "}
                   <strong className="text-(--text-primary)">
