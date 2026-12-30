@@ -4,51 +4,45 @@ import React from "react";
 import Link from "next/link";
 import ServiceButton from "./ServiceButton";
 import { trackEvent } from "@/lib/analytics";
-import {
-  Search,
-  Target,
-  Facebook,
-  BarChart,
-  Code,
-  Zap,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import PageArt, { type ArtName } from "@/components/PublicComponents/ui/PageArt";
 
-const CORE_SERVICES = [
+const CORE_SERVICES: { title: string; description: string; href: string; art: ArtName }[] = [
   {
     title: "SEO Services in Pune",
     description: "Technical, local and content SEO that builds organic demand over time.",
     href: "/services/seo/",
-    icon: Search,
+    art: "seo",
   },
   {
     title: "Google Ads Management",
     description: "High-intent paid search campaigns measured on leads and cost per result.",
     href: "/services/ppc-google-ads/",
-    icon: Target,
+    art: "ads",
   },
   {
     title: "Meta Ads",
     description: "Facebook and Instagram campaigns for reach, remarketing and conversions.",
     href: "/services/meta-ads/",
-    icon: Facebook,
+    art: "social",
   },
   {
     title: "Performance Marketing",
     description: "CPA, ROAS and funnel tracking across paid channels.",
     href: "/services/performance-marketing/",
-    icon: BarChart,
+    art: "analytics",
   },
   {
     title: "Website Development",
     description: "Next.js, React and WordPress sites built to load fast and convert.",
     href: "/services/website-development/",
-    icon: Code,
+    art: "web",
   },
   {
     title: "B2B Lead Generation",
     description: "Search, LinkedIn and conversion paths for qualified enquiries.",
     href: "/services/lead-generation/",
-    icon: Zap,
+    art: "message",
   },
 ];
 
@@ -62,7 +56,7 @@ const OurServicesSection = React.memo(() => {
     >
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Section Header */}
-        <header className="text-center mb-20">
+        <header className="text-center mb-14">
           {/* Animated Top Line */}
           <div
             className="flex items-center justify-center gap-4 mb-6"
@@ -129,24 +123,23 @@ const OurServicesSection = React.memo(() => {
           data-aos="fade-up"
           data-aos-delay="400"
         >
-          {CORE_SERVICES.map((service) => {
-            const Icon = service.icon;
-            return (
-              <Link
-                key={service.href}
-                href={service.href}
-                className="block p-8 border-2 border-(--border) bg-(--surface) hover:border-(--color-primary) transition-all group"
-              >
-                <Icon className="w-8 h-8 text-(--color-primary) mb-5" />
-                <h3 className="text-xl font-black text-(--text-primary) mb-3 group-hover:text-(--color-primary) transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-sm text-(--text-secondary) leading-relaxed">
-                  {service.description}
-                </p>
-              </Link>
-            );
-          })}
+          {CORE_SERVICES.map((service) => (
+            <Link
+              key={service.href}
+              href={service.href}
+              className="group grid grid-cols-[7.5rem_1fr] items-center overflow-hidden md:flex md:flex-col md:items-stretch rounded-3xl border border-(--border) bg-(--surface) transition-all duration-300 hover:-translate-y-1 hover:border-(--color-primary) hover:shadow-xl"
+            >
+              <PageArt name={service.art} decorative className="max-w-none! pl-3 md:px-10 md:pt-8" />
+              <div className="flex grow flex-col p-5 md:p-7">
+                <h3 className="mb-2 text-lg font-bold md:text-xl text-(--text-primary)">{service.title}</h3>
+                <p className="mb-3 text-sm text-(--text-secondary) leading-relaxed md:mb-5 md:text-base">{service.description}</p>
+                <span className="mt-auto inline-flex items-center gap-2 text-sm font-bold text-(--color-primary)">
+                  See how it works
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+            </Link>
+          ))}
         </div>
 
         {/* CTA Section */}
@@ -163,70 +156,9 @@ const OurServicesSection = React.memo(() => {
               <ServiceButton text="Get Started Today" onClick={() => trackEvent("cta_intent", { content_name: "Services Section CTA" })} />
             </Link>
           </div>
-
-          {/* Stats Section */}
-          <ul
-            className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 pt-16 border-t list-none p-0"
-            style={{
-              borderColor: "var(--border)",
-            }}
-          >
-            {[
-              { number: "30+", label: "Projects Completed" },
-              { number: "10+", label: "Happy Clients" },
-              { number: "5+", label: "Team Members" },
-              { number: "2020", label: "Established" },
-            ].map((stat, index) => (
-              <li
-                key={index}
-                className="text-center group cursor-pointer"
-                data-aos="zoom-in"
-                data-aos-delay={500 + index * 100}
-              >
-                <div
-                  className="text-3xl md:text-4xl font-bold mb-2 transition-all duration-300 group-hover:scale-110"
-                  style={{
-                    color: "var(--color-primary)",
-                  }}
-                >
-                  {stat.number}
-                </div>
-                <div
-                  className="text-sm md:text-base font-medium"
-                  style={{
-                    color: "var(--text-secondary)",
-                  }}
-                >
-                  {stat.label}
-                </div>
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
 
-      {/* Decorative Elements */}
-      <div className="absolute top-10 right-10 w-20 h-20 opacity-10 pointer-events-none">
-        <div
-          className="w-full h-full border-4 animate-spin will-change-transform"
-          style={{
-            borderColor: "var(--color-primary)",
-            borderRadius: "30% 70% 70% 30% / 30% 30% 70% 70%",
-            animationDuration: "10s",
-          }}
-        />
-      </div>
-      <div className="absolute bottom-10 left-10 w-16 h-16 opacity-10 pointer-events-none">
-        <div
-          className="w-full h-full border-4 animate-spin will-change-transform"
-          style={{
-            borderColor: "#FFD700",
-            borderRadius: "70% 30% 30% 70% / 70% 70% 30% 30%",
-            animationDuration: "8s",
-            animationDirection: "reverse",
-          }}
-        />
-      </div>
     </section>
   );
 });

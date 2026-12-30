@@ -85,7 +85,7 @@ const ProblemSolutionSection = React.memo(() => {
 
           {/* Problems Column */}
           <div
-            className="bg-(--surface) border border-(--border)  p-8 md:p-12 relative overflow-hidden group hover:border-red-500/30 transition-all duration-500 hover:shadow-lg"
+            className="bg-(--surface) border border-(--border)  rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:border-red-500/30 transition-all duration-500 hover:shadow-lg"
             data-aos="fade-right"
           >
             <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
@@ -118,7 +118,7 @@ const ProblemSolutionSection = React.memo(() => {
 
           {/* Solutions Column */}
           <div
-            className="bg-(--surface) border border-(--border) p-8 md:p-12 relative overflow-hidden group hover:border-green-500/30 transition-all duration-500 hover:shadow-lg"
+            className="bg-(--surface) border border-(--border) rounded-3xl p-8 md:p-12 relative overflow-hidden group hover:border-green-500/30 transition-all duration-500 hover:shadow-lg"
             data-aos="zoom-in"
           >
             <div className="absolute top-0 right-0 w-32 h-32 bg-green-500/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />

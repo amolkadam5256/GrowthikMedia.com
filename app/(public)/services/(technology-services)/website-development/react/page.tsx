@@ -22,6 +22,7 @@ import {
   Globe,
 } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: "React Development Services in Pune | Growthik Media",
@@ -43,7 +44,7 @@ export default function ServicePage() {
   return (
     <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
       {/* 1. HERO SECTION */}
-      <section className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden">
+      <section className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
         <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-[50%] h-[50%] bg-blue-500/5 blur-[120px] rounded-full pointer-events-none" />
 
@@ -81,6 +82,7 @@ export default function ServicePage() {
             </Link>
           </div>
         </div>
+        <PageArt name="code" priority />
       </section>
 
       <script
@@ -570,7 +572,7 @@ export default function ServicePage() {
 
           <div className="flex flex-wrap justify-center gap-8 text-white/80 text-sm font-bold uppercase tracking-wider">
             <div className="flex items-center gap-2">
-              <MapPin className="w-5 h-5 text-white" /> Baner, Pune
+              <MapPin className="w-5 h-5 text-white" /> Warje, Pune
             </div>
             <div className="flex items-center gap-2">
               <Search className="w-5 h-5 text-white" /> Get Instant Quote

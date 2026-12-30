@@ -38,6 +38,7 @@ export default function CaseStudiesPage() {
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
+          art="analytics"
           eyebrow="Case Studies"
           title="See The Deep Method."
           description="Read how we planned, built and measured our work in corporate gifting, ethnic fashion and retirement living."

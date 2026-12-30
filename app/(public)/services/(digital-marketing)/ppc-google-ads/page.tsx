@@ -5,6 +5,7 @@ import { ArrowRight, Target, MousePointer2, TrendingUp, BarChart, Rocket } from 
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { PPC_FAQ } from "@/constants/faqData";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "ppc-google-ads";
 const title = "Google Ads & PPC Agency in Pune | Growthik Media";
@@ -42,14 +43,14 @@ export default function GoogleAdsPage() {
         "provider": { "@id": `${CONTACT_INFO.website}/#localbusiness` },
         "areaServed": { "@type": "City", name: "Pune" }})}} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <Target className="w-4 h-4" /> Google Ads Specialists
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Buy Leads, Not Clicks: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Buy Leads, Not Clicks: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               Stop bleeding budget on broad keywords. We build surgical PPC campaigns for Pune companies targeting <strong>IT professionals in Hinjewadi and HNIs in Baner & Aundh</strong>.
@@ -60,6 +61,7 @@ export default function GoogleAdsPage() {
             </div>
             <p className="text-sm text-(--text-secondary)">We report cost per lead every month, so you can see what each enquiry costs.</p>
           </div>
+          <PageArt name="ads" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

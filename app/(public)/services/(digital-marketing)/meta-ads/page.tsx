@@ -5,6 +5,7 @@ import { CheckCircle2, ArrowRight, Instagram, Facebook, Rocket, Palette, Target 
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { META_ADS_FAQ } from "@/constants/faqData";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "meta-ads";
 const title = "Meta Ads Agency in Pune | Facebook & Instagram Ads";
@@ -43,14 +44,14 @@ export default function MetaAdsPage() {
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <Instagram className="w-4 h-4" /> Scroll-Stopping Creativity
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Scale Your Feed: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Scale Your Feed: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               We build visual-first ad systems for Pune brands near <strong>Balewadi High Street, Aundh, and Baner</strong> that turn casual browsers into loyal customers.
@@ -60,6 +61,7 @@ export default function MetaAdsPage() {
               <Link href="/contact/" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Book Strategy Call</Link>
             </div>
           </div>
+          <PageArt name="ads" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

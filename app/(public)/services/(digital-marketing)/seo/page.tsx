@@ -20,6 +20,7 @@ import {
 import { CONTACT_INFO } from "@/constants/contact";
 import { SEO_FAQ } from "@/constants/faqData";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const canonicalUrl = `${CONTACT_INFO.website}/services/seo/`;
 const title = "SEO Company in Pune for Organic Growth | Growthik";
@@ -227,15 +228,17 @@ export default function SEOCompanyPunePage() {
                 Growthik Media helps Pune businesses, SaaS teams, ecommerce brands and service companies improve organic visibility through technical SEO, local SEO, content strategy, search-intent mapping and measurable conversion paths. Campaigns can support local, national and international goals when the business model calls for it.
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                <Link href="/audit/" className="inline-flex items-center justify-center gap-2 bg-(--color-primary) px-6 py-4 font-bold text-white transition hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary)">
+                <Link href="/audit/" className="inline-flex items-center justify-center gap-2 rounded-xl bg-(--color-primary) px-6 py-4 font-bold text-white transition hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary)">
                   Get Your Free SEO Audit <ArrowRight className="h-5 w-5" />
                 </Link>
-                <Link href="/contact/" className="inline-flex items-center justify-center gap-2 border border-(--border) bg-(--surface) px-6 py-4 font-bold transition hover:border-(--color-primary) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary)">
+                <Link href="/contact/" className="inline-flex items-center justify-center gap-2 rounded-xl border border-(--border) bg-(--surface) px-6 py-4 font-bold transition hover:border-(--color-primary) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-primary)">
                   Book a Strategy Call
                 </Link>
               </div>
             </div>
-            <aside className="border border-(--border) bg-(--surface) p-6">
+            <div>
+            <PageArt name="seo" priority className="mb-6" />
+            <aside className="rounded-3xl border border-(--border) bg-(--surface) p-6">
               <h2 className="mb-4 text-xl font-black">What SEO Should Improve</h2>
               <ul className="space-y-4 text-sm leading-6 text-(--text-secondary)">
                 {["Qualified organic traffic", "Search visibility for relevant services", "Lead generation and conversion quality", "Technical health and crawl efficiency", "Content authority and internal link depth", "Local visibility across Pune search intent"].map((item) => (
@@ -243,6 +246,7 @@ export default function SEOCompanyPunePage() {
                 ))}
               </ul>
             </aside>
+            </div>
           </div>
         </header>
 
@@ -252,7 +256,7 @@ export default function SEOCompanyPunePage() {
             <p className="mb-10 max-w-3xl text-(--text-secondary)">A useful SEO hub should explain the work clearly. These are the service areas Growthik can combine depending on your site, market and growth objective.</p>
             <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {services.map(({ title, text, icon: Icon }) => (
-                <article key={title} className="border border-(--border) bg-(--background) p-6">
+                <article key={title} className="rounded-2xl border border-(--border) bg-(--background) p-6">
                   <Icon className="mb-4 h-7 w-7 text-(--color-primary)" />
                   <h3 className="mb-3 text-xl font-black">{title}</h3>
                   <p className="text-sm leading-6 text-(--text-secondary)">{text}</p>
@@ -287,7 +291,7 @@ export default function SEOCompanyPunePage() {
                 <p className="mb-6 leading-7 text-(--text-secondary)">Keyword work is mapped to business intent, not volume alone: keyword to intent, intent to page, page to content, content to internal link, and internal link to conversion action. A search like “technical SEO audit” may need an audit page or section, while “SEO company in Pune” belongs on this service hub.</p>
                 <p className="leading-7 text-(--text-secondary)">Topical authority comes from clear relationships: this pillar page links to service pages, industry pages, location pages and supporting articles. Blog posts then link back to the most relevant service page using natural anchor text.</p>
               </div>
-              <div className="border border-(--border) bg-(--background) p-6">
+              <div className="rounded-2xl border border-(--border) bg-(--background) p-6">
                 <h3 className="mb-4 text-xl font-black">Technical SEO Checklist</h3>
                 <div className="grid grid-cols-1 gap-2 text-sm text-(--text-secondary)">
                   {checklist.map((item) => <span key={item} className="flex gap-2"><CheckCircle2 className="h-4 w-4 shrink-0 text-(--color-primary)" />{item}</span>)}
@@ -317,7 +321,7 @@ export default function SEOCompanyPunePage() {
             <h2 className="mb-8 text-3xl font-black">Industry SEO Solutions</h2>
             <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {industries.map(([name, text]) => (
-                <article key={name} className="border border-(--border) bg-(--background) p-6">
+                <article key={name} className="rounded-2xl border border-(--border) bg-(--background) p-6">
                   <h3 className="mb-3 text-xl font-black">{name}</h3>
                   <p className="text-sm leading-6 text-(--text-secondary)">{text}</p>
                 </article>
@@ -328,15 +332,15 @@ export default function SEOCompanyPunePage() {
 
         <section className="px-6 py-16 lg:px-12">
           <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-3">
-            <article className="border border-(--border) bg-(--surface) p-6">
+            <article className="rounded-2xl border border-(--border) bg-(--surface) p-6">
               <h2 className="mb-4 text-2xl font-black">GEO & AI Search Optimization</h2>
               <p className="leading-7 text-(--text-secondary)">AI-generated search experiences reward clear, crawlable and authoritative information. We improve entity clarity, structured content, FAQs, semantic relationships and answer-focused sections. Schema and strong content can support machine understanding, but they do not guarantee citations in Google AI results or ChatGPT.</p>
             </article>
-            <article className="border border-(--border) bg-(--surface) p-6">
+            <article className="rounded-2xl border border-(--border) bg-(--surface) p-6">
               <h2 className="mb-4 text-2xl font-black">Google Search Console</h2>
               <p className="leading-7 text-(--text-secondary)">GSC helps monitor indexing, queries, impressions, clicks, CTR, page performance, crawl or indexing problems and Core Web Vitals data where available. It is used to find opportunities and diagnose problems, not just export ranking screenshots.</p>
             </article>
-            <article className="border border-(--border) bg-(--surface) p-6">
+            <article className="rounded-2xl border border-(--border) bg-(--surface) p-6">
               <h2 className="mb-4 text-2xl font-black">Measuring SEO ROI</h2>
               <p className="leading-7 text-(--text-secondary)">GA4 and GTM connect organic traffic to landing-page engagement, leads, conversions and revenue where tracking exists. Useful SEO KPIs include clicks, impressions, CTR, rankings, non-branded traffic, qualified leads, conversion rate and assisted conversions.</p>
             </article>
@@ -350,7 +354,7 @@ export default function SEOCompanyPunePage() {
               <p className="mb-6 leading-7 text-(--text-secondary)">Growthik Media is a Pune-based digital marketing and web development team. The SEO advantage is practical: technical development capability, local SEO knowledge, content planning, performance-marketing context and measurement through analytics.</p>
               <p className="leading-7 text-(--text-secondary)">For pricing, we scope SEO after reviewing website size, competition, industry, location, technical complexity, content requirements and business objectives.</p>
             </div>
-            <div className="border border-(--border) bg-(--background) p-6">
+            <div className="rounded-2xl border border-(--border) bg-(--background) p-6">
               <h3 className="mb-4 text-xl font-black">Engagement Process</h3>
               <ol className="space-y-3 text-sm text-(--text-secondary)">
                 {["Discovery", "Technical audit", "Keyword and intent research", "Strategy", "Implementation", "Content and authority development", "Measurement", "Continuous optimization"].map((step) => (
@@ -401,8 +405,8 @@ export default function SEOCompanyPunePage() {
             <h2 className="mb-5 text-3xl font-black md:text-5xl">Ready to Build a Stronger Organic Growth Engine?</h2>
             <p className="mx-auto mb-8 max-w-2xl leading-7 text-(--text-secondary)">Start with a practical audit of your technical foundation, content opportunities, local visibility and conversion tracking.</p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
-              <Link href="/audit/" className="inline-flex items-center justify-center gap-2 bg-(--color-primary) px-6 py-4 font-bold text-white transition hover:bg-black">Get Your Free SEO Audit <ArrowRight className="h-5 w-5" /></Link>
-              <Link href="/contact/" className="inline-flex items-center justify-center gap-2 border border-(--border) bg-(--surface) px-6 py-4 font-bold transition hover:border-(--color-primary)">Book a Strategy Call</Link>
+              <Link href="/audit/" className="inline-flex items-center justify-center gap-2 rounded-xl bg-(--color-primary) px-6 py-4 font-bold text-white transition hover:bg-black">Get Your Free SEO Audit <ArrowRight className="h-5 w-5" /></Link>
+              <Link href="/contact/" className="inline-flex items-center justify-center gap-2 rounded-xl border border-(--border) bg-(--surface) px-6 py-4 font-bold transition hover:border-(--color-primary)">Book a Strategy Call</Link>
             </div>
           </div>
         </section>

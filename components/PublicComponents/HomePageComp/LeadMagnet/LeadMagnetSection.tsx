@@ -58,12 +58,12 @@ const LeadMagnetSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-3 gap-8">
           {magnets.map((magnet, idx) => (
             <motion.div
               key={magnet.id}
               whileHover={{ y: -10 }}
-              className={`bg-(--background) p-8 border-2 border-(--border) hover:border-(--color-primary) transition-all duration-300 group shadow-lg relative flex flex-col h-full overflow-hidden`}
+              className={`bg-(--background) rounded-3xl p-8 border-2 border-(--border) hover:border-(--color-primary) transition-all duration-300 group shadow-lg relative flex flex-col h-full overflow-hidden`}
               data-aos="fade-up"
               data-aos-delay={idx * 100}
             >

@@ -15,8 +15,9 @@ const PortfolioHighlightsSection = React.memo(() => {
   const projectsToDisplay = featuredProjects.map(project => ({
     category: project.industry || project.category.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
     title: project.title,
-    link: `/portfolio/${project.slug}`,
-    metric: project.results && project.results.length > 0 ? project.results[0].value : "Live Results",
+    link: `/portfolio/${project.slug}/`,
+    image: project.thumbnail,
+    metric: project.results && project.results.length > 0 ? `${project.results[0].metric}: ${project.results[0].value}` : undefined,
   }));
   return (
     <section className="py-16 md:py-24 px-4 bg-(--surface) relative transition-colors duration-500 overflow-hidden border-y border-(--border)">
@@ -50,7 +51,7 @@ const PortfolioHighlightsSection = React.memo(() => {
               data-aos="fade-up"
               data-aos-delay="100"
             >
-              Recent <br /> <span className="text-(--color-primary)">Work</span>
+              Recent <span className="text-(--color-primary)">Work</span>
             </h2>
           </div>
 
@@ -59,15 +60,14 @@ const PortfolioHighlightsSection = React.memo(() => {
             data-aos="fade-left"
             data-aos-delay="200"
           >
-            <p className="text-lg md:text-xl text-(--text-secondary) lg:text-right max-w-sm leading-relaxed font-medium italic">
-              "We create digital experiences that actually sell and scale. Dive into
-              our latest projects below."
+            <p className="text-lg md:text-xl text-(--text-secondary) lg:text-right max-w-sm leading-relaxed">
+              Websites and campaigns we built for real clients. Open one to see the brief, the work and the numbers.
             </p>
           </div>
         </div>
 
         {/* Portfolio Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-24 gap-x-10">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projectsToDisplay.map((project, index) => (
             <PortfolioCard
               key={project.title}
@@ -78,7 +78,7 @@ const PortfolioHighlightsSection = React.memo(() => {
         </div>
 
         {/* BIG CENTERED "VIEW ALL" BUTTON */}
-        <div className="mt-32 flex justify-center" data-aos="fade-up">
+        <div className="mt-14 flex justify-center" data-aos="fade-up">
           <Link
             href="/portfolio"
             onClick={() => trackEvent("ViewContent", { content_name: "Portfolio All Projects" })}
@@ -94,38 +94,6 @@ const PortfolioHighlightsSection = React.memo(() => {
           </Link>
         </div>
 
-        {/* Bottom Banner Stats */}
-        <div className="mt-32 pt-20 border-t border-(--border) flex flex-wrap justify-between items-center gap-12">
-          <div className="flex flex-wrap gap-12 md:gap-20">
-            {[
-              { val: "30+", label: "Projects Completed" },
-              { val: "10+", label: "Happy Clients" },
-              { val: "2020", label: "Established" },
-            ].map((stat, i) => (
-              <div
-                key={i}
-                className="flex flex-col"
-                data-aos="zoom-in"
-                data-aos-delay={i * 100}
-              >
-                <span className="text-5xl md:text-5xl font-black text-(--text-primary) tracking-tighter">
-                  {stat.val}
-                </span>
-                <div className="flex items-center gap-2">
-                  <div className="w-4 h-[2px] bg-(--color-primary)" />
-                  <span className="text-xs font-bold uppercase tracking-widest text-(--text-secondary)">
-                    {stat.label}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="max-w-sm lg:text-right" data-aos="fade-left">
-            <p className="text-(--text-secondary) italic font-medium">
-              "Focusing on performance and growth for Pune businesses, one project at a time."
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );

@@ -1,6 +1,7 @@
 import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: `Refund & Cancellation Policy | Growthik Media`,
@@ -93,8 +94,9 @@ export default function RefundPolicy() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
-      <div className="min-h-screen py-32 px-4">
+      <div className="min-h-screen px-4 pb-24 pt-28">
         <article className="max-w-4xl mx-auto prose dark:prose-invert">
+          <PageArt name="policy" priority className="not-prose float-none mb-8 max-w-[16rem]! mx-auto sm:float-right sm:ml-8" />
           <header className="mb-12">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 text-(--text-primary)">
               Refund and Cancellation Policy

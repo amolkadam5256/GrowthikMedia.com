@@ -1,4 +1,6 @@
-import React from 'react';
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import PageArt, { type ArtName } from "./PageArt";
 
 interface PageHeroProps {
   eyebrow: string;
@@ -6,31 +8,39 @@ interface PageHeroProps {
   description: string;
   ctaText?: string;
   ctaLink?: string;
+  art?: ArtName;
 }
 
-export default function PageHero({ eyebrow, title, description, ctaText, ctaLink }: PageHeroProps) {
+export default function PageHero({
+  eyebrow,
+  title,
+  description,
+  ctaText,
+  ctaLink,
+  art = "growth",
+}: PageHeroProps) {
   return (
-    <section className="text-center md:text-left mb-16 flex flex-col md:flex-row items-end justify-between gap-8 pt-8">
-      <div className="max-w-2xl">
-        <span className="text-red-600 font-bold tracking-wider uppercase text-sm mb-3 block">
+    <section className="mb-16 grid items-center gap-10 rounded-[2rem] bg-(--surface) p-6 text-center md:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:p-14 lg:text-left">
+      <div>
+        <p className="mb-4 inline-flex items-center gap-2 text-sm font-bold text-(--color-primary)">
+          <span className="gm-play" aria-hidden="true" />
           {eyebrow}
-        </span>
-        <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white mb-4">
+        </p>
+        <h1 className="mb-5 text-4xl font-extrabold leading-[1.08] text-(--text-primary) md:text-5xl">
           {title}
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
-          {description}
-        </p>
+        <p className="text-lg leading-relaxed text-(--text-secondary)">{description}</p>
+        {ctaText && ctaLink && (
+          <Link
+            href={ctaLink}
+            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-(--color-primary) px-7 py-4 font-bold text-white transition-transform hover:-translate-y-0.5"
+          >
+            {ctaText}
+            <ArrowRight className="h-5 w-5" />
+          </Link>
+        )}
       </div>
-      
-      {ctaText && ctaLink && (
-        <a 
-          href={ctaLink} 
-          className="px-8 py-3 bg-red-600 hover:bg-red-700 text-white font-bold rounded-lg shadow-md transition-all whitespace-nowrap"
-        >
-          {ctaText}
-        </a>
-      )}
+      <PageArt name={art} priority />
     </section>
   );
 }

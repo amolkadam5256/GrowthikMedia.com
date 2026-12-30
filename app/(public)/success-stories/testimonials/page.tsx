@@ -38,6 +38,7 @@ export default function TestimonialsPage() {
     <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHero
+          art="message"
           eyebrow="Testimonials"
           title="What Our Clients Say"
           description="Feedback from businesses we have worked with, linked to the work itself."

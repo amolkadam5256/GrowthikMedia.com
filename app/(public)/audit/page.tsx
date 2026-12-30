@@ -4,6 +4,7 @@ import { CONTACT_INFO } from "@/constants/contact";
 import AuditRequestForm from "@/components/PublicComponents/common/AuditRequestForm";
 import { ShieldCheck, Zap, BarChart4 } from "lucide-react";
 import { buildFaqSchema } from "@/lib/seo/schema";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const auditAreas = [
   { title: "Technical SEO", text: "Indexing, sitemap, redirects, broken links, page titles and structured data." },
@@ -45,12 +46,14 @@ export default function GrowthAudit() {
           </div>
           <h1 className="text-4xl md:text-5xl font-black text-(--text-primary) leading-[1.1] uppercase tracking-tighter">
             Stop Guessing. <br />
-            <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-600">Start Scaling.</span>
+            <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">Start Scaling.</span>
           </h1>
           <p className="text-lg md:text-xl text-(--text-secondary) leading-relaxed font-medium">
             Most businesses fly blind when it comes to their digital growth. Our experts manually analyze 50+ data points to build your roadmap to market dominance in Pune.
           </p>
           
+          <PageArt name="analytics" priority className="lg:mx-0! max-w-md!" />
+
           <h2 className="sr-only">What you get</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
              <div className="p-4 bg-(--background) border border-(--border) rounded-2xl">
@@ -58,11 +61,11 @@ export default function GrowthAudit() {
                 <h3 className="font-bold text-sm text-(--text-primary)">Security & Tech Audit</h3>
              </div>
              <div className="p-4 bg-(--background) border border-(--border) rounded-2xl">
-                <BarChart4 className="w-8 h-8 text-blue-500 mb-3" />
+                <BarChart4 className="w-8 h-8 text-(--color-primary) mb-3" />
                 <h3 className="font-bold text-sm text-(--text-primary)">Conversion (CRO) Audit</h3>
              </div>
              <div className="p-4 bg-(--background) border border-(--border) rounded-2xl">
-                <Zap className="w-8 h-8 text-yellow-500 mb-3" />
+                <Zap className="w-8 h-8 text-(--color-primary) mb-3" />
                 <h3 className="font-bold text-sm text-(--text-primary)">Speed & SEO Audit</h3>
              </div>
           </div>

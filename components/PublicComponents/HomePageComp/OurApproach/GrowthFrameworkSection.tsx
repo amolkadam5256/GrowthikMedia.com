@@ -70,8 +70,8 @@ const GrowthFrameworkSection = React.memo(() => {
             <div className="w-12 h-[2px] bg-(--color-primary)" />
           </div>
           <h2 className="text-4xl md:text-5xl lg:text-5xl font-black text-(--text-primary) uppercase tracking-tighter mb-6 leading-[1.1]">
-            GROWTH STRATEGY{" "}
-            <span className="text-(--color-primary)">FRAMEWORK</span>
+            Growth Strategy{" "}
+            <span className="text-(--color-primary)">Framework</span>
           </h2>
           <p className="text-lg md:text-xl text-(--text-secondary) font-light italic max-w-2xl mx-auto leading-relaxed">
             How We Take You to the Top
@@ -79,13 +79,13 @@ const GrowthFrameworkSection = React.memo(() => {
         </div>
 
         {/* Steps Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {STEPS.map((step, index) => {
             const Icon = step.icon;
             return (
               <div
                 key={index}
-                className="group relative p-8 bg-(--surface) border border-(--border) hover:border-(--color-primary) transition-all duration-500"
+                className="group relative rounded-3xl p-8 bg-(--surface) border border-(--border) hover:border-(--color-primary) transition-all duration-500"
                 data-aos="fade-up"
               >
                 {/* Step Number */}

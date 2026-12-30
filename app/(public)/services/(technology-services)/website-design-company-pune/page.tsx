@@ -25,6 +25,7 @@ import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { WEBSITE_DESIGN_FAQ } from "@/constants/faqData";
 import { images } from "@/app/assets/images/images";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: "Website Design Company in Pune | Growthik Media",
@@ -136,32 +137,16 @@ export default function WebsiteDesignPunePage() {
           summary="Growthik Media is a premium web design agency in Pune specializing in custom business websites, high-conversion eCommerce platforms and search-optimized digital experiences. Delivering elite UI/UX and technical engineering for growth."
         />
         {/* 1. HERO SECTION */}
-        <header
-          className="relative w-full pt-32 pb-40 flex flex-col items-center overflow-x-hidden min-h-screen bg-(--background)"
-          aria-label="Hero Section"
-        >
-          {/* Subtle Grid Pattern Overlay */}
-          <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PHBhdGggZD0iTTAgMGg0MHY0MEgweiIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0wIDAuNWg0ME0wLjUgMHY0MCIgc3Ryb2tlPSJyZ2JhKDE1MCwxNTAsMTUwLDAuMSkiLz48L3N2Zz4=')] opacity-50 dark:opacity-10 pointer-events-none mix-blend-multiply dark:mix-blend-screen" />
-
-          {/* Main Title Content */}
-          <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center px-4 md:px-6">
-            <h4 className="font-extrabold uppercase tracking-[0.2em] text-xs md:text-sm text-(--text-primary) mb-6 flex items-center gap-2 bg-(--surface) border border-(--border) px-6 py-2.5 rounded-full shadow-sm">
-              <span className="w-2 h-2 rounded-full bg-(--color-primary) animate-pulse" />
+        <header className="gm-hero relative overflow-hidden border-b border-(--border) px-6 pb-14 pt-24 lg:pb-20 lg:pt-24">
+          <div className="flex flex-col items-center lg:items-start!">
+            <p className="mb-5 inline-flex items-center gap-2 text-sm font-bold text-(--color-primary)">
+              <span className="gm-play" aria-hidden="true" />
               Website Design Company In Pune
-            </h4>
-
-            <h1 className="text-5xl sm:text-5xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[0.95] uppercase text-(--text-primary) text-center drop-shadow-sm">
-              Website Design
-              <br /> Company Pune
+            </p>
+            <h1 className="mb-6 text-4xl font-extrabold leading-[1.06] text-(--text-primary) md:text-5xl">
+              Website Design Company Pune
             </h1>
-
-            <div className="inline-flex items-center gap-2 border-y-2 border-(--border) py-3 mb-10">
-              <p className="font-bold text-center text-(--color-primary) tracking-[0.1em] md:tracking-[0.2em] uppercase text-xs md:text-sm px-4 md:px-8">
-                Custom • SEO-Friendly • Conversion-Focused
-              </p>
-            </div>
-
-            <p className="text-base md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-12 leading-relaxed text-center px-2">
+            <p className="mb-8 max-w-2xl text-lg leading-relaxed text-(--text-secondary)">
               Looking for a professional Website Design Company in Pune? We
               build high-performance digital assets that rank on Google and
               convert visitors into customers.{" "}
@@ -169,158 +154,22 @@ export default function WebsiteDesignPunePage() {
                 Predictable Revenue Systems, Not Just Ads.
               </strong>
             </p>
-
-            {/* CTA section with Growthik Dash Border style */}
-            <div className="relative flex flex-col sm:flex-row items-center justify-center gap-6 z-20">
-              {/* Annotation like Growthik */}
-              <div className="absolute -left-20 md:-left-32 -top-8 hidden lg:block text-(--text-primary)">
-                <p className="text-lg md:text-xl transform -rotate-12 mb-2 font-medium italic">
-                  Let’s Grow Together
-                </p>
-                <svg
-                  className="w-16 h-8 transform -scale-y-100 rotate-180 opacity-60"
-                  viewBox="0 0 60 30"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                >
-                  <path d="M50,25 Q30,5 5,20 L10,15 M5,20 L15,22" />
-                </svg>
-              </div>
-
-              {/* Growthik Highlighted Dash Button */}
-              <div className="relative p-1.5 md:p-2 border-2 border-dashed rounded-full border-(--color-primary) bg-(--background)">
-                <Link
-                  href={`tel:${CONTACT_INFO.phone.primary.replace(/\s+/g, "")}`}
-                >
-                  <button className="rounded-full px-8 py-3.5 md:px-10 md:py-4 text-sm md:text-lg font-black text-white shadow-xl hover:shadow-(--color-primary)/30 transform hover:-translate-y-1 transition-all flex items-center gap-2 bg-(--color-primary)">
-                    Call Now: {CONTACT_INFO.phone.primary}
-                  </button>
-                </Link>
-              </div>
-
+            <div className="flex flex-col gap-4 sm:flex-row">
               <Link
                 href="/contact/"
-                className="rounded-full px-8 py-4 md:py-5 text-sm md:text-lg font-black border-2 border-(--text-primary) bg-transparent text-(--text-primary) hover:bg-(--text-primary) hover:text-(--background) transition-all shadow-md mx-2"
+                className="inline-flex items-center justify-center rounded-xl bg-(--color-primary) px-7 py-4 font-bold text-white transition-transform hover:-translate-y-0.5"
               >
                 Get Free Consultation
               </Link>
-            </div>
-          </div>
-
-          {/* -------------------- DEVICE MOCKUPS & 3D CIRCLES ZONE ------------------- */}
-          <div className="relative mt-24 md:mt-32 w-full max-w-6xl mx-auto z-10 flex justify-center px-4 md:px-12 pointer-events-none">
-            {/* Vibrant Concentric SVG Circles Background */}
-            <div className="absolute bottom-[-15%] xl:bottom-[-25%] left-1/2 -translate-x-1/2 w-[220%] max-w-[1600px] h-[400px] md:h-[600px] opacity-25 dark:opacity-15 -z-10">
-              <svg
-                viewBox="0 0 1200 600"
-                className="w-full h-full text-(--color-primary)"
+              <Link
+                href={`tel:${CONTACT_INFO.phone.primary.replace(/\s+/g, "")}`}
+                className="inline-flex items-center justify-center rounded-xl border-2 border-(--border) bg-(--background) px-7 py-4 font-bold text-(--text-primary) transition-colors hover:border-(--color-primary)"
               >
-                <g
-                  stroke="currentColor"
-                  fill="none"
-                  strokeWidth="2"
-                  className="animate-[spin_40s_linear_infinite]"
-                  style={{ transformOrigin: "center" }}
-                >
-                  {Array.from({ length: 15 }).map((_, i) => (
-                    <ellipse
-                      key={i}
-                      cx="600"
-                      cy="300"
-                      rx={(i + 1) * 75}
-                      ry={(i + 1) * 75}
-                      strokeDasharray={i % 3 === 0 ? "8,12" : "none"}
-                    />
-                  ))}
-                </g>
-              </svg>
-              {/* Floor Flattening Effect */}
-              <div className="absolute inset-0 bg-linear-to-b from-transparent to-(--background) z-10 block"></div>
-            </div>
-
-            {/* Laptop Mockup Component */}
-            <div className="relative w-full md:w-[850px] aspect-16/10 bg-zinc-900 rounded-t-2xl md:rounded-t-3xl rounded-b-md border-4 md:border-8 border-zinc-800 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.5)] p-1 md:p-2 pointer-events-auto group">
-              <div className="w-full h-full bg-(--background) rounded-lg md:rounded-xl overflow-hidden relative flex flex-col border border-zinc-700">
-                {/* Top Chrome UI */}
-                <div className="h-6 md:h-10 bg-(--surface-secondary) flex items-center px-3 gap-2 md:gap-4 border-b border-(--border)">
-                  <div className="flex gap-1 md:gap-1.5 opacity-80">
-                    <div className="w-2 md:w-3 h-2 md:h-3 rounded-full bg-red-500"></div>
-                    <div className="w-2 md:w-3 h-2 md:h-3 rounded-full bg-yellow-500"></div>
-                    <div className="w-2 md:w-3 h-2 md:h-3 rounded-full bg-green-500"></div>
-                  </div>
-                  <div className="text-[9px] md:text-sm font-mono font-medium md:font-bold w-[70%] bg-(--background) py-0.5 md:py-1 px-3 rounded text-center text-(--text-secondary) border border-(--border)">
-                    {CONTACT_INFO.website.replace("https://", "")}
-                  </div>
-                </div>
-
-                {/* Fake Site UI Image Overlay */}
-                <div className="flex-1 relative bg-black/50 overflow-hidden">
-                  <Image
-                    src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
-                    alt="Enterprise Website Dashboard Mockup"
-                    fill
-                    priority
-                    className="object-cover opacity-30 transform group-hover:scale-105 transition-transform duration-1000"
-                    sizes="(max-width: 768px) 100vw, 850px"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-tr from-(--color-primary)/20 to-transparent"></div>
-
-                  {/* Inner Mockup Blocks */}
-                  <div className="relative z-10 flex flex-col items-center justify-center p-6 md:p-12 h-full text-white text-center">
-                    <Shield className="w-10 h-10 md:w-16 md:h-16 text-(--color-primary) mb-4 drop-shadow-lg" />
-                    <p className="text-xl md:text-4xl font-black mb-3">
-                      Enterprise Standard <br /> Web Development
-                    </p>
-                    <div className="flex gap-4 mt-6">
-                      <div className="bg-white/10 backdrop-blur-md px-4 py-2 rounded-lg font-bold text-xs md:text-sm border border-white/20">
-                        ISO 9001:2015
-                      </div>
-                      <div className="bg-white/10 backdrop-blur-md px-4 py-2 rounded-lg font-bold text-xs md:text-sm border border-white/20 hover:bg-(--color-primary) transition-colors cursor-pointer">
-                        View Projects
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Laptop Base Stand */}
-              <div className="absolute -bottom-[20px] md:-bottom-[30px] left-1/2 -translate-x-1/2 w-[115%] h-[20px] md:h-[30px] bg-zinc-400 dark:bg-zinc-800 rounded-b-4xl shadow-[0_40px_60px_-10px_rgba(0,0,0,0.8)] border-t border-zinc-500 dark:border-zinc-700 flex justify-center pt-1 md:pt-1.5 z-0">
-                <div className="w-20 md:w-32 h-1.5 md:h-2 bg-zinc-300 dark:bg-zinc-900 rounded-full inset-shadow-sm"></div>
-              </div>
-
-              {/* Floating Mobile Phone Mockup Overlay */}
-              <div className="absolute -right-2 md:-right-12 -bottom-10 md:-bottom-20 w-[100px] md:w-[200px] aspect-9/19 bg-zinc-900 rounded-4xl border-4 md:border-8 border-zinc-800 shadow-[0_20px_40px_rgba(0,0,0,0.4)] p-1 z-30 pointer-events-auto transform transition-transform duration-500 hover:-translate-y-4">
-                <div className="w-full h-full bg-(--background) rounded-[1.5rem] md:rounded-[2.4rem] overflow-hidden relative border border-(--border)">
-                  {/* Phone Notch */}
-                  <div className="absolute top-0 inset-x-0 h-4 md:h-6 bg-zinc-900 rounded-b-2xl mx-auto w-[45%] z-20 flex justify-center items-center">
-                    <div className="w-1 md:w-1.5 h-1 md:h-1.5 rounded-full bg-zinc-700 ml-2"></div>
-                  </div>
-
-                  {/* Phone UI Graphic */}
-                  <div className="absolute inset-0 opacity-30">
-                    <Image
-                      src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80"
-                      alt="Mobile Responsive Website Mockup"
-                      fill
-                      priority
-                      className="object-cover"
-                      sizes="(max-width: 768px) 100px, 200px"
-                    />
-                  </div>
-                  <div className="relative z-10 flex flex-col justify-end h-full p-4 md:p-6 pb-8 md:pb-12 bg-linear-to-t from-black via-black/60 to-transparent">
-                    <p className="text-white text-[10px] md:text-sm font-bold uppercase tracking-widest leading-tight">
-                      Responsive <br />{" "}
-                      <span className="text-(--color-primary)">
-                        Perfection.
-                      </span>
-                    </p>
-                    <div className="w-6 md:w-10 h-1 bg-(--color-primary) mt-3 rounded-full"></div>
-                  </div>
-                </div>
-              </div>
+                Call {CONTACT_INFO.phone.primary}
+              </Link>
             </div>
           </div>
+          <PageArt name="web" priority />
         </header>
 
         {/* 2. WHY CHOOSE US */}
@@ -922,9 +771,9 @@ export default function WebsiteDesignPunePage() {
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-(--color-primary)/20 blur-[100px] rounded-full pointer-events-none z-0"></div>
           <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-(--color-primary)/10 blur-[100px] rounded-full pointer-events-none z-0"></div>
 
-          <div className="max-w-4xl mx-auto text-center relative z-10 bg-(--surface) p-10 md:p-16 rounded-[3rem] border border-(--border) shadow-2xl shadow-(--color-primary)/5">
+          <div className="max-w-4xl mx-auto text-center relative z-10 bg-(--surface) p-6 md:p-16 rounded-[2rem] border border-(--border) shadow-xl shadow-(--color-primary)/5">
             <div className="inline-block bg-(--color-primary)/10 text-(--color-primary) px-4 py-1.5 rounded-full font-black text-sm tracking-widest mb-6 animate-pulse border border-(--color-primary)/20">
-              LIMITED TIME: FREE SEO AUDIT INCLUDED
+              Free SEO audit included
             </div>
             <h2 className="text-4xl md:text-5xl lg:text-5xl font-black text-(--text-primary) mb-6 uppercase tracking-tight">
               Contact Us
@@ -949,13 +798,13 @@ export default function WebsiteDesignPunePage() {
               </Link>
             </div>
 
-            <address className="flex flex-wrap justify-center gap-8 text-(--text-secondary) text-sm font-bold uppercase tracking-wider bg-(--background) py-4 px-8 rounded-2xl inline-flex w-auto mx-auto border border-(--border) not-italic shadow-inner">
+            <address className="flex max-w-full flex-wrap justify-center gap-x-8 gap-y-3 text-(--text-secondary) text-sm font-bold uppercase tracking-wider bg-(--background) py-4 px-4 md:px-8 rounded-2xl w-fit mx-auto not-italic break-all border border-(--border) not-italic shadow-inner">
               <div className="flex items-center gap-2">
                 <MapPin
                   className="w-5 h-5 text-(--color-primary)"
                   aria-hidden="true"
                 />{" "}
-                Baner, Pune
+                Warje, Pune
               </div>
               <div className="flex items-center gap-2">
                 <Search

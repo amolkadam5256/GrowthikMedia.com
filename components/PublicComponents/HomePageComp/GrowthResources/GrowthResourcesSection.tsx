@@ -62,12 +62,12 @@ const GrowthResourcesSection = () => {
         </div>
 
         {/* Resources Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {resources.map((resource, idx) => (
             <Link
               href={resource.link}
               key={idx}
-              className="group relative bg-(--surface) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-xl hover:shadow-(--color-primary)/10 block decoration-none"
+              className="group relative bg-(--surface) border-2 border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-xl hover:shadow-(--color-primary)/10 block decoration-none"
               data-aos="fade-up"
               data-aos-delay={idx * 100}
             >
@@ -100,7 +100,7 @@ const GrowthResourcesSection = () => {
 
         {/* Bottom Content */}
         <div
-          className="max-w-4xl mx-auto bg-(--surface) border-2 border-(--border) p-8 md:p-10 hover:border-(--color-primary) transition-all duration-500"
+          className="max-w-4xl mx-auto bg-(--surface) border-2 border-(--border) rounded-3xl p-8 md:p-10 hover:border-(--color-primary) transition-all duration-500"
           data-aos="fade-up"
         >
           <p className="text-base md:text-lg text-(--text-secondary) leading-relaxed mb-6">

@@ -1,11 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Caveat } from "next/font/google";
+import { Bricolage_Grotesque, Inter, Caveat } from "next/font/google";
 import { buildMetadata } from "@/lib/seo/metadata";
 import "./assets/styles/globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const display = Bricolage_Grotesque({
+  subsets: ["latin"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -46,7 +52,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${inter.variable} ${caveat.variable}`}
+      className={`${inter.variable} ${display.variable} ${caveat.variable}`}
     >
       <head>
         <link

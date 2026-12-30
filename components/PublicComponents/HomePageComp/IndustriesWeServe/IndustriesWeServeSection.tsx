@@ -99,12 +99,12 @@ const IndustriesWeServeSection = () => {
         </div>
 
         {/* Industries Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="gm-swipe grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {industries.map((industry, idx) => (
             <Link
               href={industry.link}
               key={idx}
-              className="group relative bg-(--surface) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-lg hover:shadow-(--color-primary)/10 block decoration-none"
+              className="group relative bg-(--surface) border-2 border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-lg hover:shadow-(--color-primary)/10 block decoration-none"
               data-aos="fade-up"
               data-aos-delay={idx * 100}
             >

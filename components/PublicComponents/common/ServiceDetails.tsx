@@ -4,7 +4,7 @@ import { buildFaqSchema } from "@/lib/seo/schema";
 
 const heading =
   "text-3xl md:text-4xl font-black mb-6 uppercase tracking-tight text-(--text-primary)";
-const card = "bg-(--surface) p-6 rounded-2xl border border-(--border)";
+const card = "bg-(--background) p-7 rounded-3xl border border-(--border) transition-colors hover:border-(--color-primary)";
 const body = "text-(--text-secondary) font-medium leading-relaxed";
 
 export default function ServiceDetails({
@@ -40,7 +40,7 @@ export default function ServiceDetails({
         </div>
       </section>
 
-      <section className="px-6 lg:px-12 py-20 bg-(--surface-secondary) border-y border-(--border)">
+      <section className="px-6 lg:px-12 py-20 bg-(--surface) border-y border-(--border)">
         <div className="max-w-7xl mx-auto">
           <h2 className={heading}>What You Get</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -76,7 +76,7 @@ export default function ServiceDetails({
           <h2 className={heading}>Frequently Asked Questions</h2>
           <div className="space-y-4">
             {content.faqs.map((faq) => (
-              <details key={faq.question} className="rounded-2xl border border-(--border) p-5">
+              <details key={faq.question} className="rounded-2xl border border-(--border) bg-(--background) p-5">
                 <summary className="cursor-pointer font-bold text-(--text-primary)">
                   {faq.question}
                 </summary>

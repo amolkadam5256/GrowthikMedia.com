@@ -74,7 +74,7 @@ export const SOCIAL_FAQ: FAQItem[] = [
 ];
 
 export const WEB_DEV_FAQ: FAQItem[] = [
-  { q: "Why choose Growthik Media for website development in Pune?", a: "We focus on 'Performance Engineering' using Next.js and React. Our websites aren't just brochures; they are high-speed revenue engines that pass Core Web Vitals with 90+ Lighthouse scores out-of-the-box." },
+  { q: "Why choose Growthik Media for website development in Pune?", a: "We focus on 'Performance Engineering' using Next.js and React. Our websites aren't just brochures; they are high-speed revenue engines, and we test Core Web Vitals and Lighthouse on mobile before launch." },
   { q: "What is Next.js, and why do you recommend it for Pune businesses?", a: "Next.js allows for superior speed and automatic SEO optimization through server-side rendering. This provides a massive edge for ranking in competitive Pune business hubs like Baner or Hinjewadi." },
   { q: "How much does a professional business website cost in Pune?", a: "Costs vary by complexity. WordPress sites start from ₹25,000, while custom Next.js applications range from ₹65,000 to ₹2,50,000+. We focus on delivering a high ROI and a strategic digital asset." },
   { q: "How long does it take to develop a custom website for my Pune startup?", a: "A standard corporate site takes 4-8 weeks. Complex applications take 10-16 weeks. We follow a structured process from wireframing to deployment, prioritizing launching an MVP to start lead generation quickly." },

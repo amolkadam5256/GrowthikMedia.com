@@ -38,6 +38,7 @@ export default function DigitalCampaignsPage() {
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
+          art="growth"
           eyebrow="Digital Campaigns"
           title="360 Growth Execution."
           description="Looking beyond a single ad or website, our campaigns orchestrate search, social and web infrastructure directly together."

@@ -4,6 +4,7 @@ import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
 import PortfolioNotes from '@/components/PublicComponents/portfolio/PortfolioNotes';
 import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/collectionSchema';
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: 'Web Design & Marketing Portfolio | Growthik Media Pune',
@@ -78,8 +79,8 @@ export default function PortfolioPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Header Section */}
-        <section className="text-center md:text-left mb-16 flex flex-col md:flex-row items-end justify-between gap-8 pt-8">
-          <div className="max-w-2xl">
+        <section className="text-center md:text-left mb-16 grid items-center gap-10 rounded-[2rem] bg-(--surface) p-6 md:p-10 lg:grid-cols-[1.2fr_0.8fr] lg:p-14">
+          <div className="min-w-0 max-w-2xl">
             <span className="text-red-600 font-bold tracking-wider uppercase text-sm mb-3 block">
               Our Complete Portfolio
             </span>
@@ -89,10 +90,9 @@ export default function PortfolioPage() {
             <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
               A selection of our website, social media and Meta Ads work, with the full case study behind each project.
             </p>
-          </div>
-
+            <div className="mt-8 md:inline-flex">
           {/* Stats Bar Component */}
-          <div className="bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-xl p-6 shadow-xl flex gap-8">
+          <div className="bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 rounded-2xl p-4 md:p-6 shadow-lg flex justify-center gap-4 md:gap-8">
             <div className="text-center">
               <span className="block text-3xl font-black text-gray-900 dark:text-white">30+</span>
               <span className="text-xs text-gray-500 uppercase font-semibold">Projects Completed</span>
@@ -108,6 +108,10 @@ export default function PortfolioPage() {
               <span className="text-xs text-gray-500 uppercase font-semibold">Full Case Studies</span>
             </div>
           </div>
+            </div>
+          </div>
+
+          <PageArt name="analytics" priority />
         </section>
 
         {/* Client Side Grid with Filtering */}

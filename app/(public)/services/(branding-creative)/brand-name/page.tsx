@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Award, CheckCircle2, ArrowRight, Zap, Target, Lightbulb, Compass, ShieldCheck, Rocket, Sparkles, Globe } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "brand-name";
 const title = "Brand Naming Agency in Pune | Growthik Media";
@@ -70,7 +71,7 @@ export default function BrandNamePage() {
               </h1>
 
               <p className="text-lg text-(--text-secondary) font-medium max-w-xl mb-10 leading-relaxed">
-                As a top <strong className="text-(--color-primary)">local digital marketing agency in Pune</strong>, we know your name is your highest-leverage asset. We engineer distinctive, trademarkable identities designed to scale your business.
+                As a <strong className="text-(--color-primary)">local digital marketing agency in Pune</strong>, we know your name is your highest-leverage asset. We engineer distinctive, trademarkable identities designed to scale your business.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
@@ -78,55 +79,10 @@ export default function BrandNamePage() {
                   Book A Strategy Call
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
-                <div className="flex -space-x-3 mt-4 sm:mt-0">
-                  <div className="w-12 h-12 rounded-full bg-(--surface-secondary) border-2 border-(--border) flex items-center justify-center font-bold text-(--text-primary) z-30 shadow-sm">A+</div>
-                  <div className="w-12 h-12 rounded-full bg-(--surface-secondary) border-2 border-(--border) flex items-center justify-center font-bold text-(--text-primary) z-20 shadow-sm">TM</div>
-                  <div className="w-12 h-12 rounded-full bg-blue-50 border-2 border-(--border) flex items-center justify-center font-bold text-blue-600 z-10 shadow-sm">.com</div>
-                </div>
               </div>
             </div>
 
-            {/* Right Visual/Interactive Column */}
-            <div className="col-span-1 lg:col-span-5 relative hidden lg:block perspective-1000">
-              <div className="relative w-full aspect-square max-w-[500px] mx-auto flex items-center justify-center">
-
-                {/* Core Engine Background Rings */}
-                <div className="absolute inset-0 rounded-full border border-(--border) animate-[spin_20s_linear_infinite] opacity-50 border-dashed"></div>
-                <div className="absolute inset-4 rounded-full border border-(--color-primary)/30 animate-[spin_15s_linear_infinite_reverse]"></div>
-                <div className="absolute inset-12 rounded-full border border-(--border) animate-[spin_25s_linear_infinite] opacity-30"></div>
-
-                {/* Central Focus Element */}
-                <div className="relative z-20 bg-(--surface) border border-(--border) p-8 rounded-full shadow-[0_0_60px_-15px_var(--color-primary)] w-64 h-64 flex flex-col items-center justify-center text-center transform hover:scale-105 transition-transform duration-500">
-                  <Sparkles className="w-10 h-10 text-(--color-primary) mb-3 animate-pulse" />
-                  <div className="text-[10px] font-bold text-(--text-secondary) uppercase tracking-widest mb-1">Generated Name</div>
-                  <p className="text-3xl font-black text-(--text-primary) bg-clip-text text-transparent bg-linear-to-r from-(--text-primary) to-(--text-secondary)">Growthik</p>
-                  <div className="mt-4 px-3 py-1 bg-(--surface-secondary) rounded-full text-[10px] font-bold text-green-500 uppercase border border-(--border)">100% Unique</div>
-                </div>
-
-                {/* Satellite Metrics/Tags */}
-                <div className="absolute top-[10%] left-0 bg-(--surface-secondary) border border-(--border) px-4 py-2 rounded-xl shadow-lg transform -rotate-6 hover:-translate-y-2 transition-all duration-300 z-30 flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-blue-500" />
-                  <span className="text-xs font-bold text-(--text-primary)">TM Available</span>
-                </div>
-
-                <div className="absolute bottom-[20%] right-[-10px] bg-(--surface-secondary) border border-(--border) px-4 py-2 rounded-xl shadow-lg transform rotate-6 hover:-translate-y-2 transition-all duration-300 z-30 flex items-center gap-2">
-                  <Globe className="w-4 h-4 text-green-500" />
-                  <span className="text-xs font-bold text-(--text-primary)">.com Secured</span>
-                </div>
-
-                <div className="absolute top-[30%] right-[-20px] bg-(--surface-secondary) border border-(--border) px-4 py-2 rounded-xl shadow-lg transform rotate-3 hover:-translate-y-2 transition-all duration-300 z-30 flex items-center gap-2">
-                  <Zap className="w-4 h-4 text-yellow-500" />
-                  <span className="text-xs font-bold text-(--text-primary)">High Recall</span>
-                </div>
-
-                <div className="absolute bottom-[15%] left-[5%] bg-(--surface-secondary) border border-(--border) px-4 py-2 rounded-xl shadow-lg transform -rotate-3 hover:-translate-y-2 transition-all duration-300 z-30 flex items-center gap-2">
-                  <Target className="w-4 h-4 text-(--color-primary)" />
-                  <span className="text-xs font-bold text-(--text-primary)">Market Fit: 99%</span>
-                </div>
-
-              </div>
-            </div>
-
+            <PageArt name="brand" priority className="lg:col-span-5" />
           </div>
         </header>
 

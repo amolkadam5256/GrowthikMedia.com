@@ -6,6 +6,7 @@ import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { YOUTUBE_SEO_FAQ } from "@/constants/faqData";
 import RelatedServices from "@/components/PublicComponents/RelatedServices";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: "YouTube Video SEO Services in Pune | Growthik Media",
@@ -41,7 +42,7 @@ export default function YoutubeSeoPage() {
             areaServed: { "@type": "City", name: "Pune" }})}}
       />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
@@ -64,6 +65,7 @@ export default function YoutubeSeoPage() {
               </Link>
             </div>
           </div>
+          <PageArt name="video" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

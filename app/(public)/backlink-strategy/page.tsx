@@ -12,6 +12,7 @@ import {
   MapPin,
   Rocket
 } from "lucide-react";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://www.growthikmedia.com/backlink-strategy/" },
@@ -70,28 +71,26 @@ export default function BacklinkStrategyPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-black text-white selection:bg-red-500 selection:text-white">
+    <div className="min-h-screen bg-(--background) text-(--text-primary) selection:bg-red-500 selection:text-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* Hero Section */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-full bg-red-950/20 -z-10" />
-        <div className="container mx-auto px-6 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-500/10 border border-red-500/20 mb-6 animate-pulse">
-            <Rocket className="w-4 h-4 text-red-500" />
-            <span className="text-red-500 text-sm font-medium">Elevate Your Authority</span>
-          </div>
-          <h1 className="text-5xl md:text-5xl font-bold mb-6 text-white">
-            Backlink Strategy <br />
-            <span className="text-red-500 italic font-outline-2">For AI & SEO</span>
+      <section className="gm-hero relative overflow-hidden border-b border-(--border) px-6 pb-14 pt-28 lg:pb-20">
+        <div>
+          <p className="mb-5 inline-flex items-center gap-2 text-sm font-bold text-(--color-primary)">
+            <span className="gm-play" aria-hidden="true" />
+            Elevate your authority
+          </p>
+          <h1 className="mb-6 text-4xl font-extrabold leading-[1.06] text-(--text-primary) md:text-5xl">
+            Backlink Strategy <span className="text-(--color-primary)">For AI & SEO</span>
           </h1>
-          <p className="max-w-2xl mx-auto text-gray-400 text-lg mb-10">
+          <p className="mx-auto max-w-2xl text-lg leading-relaxed text-(--text-secondary)">
             A data-driven roadmap to building high-authority backlinks for Pune-based technology and marketing companies using AI-powered insights.
           </p>
         </div>
+        <PageArt name="reading" priority />
       </section>
 
       {/* Grid Content */}
@@ -99,7 +98,7 @@ export default function BacklinkStrategyPage() {
         <div className="grid md:grid-cols-2 gap-8 mb-20">
 
           {/* Blog Ideas Card */}
-          <div className="p-8 rounded-3xl bg-neutral-900/50 border border-white/5 hover:border-red-500/30 transition-all group">
+          <div className="p-8 rounded-3xl bg-(--surface) border border-(--border) hover:border-red-500/30 transition-all group">
             <div className="flex items-center gap-4 mb-6">
               <div className="p-3 bg-red-500/20 rounded-xl group-hover:scale-110 transition-transform">
                 <Lightbulb className="w-6 h-6 text-red-500" />
@@ -108,8 +107,8 @@ export default function BacklinkStrategyPage() {
             </div>
             <ul className="space-y-4">
               {blogIdeas.map((idea, i) => (
-                <li key={i} className="flex flex-col p-4 rounded-xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors cursor-pointer">
-                  <span className="text-white font-medium">{idea.title}</span>
+                <li key={i} className="flex flex-col p-4 rounded-xl bg-(--background) border border-(--border) hover:border-(--color-primary) transition-colors cursor-pointer">
+                  <span className="text-(--text-primary) font-medium">{idea.title}</span>
                   <span className="text-xs text-red-500/70 uppercase mt-1 tracking-widest">{idea.topic}</span>
                 </li>
               ))}
@@ -117,7 +116,7 @@ export default function BacklinkStrategyPage() {
           </div>
 
           {/* Guest Posting Card */}
-          <div className="p-8 rounded-3xl bg-neutral-900/50 border border-white/5 hover:border-red-500/30 transition-all group">
+          <div className="p-8 rounded-3xl bg-(--surface) border border-(--border) hover:border-red-500/30 transition-all group">
             <div className="flex items-center gap-4 mb-6">
               <div className="p-3 bg-red-500/20 rounded-xl group-hover:scale-110 transition-transform">
                 <Globe className="w-6 h-6 text-red-500" />
@@ -127,7 +126,7 @@ export default function BacklinkStrategyPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left">
                 <caption className="sr-only">Website types and authority for link building in Pune</caption>
-                <thead className="text-gray-500 text-sm border-b border-white/10">
+                <thead className="text-gray-500 text-sm border-b border-(--border)">
                   <tr>
                     <th className="py-3">Website</th>
                     <th className="py-3">Category</th>
@@ -136,9 +135,9 @@ export default function BacklinkStrategyPage() {
                 </thead>
                 <tbody className="divide-y divide-white/5">
                   {guestPostingSites.map((site, i) => (
-                    <tr key={i} className="group/row hover:bg-white/5 transition-colors">
+                    <tr key={i} className="group/row hover:bg-(--background) transition-colors">
                       <td className="py-4 font-medium group-hover/row:text-red-500 transition-colors uppercase">{site.name}</td>
-                      <td className="py-4 text-gray-400">{site.category}</td>
+                      <td className="py-4 text-(--text-secondary)">{site.category}</td>
                       <td className="py-4">
                         <span className="px-2 py-1 bg-green-500/10 text-green-500 text-xs rounded-full border border-green-500/20">
                           {site.authority}
@@ -160,7 +159,7 @@ export default function BacklinkStrategyPage() {
           </div>
           <div className="grid md:grid-cols-2 gap-8">
             {outreachTemplates.map((template, i) => (
-              <div key={i} className="p-6 rounded-2xl bg-neutral-900 border border-white/5 relative group overflow-hidden">
+              <div key={i} className="p-6 rounded-2xl bg-neutral-900 border border-(--border) relative group overflow-hidden">
                 <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-100 transition-opacity">
                   <ShieldCheck className="w-12 h-12 text-red-500" />
                 </div>
@@ -168,11 +167,11 @@ export default function BacklinkStrategyPage() {
                 <div className="space-y-4">
                   <div>
                     <span className="text-xs text-gray-500 font-bold uppercase tracking-wider">Subject:</span>
-                    <p className="mt-1 text-gray-300 font-medium italic">"{template.subject}"</p>
+                    <p className="mt-1 text-(--text-secondary) font-medium italic">"{template.subject}"</p>
                   </div>
                   <div>
                     <span className="text-xs text-gray-500 font-bold uppercase tracking-wider">Body:</span>
-                    <p className="mt-1 text-gray-400 whitespace-pre-wrap text-sm leading-relaxed bg-black/30 p-4 rounded-lg">
+                    <p className="mt-1 text-(--text-secondary) whitespace-pre-wrap text-sm leading-relaxed bg-(--surface-secondary) p-4 rounded-lg">
                       {template.body}
                     </p>
                   </div>
@@ -184,24 +183,24 @@ export default function BacklinkStrategyPage() {
 
         {/* Strategies Section */}
         <div className="grid md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-neutral-900 border border-white/5">
+          <div className="p-6 rounded-2xl bg-neutral-900 border border-(--border)">
             <LinkIcon className="w-8 h-8 text-red-500 mb-4" />
             <h3 className="text-xl font-bold mb-2 uppercase">Internal Linking</h3>
-            <p className="text-gray-400 text-sm">
+            <p className="text-(--text-secondary) text-sm">
               Map your "Money Pages" (Services) to high-traffic blog posts. Use descriptive anchor text like "SEO Agency Pune" over "click here".
             </p>
           </div>
-          <div className="p-6 rounded-2xl bg-neutral-900 border border-white/5">
+          <div className="p-6 rounded-2xl bg-neutral-900 border border-(--border)">
             <TrendingUp className="w-8 h-8 text-red-500 mb-4" />
             <h3 className="text-xl font-bold mb-2 uppercase">Competitor Analysis</h3>
-            <p className="text-gray-400 text-sm">
+            <p className="text-(--text-secondary) text-sm">
               Use tools like Ahrefs or Semrush to find where your top Pune competitors are getting their backlinks from and aim for those targets.
             </p>
           </div>
-          <div className="p-6 rounded-2xl bg-neutral-900 border border-white/5">
+          <div className="p-6 rounded-2xl bg-neutral-900 border border-(--border)">
             <MapPin className="w-8 h-8 text-red-500 mb-4" />
             <h3 className="text-xl font-bold mb-2 uppercase">Local Citations</h3>
-            <p className="text-gray-400 text-sm">
+            <p className="text-(--text-secondary) text-sm">
               Ensure your NAP (Name, Address, Phone) is consistent across Justdial, Sulekha and Google Business Profile for Pune regional authority.
             </p>
           </div>
@@ -210,7 +209,7 @@ export default function BacklinkStrategyPage() {
         {/* CTA */}
         <div className="mt-24 text-center p-12 rounded-3xl border border-red-500/20 bg-red-950/10">
           <h2 className="text-4xl font-bold mb-6 uppercase">Ready to Dominate Search?</h2>
-          <p className="text-gray-400 mb-8 max-w-xl mx-auto">
+          <p className="text-(--text-secondary) mb-8 max-w-xl mx-auto">
             Let our senior engineers build your automated SEO engine and backlink profile. Start your growth journey today.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
@@ -222,7 +221,7 @@ export default function BacklinkStrategyPage() {
             </Link>
             <Link
               href="/contact/"
-              className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-bold rounded-full transition-all border border-white/10 uppercase tracking-widest"
+              className="px-8 py-4 bg-white/10 hover:bg-white/20 text-(--text-primary) font-bold rounded-full transition-all border border-(--border) uppercase tracking-widest"
             >
               Schedule Strategy Call
             </Link>

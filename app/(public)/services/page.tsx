@@ -1,7 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import dynamic from "next/dynamic";
 import AISchema from "@/components/PublicComponents/common/AISchema";
 import {
@@ -18,6 +17,7 @@ import {
   CheckCircle2} from "lucide-react";
 import { CONTACT_INFO, STRUCTURED_DATA_IDS } from "@/constants/contact";
 import ServiceDirectory from "@/components/PublicComponents/common/ServiceDirectory";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 // FilterableServices has interactive state and lives below the fold -
 // dynamic import keeps it out of the initial page bundle.
@@ -175,211 +175,52 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
       />
 
-      {/* 1. HERO SECTION (CUSTOM FORMAT BASED ON USER REFERENCE) */}
-      <section className="relative px-6 lg:px-16 pt-32 pb-24 lg:pt-48 lg:pb-40 flex items-center bg-zinc-950 overflow-hidden -mt-24">
-        {/* Background Overlay simulating a dark hero image */}
-        <div className="absolute inset-0 bg-linear-to-r from-black via-zinc-900/90 to-transparent z-10 w-full lg:w-2/3"></div>
-        <div className="absolute inset-0 z-0 opacity-40">
-          <Image
-            src="/og-image.png"
-            alt="Growthik Media Digital Marketing Services"
-            fill
-            priority
-            quality={80}
-            className="object-cover"
-            style={{ filter: "blur(2px)" }}
-            sizes="100vw"
-          />
-        </div>
-
-        {/* Subtle decorative dot pattern */}
-        <div
-          className="absolute inset-0 z-10 opacity-10 pointer-events-none"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle at center, rgba(255,255,255,0.8) 1px, transparent 1px)",
-            backgroundSize: "24px 24px"}}
-        ></div>
-
-        <div className="relative z-20 w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
-          {/* Left Side Content */}
-          <div className="w-full lg:w-1/2 flex flex-col items-start text-left">
-            {/* Top Tagline */}
+      {/* Hero */}
+      <section className="gm-hero relative overflow-hidden border-b border-(--border) px-6 py-14 lg:py-20">
+        <div>
+          <Link
+            href="/audit/"
+            className="mb-5 inline-flex items-center gap-2 text-sm font-bold text-(--color-primary) hover:underline"
+          >
+            <span className="gm-play" aria-hidden="true" />
+            Free growth audit for Pune businesses
+          </Link>
+          <h1 className="mb-6 text-4xl font-extrabold leading-[1.06] text-(--text-primary) md:text-5xl xl:text-6xl">
+            Honest Digital Marketing & Web Development in Pune
+          </h1>
+          <p className="mb-7 max-w-2xl text-lg leading-relaxed text-(--text-secondary)">
+            Skip the agency talk. We&apos;re a small, expert team in Pune that builds websites that load fast and ads that actually make you money. If you&apos;re tired of vanity metrics and want real leads, you&apos;re in the right place.
+          </p>
+          <ul className="mb-8 grid max-w-2xl gap-3 text-left sm:grid-cols-2">
+            {[
+              "SEO + Local SEO: Hinjewadi, Baner, Wakad",
+              "Google & Meta Ads with ROAS tracking",
+              "Next.js & WordPress sites that pass CWV",
+              "Branding & creative that converts",
+            ].map((item) => (
+              <li key={item} className="flex items-start gap-3 font-medium text-(--text-primary)">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-(--color-primary)" />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <div className="flex flex-col gap-4 sm:flex-row">
             <Link
-              href="/audit"
-              className="flex items-center gap-3 mb-6 bg-red-500/10 border border-red-500/20 px-4 py-2 rounded-full cursor-pointer hover:bg-red-500/20 transition-colors"
+              href="/audit/"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-(--color-primary) px-7 py-4 font-bold text-white transition-transform hover:-translate-y-0.5"
             >
-              <Zap className="w-4 h-4 text-red-500" />
-              <span className="text-white text-xs font-bold tracking-widest uppercase opacity-90">
-                Free Growth Audit for Pune Businesses
-              </span>
+              Get Free Audit
+              <ArrowRight className="h-5 w-5" />
             </Link>
-
-            {/* Headline */}
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 tracking-tight text-white leading-[1.1] max-w-3xl">
-              Honest Digital Marketing & <br /> Web Development in Pune
-            </h1>
-
-            <p className="text-lg md:text-xl text-white/80 font-medium max-w-3xl mb-6 leading-relaxed lg:pr-8 border-l-2 border-(--color-primary) pl-6">
-              Skip the agency talk. We&apos;re a small, expert team in Pune that builds websites that load fast and ads that actually make you money. If you&apos;re tired of vanity metrics and want real leads, you&apos;re in the right place.
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8 w-full max-w-2xl">
-              {[
-                "SEO + Local SEO: Hinjewadi, Baner, Wakad",
-                "Google & Meta Ads with ROAS tracking",
-                "Next.js & WordPress sites that pass CWV",
-                "Branding & creative that converts"].map((item, idx) => (
-                <div key={idx} className="flex items-start gap-3 text-white/90">
-                  <CheckCircle2 className="w-5 h-5 text-(--color-primary) mt-0.5" />
-                  <span className="font-medium text-sm md:text-base">{item}</span>
-                </div>
-              ))}
-            </div>
-
-            {/* Call to Action Button */}
-            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-              <Link
-                href="/audit"
-                className="group w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 bg-(--color-primary) text-white font-bold rounded-full overflow-hidden transition-all hover:bg-(--color-primary-dark) shadow-lg shadow-(--color-primary)/30"
-              >
-                <span className="relative z-10 flex items-center gap-2">
-                  Get Free Audit{" "}
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </span>
-              </Link>
-              <Link
-                href="/contact/"
-                className="group w-full sm:w-auto relative inline-flex items-center justify-center px-8 py-4 bg-transparent border border-white/20 text-white font-bold rounded-full overflow-hidden transition-all hover:bg-white/10"
-              >
-                <span className="relative z-10 flex items-center gap-2">
-                  Book Strategy Call
-                </span>
-              </Link>
-            </div>
-            <p className="text-sm text-white/70 mt-4">
-              Last updated: April 2026 · Typical results: 3–6 months to compound SEO + paid performance.
-            </p>
-          </div>
-
-          {/* Right Side - Process Track Diagram (Static, U-Shape Reference) */}
-          <div className="w-full lg:w-1/2 flex justify-center lg:justify-end relative mt-16 lg:mt-0 h-[400px] md:h-[500px]">
-            <div className="relative w-full max-w-[450px] h-[350px] md:h-[450px] flex items-center">
-              {/* --- Red U-Shape Track --- */}
-              {/* Top horizontal line */}
-              <div className="absolute left-0 top-1/4 h-4 md:h-5 bg-(--color-primary) w-[75%] rounded-r-none z-10"></div>
-              {/* Bottom horizontal line */}
-              <div className="absolute left-0 bottom-1/4 h-4 md:h-5 bg-(--color-primary) w-[75%] rounded-r-none z-10"></div>
-              {/* Semi-circle connecting them on the right */}
-              <div
-                className="absolute right-[5%] top-1/4 bottom-1/4 w-[40%] border-r-4 border-t-4 border-b-4 md:border-r-5 md:border-t-5 md:border-b-5 border-(--color-primary) rounded-r-[200px] z-10"
-                style={{ borderWidth: "16px", borderLeftWidth: "0" }}
-              ></div>
-
-              {/* --- Nodes (White Circles) --- */}
-              <div className="absolute inset-0 z-20">
-                {/* Node 1: Client (Top Left) */}
-                <div className="absolute top-[5%] left-[10%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 md:mb-2">
-                    Client
-                  </span>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Client" fill className="object-cover" sizes="80px" />
-                  </div>
-                  {/* Connecting dashed line */}
-                  <div className="h-6 md:h-8 border-l-2 border-dashed border-gray-400 mt-1"></div>
-                  {/* Small bead on the track */}
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mt-[-6px] shadow-sm border border-gray-300"></div>
-                </div>
-
-                {/* Node 2: Requirements (Top Mid-Left) */}
-                <div className="absolute top-[5%] left-[35%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 md:mb-2">
-                    Understanding
-                  </span>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Requirements" fill className="object-cover" sizes="80px" />
-                  </div>
-                  <div className="h-6 md:h-8 border-l-2 border-dashed border-gray-400 mt-1"></div>
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mt-[-6px] shadow-sm border border-gray-300"></div>
-                </div>
-
-                {/* Node 3: Analysis (Top Mid-Right) */}
-                <div className="absolute top-[10%] left-[60%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 md:mb-2 text-center">
-                    Analysis
-                  </span>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Analysis" fill className="object-cover" sizes="80px" />
-                  </div>
-                  {/* Diagonal dashed line connecting to curve */}
-                  <div className="w-[2px] h-6 md:h-8 border-l-2 border-dashed border-gray-400 mt-1 origin-top rotate-[-20deg]"></div>
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mt-[2px] ml-[-12px] shadow-sm border border-gray-300 relative pointer-events-none"></div>
-                </div>
-
-                {/* Node 4: Strategy (Right Curve Top) */}
-                <div className="absolute top-[28%] right-[10%] flex flex-col items-center group">
-                  <span className="absolute -top-6 text-[10px] md:text-sm font-bold text-white whitespace-nowrap">
-                    Strategy
-                  </span>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Strategy" fill className="object-cover" sizes="80px" />
-                  </div>
-                  <div className="absolute -left-6 top-1/2 w-6 md:w-8 border-b-2 border-dashed border-gray-400 origin-right rotate-30"></div>
-                  <div className="absolute -left-7 top-[65%] w-3 h-3 md:w-4 md:h-4 bg-white rounded-full shadow-sm border border-gray-300 pointer-events-none"></div>
-                </div>
-
-                {/* Node 5: Execution (Right Curve Mid) */}
-                <div className="absolute bottom-[40%] right-[8%] flex flex-col items-center group">
-                  <span className="absolute -top-6 text-[10px] md:text-sm font-bold text-white whitespace-nowrap">
-                    Execution
-                  </span>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Execution" fill className="object-cover" sizes="80px" />
-                  </div>
-                  <div className="absolute -left-8 top-1/2 w-8 md:w-10 border-b-2 border-dashed border-gray-400 origin-right -rotate-30"></div>
-                  <div className="absolute -left-10 top-[15%] w-3 h-3 md:w-4 md:h-4 bg-white rounded-full shadow-sm border border-gray-300 pointer-events-none"></div>
-                </div>
-
-                {/* Node 6: QA (Bottom Right) */}
-                <div className="absolute bottom-[10%] left-[68%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 whitespace-nowrap">
-                    QA
-                  </span>
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mb-[2px] ml-[-20px] shadow-sm border border-gray-300 relative pointer-events-none z-30"></div>
-                  <div className="w-[2px] h-6 md:h-8 border-l-2 border-dashed border-gray-400 mb-1 origin-bottom rotate-[-25deg] ml-[-10px] z-20"></div>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="QA" fill className="object-cover" sizes="80px" />
-                  </div>
-                </div>
-
-                {/* Node 7: Launch (Bottom Mid) */}
-                <div className="absolute bottom-[10%] left-[40%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 whitespace-nowrap">
-                    Launch
-                  </span>
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mb-[-6px] shadow-sm border border-gray-300 z-30 relative top-1"></div>
-                  <div className="h-6 md:h-8 border-l-2 border-dashed border-gray-400 mb-1 z-20 relative"></div>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Launch" fill className="object-cover" sizes="80px" />
-                  </div>
-                </div>
-
-                {/* Node 8: Optimize (Bottom Left) */}
-                <div className="absolute bottom-[10%] left-[12%] flex flex-col items-center">
-                  <span className="text-[10px] md:text-sm font-bold text-white mb-1 whitespace-nowrap">
-                    Optimize
-                  </span>
-                  <div className="w-3 h-3 md:w-4 md:h-4 bg-white rounded-full mb-[-6px] shadow-sm border border-gray-300 z-30 relative top-1"></div>
-                  <div className="h-6 md:h-8 border-l-2 border-dashed border-gray-400 mb-1 z-20 relative"></div>
-                  <div className="w-12 h-12 md:w-16 md:h-16 relative rounded-full overflow-hidden border-2 border-white shadow-md z-20 bg-black">
-                    <Image src="/og-image.png" alt="Optimization" fill className="object-cover" sizes="80px" />
-                  </div>
-                </div>
-              </div>
-            </div>
+            <Link
+              href="/contact/"
+              className="inline-flex items-center justify-center rounded-xl border-2 border-(--border) bg-(--background) px-7 py-4 font-bold text-(--text-primary) transition-colors hover:border-(--color-primary)"
+            >
+              Book Strategy Call
+            </Link>
           </div>
         </div>
+        <PageArt name="growth" priority />
       </section>
 
       {/* LOCAL SEO / AREAS WE SERVE */}

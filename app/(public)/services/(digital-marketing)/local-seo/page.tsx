@@ -5,6 +5,7 @@ import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { LOCAL_SEO_FAQ } from "@/constants/faqData";
 import { MapPin, Search, Rocket, MessageSquare, Star, ArrowRight } from "lucide-react";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "local-seo";
 const title = "Local SEO Agency in Pune | Google Maps SEO | Growthik";
@@ -44,14 +45,14 @@ export default function LocalSEOPage() {
           { "@type": "Neighborhood", "name": "Kothrud" }
         ]})}} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <MapPin className="w-4 h-4" /> Hyper-Local Dominance
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Dominate Your Hood: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Dominate Your Hood: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               If your business isn&apos;t in the Google Maps Top 3, you&apos;re invisible. We bridge the gap between your site office and your local customers near <strong>DMart Warje, Hinjewadi IT Park, and Kharadi</strong>.
@@ -61,6 +62,7 @@ export default function LocalSEOPage() {
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Talk to Expert</Link>
             </div>
           </div>
+          <PageArt name="local" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

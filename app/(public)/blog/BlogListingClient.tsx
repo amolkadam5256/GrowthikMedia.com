@@ -13,6 +13,7 @@ import BlogArticleIndex from "@/components/PublicComponents/Blog/BlogArticleInde
 import SearchAndFilter from "@/components/PublicComponents/Blog/SearchAndFilter";
 import BlogSidebar from "@/components/PublicComponents/Blog/BlogSidebar";
 import { useBlogPostsWithStats } from "@/components/PublicComponents/Blog/useBlogStats";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const POSTS_PER_PAGE = 6;
 
@@ -52,9 +53,11 @@ export default function BlogListingPage({ posts }: { posts: BlogPost[] }) {
 
   return (
     <div className="blog-page min-h-screen bg-(--background)">
-      <section className="border-b border-(--border) bg-(--background) py-12 lg:py-16">
+      <section className="border-b border-(--border) bg-(--surface) py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-12">
           <BlogBreadcrumb items={[{ label: "Home", href: "/" }, { label: "Blog" }]} />
+          <div className="grid items-center gap-10 lg:grid-cols-[1.4fr_0.6fr]">
+          <div>
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-(--color-primary)">
             Blog / Insights
           </p>
@@ -83,6 +86,9 @@ export default function BlogListingPage({ posts }: { posts: BlogPost[] }) {
               </Link>
             ))}
           </nav>
+          </div>
+          <PageArt name="reading" priority />
+          </div>
         </div>
       </section>
 

@@ -113,11 +113,6 @@ const TestimonialSection = dynamic(
     ),
   { ssr: true },
 );
-const CircularRevealSection = dynamic(
-  () =>
-    import("@/components/PublicComponents/HomePageComp/CircularRevealHero/CircularRevealSection"),
-  { ssr: true },
-);
 const FAQSection = dynamic(
   () =>
     import("@/components/PublicComponents/HomePageComp/FAQSection/FAQSection"),
@@ -143,73 +138,36 @@ const HomeClient = () => {
       {/* 2.1 AEO definition — extractable answer for search and AI */}
       <AIOptimizedBlocks />
 
-      {/* 2.5 Industries We Serve - Industry Targeting & Semantic SEO */}
+      {/* What we do, and for whom */}
+      <OurServicesSection />
+      <ProblemSolutionSection />
       <IndustriesWeServeSection />
 
-      {/* 3. Problem → Solution - Identify Pain Points & Position Solution */}
-      <ProblemSolutionSection />
-
-      {/* 3.1 Lead Magnet - High Conversion Hook */}
-      <LeadMagnetSection />
-
-      {/* 4. About Company - Human Connection & Mission */}
-      <AboutCompanySection />
-
-      {/* 4.1 Founder Section - Personal Authority & Trust */}
-      <FounderSection />
-
-      {/* 5. Our Services - What We Offer */}
-      <OurServicesSection />
-
-      {/* 5.1 Tech Stack - Enterprise Grade Tools */}
-      <TechStackSection />
-
-      {/* 5.1 SEO Authority - Micro Expertise Block */}
-      <SEOAuthoritySection />
-
-      {/* 5.2 Local SEO Authority - Pune-Specific Expertise & E-E-A-T */}
-      <LocalSEOAuthoritySection />
-
-      {/* 5.3 Pune Market Insight - Local Data & Urgency */}
-      <PuneMarketInsightSection />
-
-      {/* 6. Growth Framework - How We Work (Process) */}
-      <GrowthFrameworkSection />
-
-      {/* 6.1 AI Positioning - Authority for 2026 */}
-      <AIPositioningSection />
-
-      {/* 7. Why Choose Us - USPs & Differentiators */}
-      <WhyChooseUsSection />
-
-      {/* 7.1 Comparison - Differentiator Proof */}
-      <ComparisonSection />
-
-      {/* 7.2 Growth Resources - Internal Linking & Content Authority */}
-      <GrowthResourcesSection />
-
-      {/* 8. Portfolio - Proof of Work & Results */}
+      {/* Proof */}
       <PortfolioHighlightsSection />
-
-      {/* 8.1 Client Success Metrics - E-E-A-T & Trust Building */}
       <ClientSuccessMetricsSection />
-
-      {/* 8.2 Performance Roadmap - 90 Day Sprint to ROI */}
-      <PerformanceRoadmapSection />
-
-      {/* 8.2 Investment - Price Anchoring & Qualification */}
-      <InvestmentSection />
-
-      {/* 9. Testimonials - Client Success Stories & Social Proof */}
       <TestimonialSection />
 
-      {/* 10. Circular Reveal - Visual Engagement & Brand Messaging */}
-      <CircularRevealSection />
+      {/* How we work */}
+      <GrowthFrameworkSection />
+      <PerformanceRoadmapSection />
+      <TechStackSection />
+      <AIPositioningSection />
+      <SEOAuthoritySection />
 
-      {/* 11. FAQ - Address Final Objections */}
+      {/* Who we are and why Pune */}
+      <AboutCompanySection />
+      <FounderSection />
+      <LocalSEOAuthoritySection />
+      <PuneMarketInsightSection />
+
+      {/* Deciding */}
+      <WhyChooseUsSection />
+      <ComparisonSection />
+      <InvestmentSection />
+      <LeadMagnetSection />
+      <GrowthResourcesSection />
       <FAQSection />
-
-      {/* 12. Final CTA - Strong Closing & Conversion */}
       <FinalCTASection />
     </div>
   );

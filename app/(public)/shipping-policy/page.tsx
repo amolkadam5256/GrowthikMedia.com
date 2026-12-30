@@ -1,6 +1,7 @@
 import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: `Shipping & Delivery Policy | Growthik Media`,
@@ -17,8 +18,9 @@ export const metadata: Metadata = {
 
 export default function ShippingPolicy() {
   return (
-    <div className="min-h-screen py-32 px-4">
+    <div className="min-h-screen px-4 pb-24 pt-28">
       <div className="max-w-4xl mx-auto prose dark:prose-invert">
+        <PageArt name="policy" priority className="not-prose float-none mb-8 max-w-[16rem]! mx-auto sm:float-right sm:ml-8" />
         <h1 className="text-4xl md:text-5xl font-bold mb-8 text-(--text-primary)">
           Shipping and Delivery Policy
         </h1>

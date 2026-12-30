@@ -9,6 +9,17 @@ import BlogBreadcrumb from "@/components/PublicComponents/Blog/BlogBreadcrumb";
 import BlogCard from "@/components/PublicComponents/Blog/BlogCard";
 import BlogHubCTA from "@/components/PublicComponents/Blog/BlogHubCTA";
 import BlogSidebar from "@/components/PublicComponents/Blog/BlogSidebar";
+import PageArt, { type ArtName } from "@/components/PublicComponents/ui/PageArt";
+
+const CATEGORY_ART: Record<string, ArtName> = {
+  "seo": "seo",
+  "local-seo": "local",
+  "google-ads": "ads",
+  "meta-ads": "social",
+  "digital-marketing": "growth",
+  "web-development": "web",
+  "ai-search": "message",
+};
 
 export default function BlogCategoryPage({
   category,
@@ -71,7 +82,7 @@ export default function BlogCategoryPage({
       />
 
       <div className="min-h-screen bg-(--background) blog-page">
-        <section className="border-b border-(--border) bg-(--background) py-12 lg:py-16">
+        <section className="border-b border-(--border) bg-(--surface) py-12 lg:py-16">
           <div className="mx-auto max-w-7xl px-6 lg:px-12">
             <BlogBreadcrumb
               items={[
@@ -80,6 +91,8 @@ export default function BlogCategoryPage({
                 { label: category.name },
               ]}
             />
+            <div className="grid items-center gap-10 lg:grid-cols-[1.4fr_0.6fr]">
+            <div>
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-(--color-primary)">
               {category.eyebrow}
             </p>
@@ -121,6 +134,9 @@ export default function BlogCategoryPage({
                 </Link>
               ))}
             </nav>
+            </div>
+            <PageArt name={CATEGORY_ART[category.slug] ?? "reading"} priority />
+            </div>
           </div>
         </section>
 

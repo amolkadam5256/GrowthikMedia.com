@@ -5,6 +5,7 @@ import { Award, CheckCircle2, ArrowRight, BookOpen, PenTool, Share2 } from "luci
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { CONTENT_MARKETING_FAQ } from "@/constants/faqData";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "content-marketing";
 const title = "Content Marketing Agency in Pune | Growthik Media";
@@ -39,14 +40,14 @@ export default function ContentMarketingPage() {
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <PenTool className="w-4 h-4" /> Authority Framework
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Build Absolute Authority: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Build Absolute Authority: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               Stop publishing generic noise. We engineer content systems that establish you as the primary source in your industry, driving qualified inquiries for <strong>Pune B2B, SaaS, and IT firms</strong>.
@@ -59,6 +60,7 @@ export default function ContentMarketingPage() {
                 {/* Placeholder for trusted by logos if needed, otherwise just spacing */}
             </div>
           </div>
+          <PageArt name="reading" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

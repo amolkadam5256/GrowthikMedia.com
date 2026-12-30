@@ -76,11 +76,11 @@ const ClientSuccessMetricsSection = () => {
         </div>
 
         {/* Metrics Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12">
           {metrics.map((metric, idx) => (
             <div
               key={idx}
-              className="group relative bg-(--background) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-xl hover:shadow-(--color-primary)/20"
+              className="group relative bg-(--background) border-2 border-(--border) rounded-3xl p-5 md:p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-xl hover:shadow-(--color-primary)/20"
               data-aos="fade-up"
               data-aos-delay={idx * 100}
             >
@@ -114,7 +114,7 @@ const ClientSuccessMetricsSection = () => {
 
         {/* Main Content */}
         <div
-          className="max-w-4xl mx-auto bg-(--background) border-2 border-(--border) p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/10"
+          className="max-w-4xl mx-auto bg-(--background) border-2 border-(--border) rounded-3xl p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/10"
           data-aos="fade-up"
         >
           <h3 className="text-2xl md:text-3xl font-black text-(--text-primary) uppercase mb-6">

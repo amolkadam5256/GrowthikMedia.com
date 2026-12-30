@@ -70,8 +70,8 @@ const TestimonialSection = React.memo(() => {
               </span>
             </div>
             <h2 className="text-4xl md:text-5xl lg:text-5xl font-black text-(--text-primary) uppercase tracking-tighter leading-[1.1]">
-              CLIENT NOTES,{" "}
-              <span className="text-(--color-primary)">REAL WORK</span>
+              Client notes,{" "}
+              <span className="text-(--color-primary)">real work</span>
             </h2>
             <p className="text-lg md:text-xl text-(--text-secondary) mt-4 font-light italic max-w-2xl">
               Simple feedback from work we actually delivered.
@@ -96,11 +96,11 @@ const TestimonialSection = React.memo(() => {
           </div>
         </div>
 
-        <div className="relative min-h-[500px] md:min-h-[400px]">
+        <div className="relative grid overflow-hidden pb-8">
           {TESTIMONIALS.map((t, i) => (
             <div
               key={i}
-              className={`absolute inset-0 transition-all duration-1000 ease-in-out ${
+              className={`[grid-area:1/1] min-w-0 transition-all duration-1000 ease-in-out ${
                 i === activeIndex
                   ? "opacity-100 translate-x-0 pointer-events-auto"
                   : "opacity-0 translate-x-20 pointer-events-none"
@@ -154,7 +154,7 @@ const TestimonialSection = React.memo(() => {
 
                 {/* Right side: Video / Metrics */}
                 <div className="lg:col-span-5">
-                  <div className="relative overflow-hidden border border-(--border) bg-(--surface) p-8 shadow-xl">
+                  <div className="relative overflow-hidden border border-(--border) bg-(--surface) rounded-3xl p-8 shadow-xl">
                     <span className="text-xs uppercase tracking-widest font-bold text-(--text-secondary)">
                       Work delivered
                     </span>

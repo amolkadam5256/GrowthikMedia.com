@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import AISchema from "@/components/PublicComponents/common/AISchema";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -102,13 +103,14 @@ export default function LocationPageTemplate({
           summary={`${primaryService} by Growthik Media in ${area}, Pune. Local websites, SEO and digital marketing for the ${area} market.`}
         />
         {/* ── HERO ── */}
-        <section className="relative bg-(--surface) border-b border-(--border) px-6 lg:px-12 py-20 lg:py-32 overflow-hidden">
+        <section className="relative bg-(--surface) border-b border-(--border) px-6 lg:px-12 py-14 lg:py-20 overflow-hidden">
           <div className="absolute inset-0 pointer-events-none">
             <div className="absolute top-0 right-0 w-[50%] h-[70%] bg-(--color-primary)/5 blur-[120px] rounded-full" />
-            <div className="absolute bottom-0 left-0 w-[30%] h-[40%] bg-blue-500/5 blur-[80px] rounded-full" />
+            <div className="absolute bottom-0 left-0 w-[30%] h-[40%] bg-(--color-primary)/5 blur-[80px] rounded-full" />
           </div>
 
-          <div className="relative z-10 max-w-5xl mx-auto">
+          <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+          <div>
             {/* Breadcrumb */}
             <nav className="flex items-center gap-2 text-sm text-(--text-secondary) font-medium mb-6">
               <Link
@@ -131,7 +133,7 @@ export default function LocationPageTemplate({
 
             <h1 className="text-3xl md:text-5xl lg:text-5xl font-black tracking-tight leading-[1.1] mb-6 text-(--text-primary)">
               {headline.split(area)[0]}
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">
                 {area}
               </span>
             </h1>
@@ -182,6 +184,8 @@ export default function LocationPageTemplate({
               </Link>
             </div>
           </div>
+          <PageArt name={/seo/i.test(primaryService) ? "local" : "web"} priority />
+          </div>
         </section>
 
         {/* ── ABOUT AREA ── */}
@@ -204,7 +208,7 @@ export default function LocationPageTemplate({
               { icon: Globe, value: "30+", label: "Projects Completed" },
               { icon: Users, value: "10+", label: "Happy Clients" },
               { icon: TrendingUp, value: "6+", label: "Years Experience" },
-              { icon: Award, value: "100%", label: "Result Oriented" },
+              { icon: Award, value: "2020", label: "Established" },
             ].map(({ icon: Icon, value, label }) => (
               <div key={label} className="text-center">
                 <Icon className="w-8 h-8 text-(--color-primary) mx-auto mb-2" />

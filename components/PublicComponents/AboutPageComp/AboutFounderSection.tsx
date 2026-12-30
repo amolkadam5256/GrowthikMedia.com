@@ -10,6 +10,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { images } from "@/app/assets/images/images";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const AboutFounderSection = () => {
   return (
@@ -173,12 +174,11 @@ const AboutFounderSection = () => {
             </div>
 
             <p className="text-(--text-secondary) max-w-xs text-sm font-medium leading-relaxed border-l border-(--color-primary)/20 pl-6 hidden md:block">
-              A collective of growth engineers, AI strategists and performance
-              architects obsessed with one thing: your revenue.
+              A small Pune team that plans, builds and reports on the work together.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 items-center gap-8 sm:grid-cols-2 lg:grid-cols-[0.8fr_1.2fr]">
             {[
               /* {
                 name: "Prachi Ghodke",
@@ -191,18 +191,6 @@ const AboutFounderSection = () => {
                 role: "Financial Architect",
                 tag: "FINANCE",
                 img: images.team?.amit,
-              },
-              {
-                name: "AI SEO Specialist",
-                role: "Automation & Analytics",
-                tag: "AI OPS",
-                img: null,
-              },
-              {
-                name: "Performance Architect",
-                role: "Ad Yield Optimization",
-                tag: "PERFORMANCE",
-                img: null,
               },
             ].map((member, i) => (
               <div
@@ -270,6 +258,7 @@ const AboutFounderSection = () => {
                 </div>
               </div>
             ))}
+            <PageArt name="team" />
           </div>
 
           {/* Bottom CTA for Section */}

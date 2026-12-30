@@ -53,7 +53,7 @@ const SEOAuthoritySection = () => {
               capabilities we use inside that work.
             </p>
           </div>
-          <div className="md:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="gm-swipe md:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {seoExpertise.map((item, idx) => (
               <Link
                 href={item.link}

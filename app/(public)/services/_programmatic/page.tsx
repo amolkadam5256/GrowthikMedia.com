@@ -12,6 +12,7 @@ import {
   Globe,
   BarChart} from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 // Next 15 requires awaiting params
 export async function generateMetadata({
@@ -138,7 +139,7 @@ export default async function ProgrammaticSeoPage({
 
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
         {/* HERO SECTION */}
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
@@ -147,7 +148,7 @@ export default async function ProgrammaticSeoPage({
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">
+              <span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">
                 {h1}
               </span>
             </h1>
@@ -169,8 +170,8 @@ export default async function ProgrammaticSeoPage({
 
             <div className="flex items-center justify-center gap-6 text-sm font-bold text-(--text-secondary) uppercase tracking-wider flex-wrap">
               <span className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-green-500" /> Guaranteed
-                ROI
+                <CheckCircle2 className="w-4 h-4 text-green-500" /> Clear
+                Reporting
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-green-500" /> Data-Driven
@@ -178,6 +179,7 @@ export default async function ProgrammaticSeoPage({
               </span>
             </div>
           </div>
+          <PageArt name="growth" priority />
         </header>
 
         {/* CONTENT SECTION */}

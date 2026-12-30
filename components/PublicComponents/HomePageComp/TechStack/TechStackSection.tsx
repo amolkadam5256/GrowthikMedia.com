@@ -87,7 +87,7 @@ const TechStackSection = () => {
 
           {/* Right Grid */}
           <div
-            className="grid grid-cols-1 sm:grid-cols-2 gap-6"
+            className="gm-swipe grid grid-cols-1 sm:grid-cols-2 gap-6"
             data-aos="fade-left"
           >
             {techStack.map((item, idx) => (

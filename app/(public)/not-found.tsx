@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export const metadata: Metadata = {
   title: 'Page Not Found | Growthik Media',
@@ -15,16 +16,8 @@ export const metadata: Metadata = {
  */
 export default function PublicNotFound() {
   return (
-    <div className="min-h-[80vh] flex flex-col items-center justify-center px-6 py-24 bg-gray-50 dark:bg-black text-center">
-      {/* Animated 404 number */}
-      <div className="relative mb-8 select-none">
-        <span className="text-5xl font-black leading-none text-gray-100 dark:text-gray-900 absolute inset-0 flex items-center justify-center pointer-events-none">
-          404
-        </span>
-        <span className="relative text-4xl md:text-5xl font-black leading-none text-red-600">
-          404
-        </span>
-      </div>
+    <div className="min-h-[80vh] flex flex-col items-center justify-center px-6 py-24 bg-(--surface) text-center">
+      <PageArt name="lost" priority className="mb-8 max-w-md!" />
 
       {/* Message */}
       <h1 className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white mb-4">
@@ -58,7 +51,7 @@ export default function PublicNotFound() {
       </div>
 
       {/* Decorative */}
-      <div className="mt-16 flex flex-wrap gap-6 justify-center text-gray-300 dark:text-gray-800 text-xs font-bold uppercase tracking-widest">
+      <div className="mt-16 flex flex-wrap gap-6 justify-center text-(--text-secondary) text-sm font-bold">
         <Link href="/services" className="hover:text-red-500 transition-colors">Services</Link>
         <Link href="/about" className="hover:text-red-500 transition-colors">About</Link>
         <Link href="/blog" className="hover:text-red-500 transition-colors">Blog</Link>

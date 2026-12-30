@@ -29,10 +29,10 @@ const LocalSEOAuthoritySection = () => {
         </div>
 
         {/* Content Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {/* Deep Local Market Knowledge */}
           <div
-            className="relative bg-(--background) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 group"
+            className="relative bg-(--background) border-2 border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 group"
             data-aos="fade-up"
             data-aos-delay="0"
           >
@@ -50,7 +50,7 @@ const LocalSEOAuthoritySection = () => {
 
           {/* Pune-Centric SEO Strategies */}
           <div
-            className="relative bg-(--background) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 group"
+            className="relative bg-(--background) border-2 border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 group"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -75,7 +75,7 @@ const LocalSEOAuthoritySection = () => {
 
           {/* On-Ground Support */}
           <div
-            className="relative bg-(--background) border-2 border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 group"
+            className="relative bg-(--background) border-2 border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 group"
             data-aos="fade-up"
             data-aos-delay="200"
           >
@@ -94,7 +94,7 @@ const LocalSEOAuthoritySection = () => {
 
         {/* Main Content */}
         <div
-          className="max-w-4xl mx-auto bg-(--background) border-2 border-(--border) p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/10"
+          className="max-w-4xl mx-auto bg-(--background) border-2 border-(--border) rounded-3xl p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/10"
           data-aos="fade-up"
         >
           <p className="text-lg md:text-xl text-(--text-primary) leading-relaxed mb-6">

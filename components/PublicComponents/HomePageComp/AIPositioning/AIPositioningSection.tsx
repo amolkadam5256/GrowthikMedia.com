@@ -64,7 +64,7 @@ const AIPositioningSection = () => {
               data-aos="fade-up"
               data-aos-delay={idx * 100}
             >
-              <div className="mb-6 inline-block p-5 border border-(--border) bg-(--background) group-hover:border-(--color-primary) group-hover:shadow-lg group-hover:shadow-(--color-primary)/10 transition-all duration-500">
+              <div className="mb-6 inline-block rounded-3xl p-5 border border-(--border) bg-(--background) group-hover:border-(--color-primary) group-hover:shadow-lg group-hover:shadow-(--color-primary)/10 transition-all duration-500">
                 <feature.icon className="w-8 h-8 text-(--color-primary)" />
               </div>
               <h3 className="text-2xl font-black text-(--text-primary) uppercase tracking-tight mb-4 group-hover:text-(--color-primary) transition-colors">

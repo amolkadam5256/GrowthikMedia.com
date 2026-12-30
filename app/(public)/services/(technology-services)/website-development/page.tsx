@@ -5,6 +5,7 @@ import { ArrowRight, BarChart2, Rocket, Code2, Zap } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { WEB_DEV_FAQ } from "@/constants/faqData";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "website-development";
 const title = "Website Development Company in Pune | Growthik Media";
@@ -39,14 +40,14 @@ export default function WebsiteDevelopmentPage() {
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <Code2 className="w-4 h-4" /> Next-Gen Technology
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Build Your Digital Hub: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Build Your Digital Hub: <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               We build more than just websites. We engineer high-performance revenue engines for startups in <strong>Pune IT hubs, Magarpatta, and Kharadi</strong> that load in under 2 seconds.
@@ -55,8 +56,9 @@ export default function WebsiteDevelopmentPage() {
               <Link href="/contact/" className="px-8 py-4 bg-(--color-primary) text-white font-bold rounded-xl hover:bg-black transition-all duration-300 shadow-lg shadow-(--color-primary)/30 flex items-center justify-center gap-2 w-full sm:w-auto">Start Your Build <ArrowRight className="w-5 h-5" /></Link>
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Consulting Call</Link>
             </div>
-            <p className="text-sm text-(--text-secondary)">Standard Result: All our Next.js builds score 90+ on Mobile Lighthouse and pass Core Web Vitals (CWV) out-of-the-box.</p>
+            <p className="text-sm text-(--text-secondary)">We test every build on mobile Lighthouse and Core Web Vitals before launch. </p>
           </div>
+          <PageArt name="web" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">
@@ -69,9 +71,9 @@ export default function WebsiteDevelopmentPage() {
               </p>
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {[
-                  { label: "Lighthouse Score", value: "98/100" },
-                  { label: "Average LCP", value: "<1.5s" },
-                  { label: "SEO Structured Data", value: "Fully Baked" }].map((stat, idx) => (
+                  { label: "Speed", value: "Tested before launch" },
+                  { label: "Images", value: "Resized and lazy loaded" },
+                  { label: "SEO Structured Data", value: "Included" }].map((stat, idx) => (
                   <div key={idx} className="rounded-2xl border border-(--border) bg-(--surface) p-4 flex items-center gap-3">
                     <BarChart2 className="w-5 h-5 text-(--color-primary)" />
                     <div>

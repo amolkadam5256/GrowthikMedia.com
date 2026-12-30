@@ -41,6 +41,7 @@ export default function MediaPage() {
     <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHero
+          art="video"
           eyebrow="Media Kit"
           title="Media Kit and Press Contact"
           description="Facts, logos and contact details for journalists, event organisers and partners."

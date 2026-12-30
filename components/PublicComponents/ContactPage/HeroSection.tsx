@@ -1,12 +1,13 @@
 "use client";
 
 import React from "react";
-import { Users, Calendar, Phone } from "lucide-react";
+import { Calendar, Phone } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 export default function HeroSection() {
   return (
-    <section className="relative pt-32 pb-24 lg:pt-48 lg:pb-32 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-(--border-light) bg-(--background)">
+    <section className="relative pt-16 pb-16 lg:pt-24 lg:pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-(--border-light) bg-(--background)">
       {/* Premium Gradient Background Elements */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         <div className="absolute -top-[10%] -right-[10%] w-[40vw] h-[40vw] bg-red-600/5 dark:bg-red-600/10 rounded-full blur-[120px]"></div>
@@ -70,7 +71,7 @@ export default function HeroSection() {
                 </p>
                 <a
                   href="tel:+918055754054"
-                  className="text-base font-black text-(--text-primary) truncate block"
+                  className="text-sm font-bold text-(--text-primary) break-all block"
                 >
                   +91 80557 54054
                 </a>
@@ -81,7 +82,7 @@ export default function HeroSection() {
                 </p>
                 <a
                   href="mailto:growthikmedia@gmail.com"
-                  className="text-base font-black text-(--text-primary) truncate block"
+                  className="text-sm font-bold text-(--text-primary) break-all block"
                 >
                   growthikmedia@gmail.com
                 </a>
@@ -89,80 +90,7 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Premium Hero Graphic */}
-          <div className="relative lg:block mt-12 lg:mt-0 w-full max-w-lg mx-auto lg:max-w-none">
-            <div className="rounded-3xl relative bg-(--surface) border border-(--border) p-3 shadow-2xl transition-all hover:scale-[1.02] duration-500 overflow-hidden group">
-              {/* Decorative Glow */}
-              <div className="absolute -top-24 -right-24 w-48 h-48 bg-red-600/10 rounded-full blur-3xl group-hover:bg-red-600/20 transition-all"></div>
-
-              {/* Header bar */}
-              <div className="flex justify-between items-center p-4 border-b border-(--border) bg-(--surface) rounded-t-2xl">
-                <div className="flex gap-2">
-                  <div className="w-3 h-3 bg-red-600 rounded-full"></div>
-                  <div className="w-3 h-3 bg-orange-500 rounded-full"></div>
-                  <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                </div>
-                <div className="text-(--text-secondary) font-mono text-[10px] uppercase tracking-widest font-bold">
-                  What We Track
-                </div>
-              </div>
-
-              {/* Metric Blocks */}
-              <div className="p-6 grid grid-cols-2 gap-6 bg-(--surface-secondary)">
-                {/* Block 1 */}
-                <div className="rounded-2xl border border-(--border) p-6 bg-(--surface) relative overflow-hidden group/card shadow-sm hover:shadow-md transition-all">
-                  <div className="relative z-10 transition-colors">
-                    <div className="w-10 h-10 rounded-lg bg-red-600/10 flex items-center justify-center mb-4">
-                      <Users className="w-5 h-5 text-red-600" />
-                    </div>
-                    <p className="text-[10px] text-(--text-secondary) font-bold tracking-widest uppercase mb-1">
-                      Every Month
-                    </p>
-                    <p className="text-4xl font-black text-(--text-primary)">
-                      Leads
-                    </p>
-                    <div className="mt-2 text-[10px] font-bold text-green-500 flex items-center gap-1">
-                      <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-ping"></span>
-                      Calls, forms, WhatsApp
-                    </div>
-                  </div>
-                </div>
-
-                {/* Block 2 (Visual Chart) */}
-                <div className="rounded-2xl border border-(--border) flex flex-col justify-end p-4 gap-2 h-44 bg-(--surface) overflow-hidden relative shadow-sm">
-                  <div className="absolute inset-0 bg-gradient-to-t from-red-600/5 to-transparent"></div>
-                  <div className="flex items-end gap-1.5 h-full">
-                    <div className="rounded-full w-full bg-red-600/20 h-[30%] hover:scale-y-110 transition-transform origin-bottom cursor-pointer"></div>
-                    <div className="rounded-full w-full bg-red-600/40 h-[50%] hover:scale-y-110 transition-transform origin-bottom cursor-pointer"></div>
-                    <div className="rounded-full w-full bg-red-600 h-[85%] hover:scale-y-110 transition-transform origin-bottom cursor-pointer shadow-lg shadow-red-600/20"></div>
-                    <div className="rounded-full w-full bg-red-600/60 h-[65%] hover:scale-y-110 transition-transform origin-bottom cursor-pointer"></div>
-                  </div>
-                  <div className="mt-2 text-[10px] text-(--text-secondary) font-bold text-center uppercase tracking-tighter">
-                    Example Chart
-                  </div>
-                </div>
-
-                {/* Block 3 */}
-                <div className="rounded-2xl col-span-2 border border-(--border) p-6 bg-black dark:bg-white/5 relative overflow-hidden shadow-xl">
-                  <div className="absolute inset-0 bg-gradient-to-br from-red-600/20 to-transparent"></div>
-                  <div className="relative z-10 flex justify-between items-center">
-                    <div>
-                      <p className="text-xs text-white/60 dark:text-gray-400 font-bold tracking-widest uppercase mb-1">
-                        Happy Clients
-                      </p>
-                      <p className="text-5xl font-black text-white">10+</p>
-                    </div>
-                    <div className="flex flex-col items-end">
-                      <div className="text-red-500 font-black text-2xl flex items-center gap-1">
-                        ↑ Growing
-                      </div>
-                      <p className="text-[10px] text-white/40 font-bold uppercase">Pune &amp; India</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <PageArt name="contact" priority />
         </div>
       </div>
     </section>

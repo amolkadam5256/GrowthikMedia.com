@@ -3,6 +3,7 @@
 import React from "react";
 import { MapPin, TrendingUp, Users, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const PuneMarketInsightSection = () => {
   return (
@@ -55,7 +56,8 @@ const PuneMarketInsightSection = () => {
             data-aos="fade-up"
             data-aos-delay="200"
           >
-            <div className="bg-(--surface) p-8 border border-(--border) relative">
+            <PageArt name="local" className="mb-6 max-w-sm!" />
+            <div className="bg-(--surface) p-8 rounded-3xl border border-(--border) relative">
               <div className="absolute -top-4 -right-4 w-24 h-24 bg-(--color-primary)/10 rounded-full blur-2xl pointer-events-none" />
 
               <div className="space-y-8">

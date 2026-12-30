@@ -125,7 +125,7 @@ const FounderSection = () => {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Core Strength 1 */}
-              <div className="p-6 bg-(--surface) border border-(--border) hover:border-(--color-primary)/30 transition-all group">
+              <div className="rounded-3xl p-6 bg-(--surface) border border-(--border) hover:border-(--color-primary)/30 transition-all group">
                 <div className="w-10 h-10 bg-(--color-primary)/10 flex items-center justify-center mb-4 group-hover:bg-(--color-primary) group-hover:text-white transition-all">
                   <Monitor className="w-5 h-5" />
                 </div>
@@ -138,7 +138,7 @@ const FounderSection = () => {
               </div>
 
               {/* Core Strength 2 */}
-              <div className="p-6 bg-(--surface) border border-(--border) hover:border-(--color-primary)/30 transition-all group">
+              <div className="rounded-3xl p-6 bg-(--surface) border border-(--border) hover:border-(--color-primary)/30 transition-all group">
                 <div className="w-10 h-10 bg-(--color-primary)/10 flex items-center justify-center mb-4 group-hover:bg-(--color-primary) group-hover:text-white transition-all">
                   <TrendingUp className="w-5 h-5" />
                 </div>

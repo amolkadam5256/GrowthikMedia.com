@@ -2,28 +2,15 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { PortfolioProject } from '@/lib/data/portfolio';
 
-// Badge colours mapping as requested
-const categoryColours: Record<string, string> = {
-  'website-dev': 'bg-blue-600',
-  'digital-marketing': 'bg-orange-600',
-  'full-stack': 'bg-purple-600',
-  'real-estate': 'bg-green-600',
-  'education': 'bg-teal-600',
-  'branding': 'bg-pink-600',
-  'travel': 'bg-amber-600'
-};
-
 interface PortfolioCardProps {
   project: PortfolioProject;
 }
 
 export default function PortfolioCard({ project }: PortfolioCardProps) {
-  const badgeColor = categoryColours[project.category] || 'bg-gray-800';
-
   return (
     <Link 
       href={`/portfolio/${project.slug}`}
-      className="group flex flex-col rounded-xl border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+      className="group flex flex-col rounded-3xl border border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-900 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
     >
       <div className="relative h-56 w-full overflow-hidden bg-gray-100 dark:bg-gray-800">
         <Image
@@ -33,20 +20,10 @@ export default function PortfolioCard({ project }: PortfolioCardProps) {
           className="object-cover group-hover:scale-105 transition-transform duration-500"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
-        <div className="absolute top-4 left-4 z-10">
-          <span className={`px-3 py-1 text-[10px] font-black tracking-widest uppercase rounded-md text-white shadow-sm ${badgeColor}`}>
-            {project.category.replace('-', ' ')}
-          </span>
-        </div>
-        <div className="absolute top-4 right-4 z-10">
-          <span className="px-3 py-1 text-xs font-semibold rounded-full bg-black/70 text-white backdrop-blur-sm shadow-sm">
-            {project.industry}
-          </span>
-        </div>
       </div>
       
       <div className="p-6 flex flex-col flex-grow">
-        <span className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">{project.client}</span>
+        <p className="mb-3 text-sm font-semibold text-(--color-primary)">{project.industry}</p>
         <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2 line-clamp-2 leading-tight group-hover:text-red-600 transition-colors">
           {project.title}
         </h3>

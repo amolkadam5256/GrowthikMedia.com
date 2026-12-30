@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ArrowRight } from "lucide-react";
+import PageArt, { type ArtName } from "@/components/PublicComponents/ui/PageArt";
 
 type PageLink = [label: string, href: string];
 
@@ -82,6 +84,9 @@ const GROUPS: PageLink[][] = [
   ],
 ];
 
+// One illustration per group, in the same order as GROUPS.
+const GROUP_ART: ArtName[] = ["growth", "web", "brand", "local", "analytics"];
+
 const LINKS_PER_PAGE = 6;
 
 export default function RelatedPages() {
@@ -98,18 +103,25 @@ export default function RelatedPages() {
   return (
     <nav
       aria-label="More from Growthik Media"
-      className="border-t border-(--border) bg-(--background) px-6 py-12 lg:px-12"
+      className="border-t border-(--border) bg-(--surface) px-6 py-16 lg:px-12"
     >
-      <div className="mx-auto max-w-7xl">
-        <h2 className="mb-5 text-xl font-black text-(--text-primary)">More from Growthik Media</h2>
-        <ul className="flex flex-wrap gap-3">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1fr_2.2fr]">
+        <div>
+          <h2 className="mb-6 text-3xl font-bold text-(--text-primary)">More from Growthik Media</h2>
+          <PageArt name={GROUP_ART[GROUPS.indexOf(group)]} decorative className="hidden lg:block" />
+        </div>
+        <ul className="grid gap-4 sm:grid-cols-2">
           {links.map(([label, href]) => (
             <li key={href}>
               <Link
                 href={href}
-                className="inline-block rounded-full border border-(--border) px-5 py-2.5 text-sm font-bold text-(--text-primary) transition-colors hover:border-(--color-primary) hover:text-(--color-primary)"
+                className="group flex h-full items-center justify-between gap-4 rounded-2xl border border-(--border) bg-(--background) px-6 py-5 font-bold text-(--text-primary) transition-all hover:-translate-y-0.5 hover:border-(--color-primary) hover:shadow-md"
               >
                 {label}
+                <ArrowRight
+                  className="h-5 w-5 shrink-0 text-(--color-primary) transition-transform group-hover:translate-x-1"
+                  aria-hidden="true"
+                />
               </Link>
             </li>
           ))}

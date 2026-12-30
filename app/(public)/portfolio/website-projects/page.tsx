@@ -45,6 +45,7 @@ export default function WebsiteProjectsPage() {
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
+          art="web"
           eyebrow="Website Projects"
           title="Digital Experiences Crafted for Growth."
           description="Websites we designed and built for businesses in Pune, with the problem, the work and the result explained."

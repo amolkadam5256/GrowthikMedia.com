@@ -13,7 +13,7 @@ export default function ServiceButton({ text, onClick }: ServiceButtonProps) {
 
   return (
     <button
-      className="relative group overflow-hidden px-8 py-4 font-semibold transition-all duration-500"
+      className="relative group overflow-hidden rounded-xl px-8 py-4 font-semibold transition-all duration-500"
       style={{
         backgroundColor: isHovered
           ? "var(--color-primary)"

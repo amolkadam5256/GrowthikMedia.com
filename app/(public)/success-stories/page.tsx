@@ -39,6 +39,7 @@ export default function SuccessStoriesPage() {
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
+          art="team"
           eyebrow="Success Stories"
           title="Milestones Delivered."
           description="Behind every robust website and explosive search campaign is a client story breaking the ceiling of our imagination."

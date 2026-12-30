@@ -1,23 +1,46 @@
 "use client";
 
 import { useEffect } from "react";
-import AOS from "aos";
-import "aos/dist/aos.css";
 
+// Reveals [data-aos] elements as they scroll into view. Content is visible by
+// default, so nothing stays hidden if this never runs. Sections that load later
+// are picked up too. State lives in data-seen because React may rewrite classes.
 export default function AOSInit() {
   useEffect(() => {
-    AOS.init({
-      duration: 400, // Fast but visible animation
-      easing: "ease-out", // Snappier easing for quick reveal
-      once: true, // Animate once - stops tracking after trigger (better perf)
-      mirror: false, // Don't animate out - reduces scroll overhead
-      offset: 120, // Trigger when element is 120px from bottom of viewport
-      delay: 0, // No global delay
-      anchorPlacement: "top-bottom",
-    });
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    // No cleanup needed when once:true - AOS self-removes listeners on elements
-    // that have already animated.
+    const seen = new IntersectionObserver((entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!isIntersecting) continue;
+        const delay = Number((target as HTMLElement).dataset.aosDelay) || 0;
+        (target as HTMLElement).style.animationDelay = `${Math.min(delay, 240)}ms`;
+        target.setAttribute("data-seen", "");
+        seen.unobserve(target);
+      }
+    });
+    const watch = (root: Element) => {
+      if (root.matches("[data-aos]:not([data-seen])")) seen.observe(root);
+      root.querySelectorAll("[data-aos]:not([data-seen])").forEach((el) => seen.observe(el));
+    };
+
+    // Do not replay what the visitor is already looking at.
+    document.querySelectorAll("[data-aos]").forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight) el.setAttribute("data-seen", "now");
+    });
+    watch(document.body);
+    document.documentElement.classList.add("reveal");
+
+    const added = new MutationObserver((changes) => {
+      for (const change of changes)
+        change.addedNodes.forEach((node) => node instanceof Element && watch(node));
+    });
+    added.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      document.documentElement.classList.remove("reveal");
+      added.disconnect();
+      seen.disconnect();
+    };
   }, []);
 
   return null;

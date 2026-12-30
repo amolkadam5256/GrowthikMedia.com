@@ -5,6 +5,7 @@ import { CheckCircle2, Award, ArrowRight, ShoppingCart, ShieldCheck, Zap } from 
 import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 import { ECOMMERCE_FAQ } from "@/constants/faqData";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const slug = "ecommerce-website-development";
 const title = "E-commerce Website Development in Pune | Growthik Media";
@@ -39,14 +40,14 @@ export default function EcommerceWebsiteDevelopmentPage() {
           "areaServed": { "@type": "City", name: "Pune" }})
       }} />
       <div className="bg-(--background) min-h-screen pt-24 overflow-hidden text-(--text-primary) font-sans">
-        <header className="relative px-6 lg:px-12 py-20 lg:py-32 flex flex-col items-center text-center bg-(--surface) overflow-hidden border-b border-(--border)">
+        <header className="gm-hero relative px-6 py-16 lg:py-20 overflow-hidden border-b border-(--border)">
           <div className="absolute top-0 right-0 w-[50%] h-[50%] bg-(--color-primary)/5 blur-[120px] rounded-full pointer-events-none" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-(--background) border border-(--border) shadow-sm mb-6 text-sm font-bold text-(--color-primary) tracking-wide uppercase">
               <ShoppingCart className="w-4 h-4" /> Retail Engineering
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-5xl font-black mb-6 tracking-tighter leading-[1.1] uppercase text-(--text-primary)">
-              Conversion-First <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-blue-500">{h1}</span>
+              Conversion-First <br /><span className="text-transparent bg-clip-text bg-linear-to-r from-(--color-primary) to-(--color-primary-light)">{h1}</span>
             </h1>
             <p className="text-lg md:text-xl text-(--text-secondary) font-medium max-w-3xl mx-auto mb-10 leading-relaxed">
               We don&apos;t just build stores; we build high-speed revenue engines. We specialize in <strong>Shopify, WooCommerce, and Headless Commerce</strong> for Pune&apos;s most ambitious retail brands.
@@ -56,6 +57,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
               <Link href="tel:+918055754054" className="px-8 py-4 bg-(--surface) text-(--text-primary) border border-(--border) font-bold rounded-xl hover:bg-(--border) transition-all flex items-center justify-center gap-2 w-full sm:w-auto">Consulting Call</Link>
             </div>
           </div>
+          <PageArt name="shop" priority />
         </header>
 
         <section className="px-6 lg:px-12 py-20 bg-(--background)">

@@ -3,6 +3,7 @@
 import React from "react";
 import { Sparkles, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const AboutCompanySection = React.memo(() => {
   return (
@@ -22,7 +23,7 @@ const AboutCompanySection = React.memo(() => {
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-(--color-primary)/5 rounded-full blur-3xl animate-pulse will-change-[opacity]" />
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-10" data-aos="fade-up">
             <div className="flex items-center justify-center gap-4 mb-6">
@@ -58,7 +59,7 @@ const AboutCompanySection = React.memo(() => {
 
           {/* Content Card */}
           <div
-            className="relative group bg-(--surface) border-2 border-(--border) p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/20"
+            className="relative group bg-(--surface) border-2 border-(--border) rounded-3xl p-8 md:p-12 hover:border-(--color-primary) transition-all duration-500 hover:shadow-2xl hover:shadow-(--color-primary)/20"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -69,7 +70,9 @@ const AboutCompanySection = React.memo(() => {
             {/* Background Glow */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-(--color-primary)/5 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-            <div className="relative space-y-6 text-center">
+            <div className="relative grid items-center gap-10 text-center lg:grid-cols-[0.9fr_1.1fr] lg:text-left">
+              <PageArt name="team" />
+              <div className="space-y-6">
               <p className="text-xl md:text-2xl text-(--text-primary) font-semibold leading-relaxed">
                 Growthik Media is a{" "}
                 <span className="text-(--color-primary) font-black">
@@ -78,7 +81,7 @@ const AboutCompanySection = React.memo(() => {
                 that helps businesses grow online - through SEO that ranks, ads that convert and websites that bring in real leads.
               </p>
 
-              <div className="w-20 h-1 bg-(--color-primary) mx-auto" />
+              <div className="w-20 h-1 bg-(--color-primary) mx-auto lg:mx-0" />
 
               <div className="text-lg md:text-xl text-(--text-secondary) leading-relaxed max-w-3xl mx-auto space-y-4">
                 <p>
@@ -89,6 +92,7 @@ const AboutCompanySection = React.memo(() => {
                 <p>
                   The goal is simple — more traffic, better leads and real sales. Not just rankings.
                 </p>
+              </div>
               </div>
             </div>
           </div>

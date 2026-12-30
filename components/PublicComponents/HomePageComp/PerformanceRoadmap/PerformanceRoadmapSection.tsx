@@ -69,7 +69,7 @@ const PerformanceRoadmapSection = () => {
           <p className="text-lg md:text-xl text-(--text-secondary) max-w-3xl mx-auto">
             Good results come from a solid plan, not just luck. We move you
             from onboarding to measurable growth with a clear, month-by-month roadmap.
-          </p>f9
+          </p>
         </div>
 
         {/* Roadmap Steps */}

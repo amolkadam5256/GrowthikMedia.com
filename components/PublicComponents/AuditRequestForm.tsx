@@ -121,7 +121,7 @@ export default function AuditRequestForm() {
 
           <button
             type="submit" disabled={status === "sending"}
-            className="w-full py-4 bg-linear-to-r from-(--color-primary) to-blue-600 hover:shadow-2xl text-white font-black text-lg rounded-2xl transition-all flex items-center justify-center gap-3 disabled:opacity-50 mt-4"
+            className="w-full py-4 bg-linear-to-r from-(--color-primary) to-(--color-primary-light) hover:shadow-2xl text-white font-black text-lg rounded-2xl transition-all flex items-center justify-center gap-3 disabled:opacity-50 mt-4"
           >
             {status === "sending" ? "Processing..." : "Claim My Free Growth Audit"}
             <Send className="w-5 h-5 transition-transform group-hover:translate-x-1" />

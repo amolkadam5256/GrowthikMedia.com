@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import PageArt from "@/components/PublicComponents/ui/PageArt";
 
 const CORE_LINKS = [
   { href: "/services/seo/", label: "SEO Services in Pune" },
@@ -13,7 +14,9 @@ const CORE_LINKS = [
 const AIOptimizedBlocks = () => {
   return (
     <section className="py-10 md:py-14 bg-(--background) border-b border-(--border)">
-      <div className="max-w-4xl mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-6 grid items-center gap-10 md:grid-cols-[0.7fr_1.3fr]">
+        <PageArt name="reading" />
+        <div>
         <h2 className="text-2xl md:text-3xl font-black text-(--text-primary) tracking-tight mb-4">
           What does a digital marketing agency in Pune do?
         </h2>
@@ -29,13 +32,14 @@ const AIOptimizedBlocks = () => {
             <li key={item.href}>
               <Link
                 href={item.href}
-                className="inline-block px-4 py-2 text-sm font-bold border border-(--border) text-(--text-primary) hover:border-(--color-primary) hover:text-(--color-primary) transition-colors"
+                className="inline-block px-4 py-2 rounded-full text-sm font-bold border border-(--border) text-(--text-primary) hover:border-(--color-primary) hover:text-(--color-primary) transition-colors"
               >
                 {item.label}
               </Link>
             </li>
           ))}
         </ul>
+        </div>
       </div>
     </section>
   );

@@ -54,6 +54,7 @@ export default function StandardsPage() {
     <div className="pt-24 pb-16 min-h-screen bg-gray-50 dark:bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHero
+          art="policy"
           eyebrow="Quality Standards"
           title="The Standards We Work To"
           description="Good work should be easy to check. These are the standards we apply to websites, SEO and advertising."

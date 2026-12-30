@@ -94,13 +94,13 @@ const WhyChooseUsSection = React.memo(() => {
         </div>
 
         {/* USP Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+        <div className="gm-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
           {USP_ITEMS.map((item, index) => {
             const Icon = item.icon;
             return (
               <div
                 key={index}
-                className="group relative bg-(--background) border border-(--border) p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-lg hover:shadow-(--color-primary)/10"
+                className="group relative bg-(--background) border border-(--border) rounded-3xl p-8 hover:border-(--color-primary) transition-all duration-500 hover:shadow-lg hover:shadow-(--color-primary)/10"
                 data-aos="fade-up"
               >
                 {/* Icon Container */}

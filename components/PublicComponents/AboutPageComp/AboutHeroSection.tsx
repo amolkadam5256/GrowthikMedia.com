@@ -29,7 +29,7 @@ const AboutHeroSection = () => {
           {/* LEFT COLUMN: Text & Services */}
           <div className="order-2 lg:order-1">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
@@ -134,7 +134,7 @@ const AboutHeroSection = () => {
 
             {/* OUR SERVICE ICONS */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
@@ -151,12 +151,12 @@ const AboutHeroSection = () => {
                   {
                     icon: <Search className="w-5 h-5" />,
                     title: "AI SEO",
-                    desc: "Rank #1",
+                    desc: "Get found",
                   },
                   {
                     icon: <TrendingUp className="w-5 h-5" />,
                     title: "Ads",
-                    desc: "High ROI",
+                    desc: "Measured",
                   },
                   {
                     icon: <BarChart className="w-5 h-5" />,
@@ -203,7 +203,7 @@ const AboutHeroSection = () => {
             </div>
 
             <motion.div
-              initial={{ scale: 0.9, opacity: 0 }}
+              initial={false}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.8 }}
               className="relative z-10 w-[80%] md:w-[70%] max-w-[400px]"

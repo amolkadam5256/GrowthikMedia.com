@@ -38,6 +38,7 @@ export default function AdsPerformancePage() {
       />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <PageHero
+          art="ads"
           eyebrow="Ads Performance"
           title="Conversion by The Numbers."
           description="A selection of paid campaigns we ran on Facebook and Instagram, with the numbers behind them."

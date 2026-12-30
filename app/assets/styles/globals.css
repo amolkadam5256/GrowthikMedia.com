@@ -20,13 +20,13 @@
 
   /* Light Theme Variables */
   --background: #ffffff;
-  --surface: #ffffff;
-  --surface-secondary: #f9fafb;
+  --surface: #faf7f5;
+  --surface-secondary: #f5f0ed;
   --text-primary: #111827;
-  --text-secondary: #6b7280;
-  --text-tertiary: #9ca3af;
-  --border: #d1d5db;
-  --border-light: #e5e7eb;
+  --text-secondary: #555c6b;
+  --text-tertiary: #737a89;
+  --border: #e6dfda;
+  --border-light: #f0eae6;
   --input-bg: #f3f4f6;
   --shadow: rgba(0, 0, 0, 0.1);
   --shadow-lg: rgba(0, 0, 0, 0.15);
@@ -380,4 +380,185 @@ body {
   border: none;
   border-top: 1px solid var(--border);
   margin: 3rem 0;
+}
+
+/* ---------- Page design ---------- */
+
+main :is(h1, h2, h3) {
+  font-family: var(--font-display), var(--font-inter), sans-serif;
+  font-style: normal;
+  letter-spacing: -0.025em;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+main p {
+  text-wrap: pretty;
+}
+
+main :is(a, button):focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Calmer labels and buttons than wide capitals. */
+main :is(a, button, span, p).uppercase {
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+main p.italic {
+  font-style: normal;
+}
+
+/* Square boxes and buttons follow the same soft corners as the cards. */
+main :is(.border, .border-2):not([class*="rounded"]) {
+  border-radius: 1rem;
+}
+
+main :is(a, button)[class*="px-"][class*="py-"]:not([class*="rounded"]),
+main :is(.w-12, .w-14, .w-16):is(.h-12, .h-14, .h-16):not([class*="rounded"]) {
+  border-radius: 0.75rem;
+}
+
+/* On phones, card rows are swiped sideways instead of making the page longer. */
+@media (max-width: 639px) {
+  .gm-swipe {
+    display: flex;
+    gap: 1rem;
+    margin-inline: -1rem;
+    padding: 1rem 1rem 1.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1rem;
+    scrollbar-width: none;
+  }
+
+  .gm-swipe > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+}
+
+/* The play mark from the logo. */
+.gm-play {
+  width: 0.7em;
+  height: 0.8em;
+  flex: none;
+  background: var(--color-primary);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+/* Hand-drawn underline. */
+.gm-mark {
+  padding-bottom: 0.12em;
+  white-space: nowrap;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 9' preserveAspectRatio='none'%3E%3Cpath d='M2 7C70 4 129-1 198 3' fill='none' stroke='%23ffb52e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") bottom / 100% 0.18em no-repeat;
+}
+
+/* Service page opening: words on the left, illustration on the right. */
+.gm-hero {
+  display: grid;
+  align-items: center;
+  gap: 2.5rem;
+  text-align: center;
+  background: linear-gradient(115deg, var(--surface) 45%, color-mix(in srgb, var(--color-primary) 7%, var(--surface)));
+}
+
+.gm-art {
+  width: 100%;
+  max-width: 24rem;
+  margin-inline: auto;
+}
+
+.dark .gm-art {
+  border-radius: 2rem;
+  background: #fff3f2;
+}
+
+@media (min-width: 1024px) {
+  .gm-hero {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 3.5rem;
+    padding-inline: max(3rem, calc((100vw - 80rem) / 2));
+    text-align: left;
+  }
+
+  .gm-hero .mx-auto:not(.gm-art) {
+    margin-inline: 0;
+  }
+
+  .gm-hero :is(.justify-center, .items-center.flex-col) {
+    justify-content: flex-start;
+  }
+
+  .gm-art {
+    max-width: 34rem;
+  }
+}
+
+/* Scroll reveal, see AOSInit.tsx */
+@media screen {
+  .reveal [data-aos]:not([data-seen]) {
+    opacity: 0;
+  }
+}
+
+/* Swiped cards wait off to the side, so never hide them. */
+@media (max-width: 639px) {
+  .reveal .gm-swipe [data-aos]:not([data-seen]) {
+    opacity: 1;
+  }
+
+  .reveal .gm-swipe [data-aos][data-seen=""] {
+    animation: none;
+  }
+}
+
+.reveal [data-aos][data-seen=""] {
+  animation: reveal-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.reveal [data-aos="fade-right"][data-seen=""] {
+  animation-name: reveal-right;
+}
+
+.reveal [data-aos="fade-left"][data-seen=""] {
+  animation-name: reveal-left;
+}
+
+.reveal [data-aos="zoom-in"][data-seen=""] {
+  animation-name: reveal-zoom;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+@keyframes reveal-right {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+}
+
+@keyframes reveal-left {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+@keyframes reveal-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.dark main :has(> .gm-play) {
+  color: var(--color-primary-light);
 }

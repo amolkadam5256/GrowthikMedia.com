@@ -91,11 +91,11 @@ const InvestmentSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="gm-swipe grid grid-cols-1 lg:grid-cols-3 gap-8">
           {tiers.map((tier, idx) => (
             <div
               key={tier.name}
-              className={`relative flex flex-col p-8 bg-(--surface) border-2 transition-all duration-500 group ${
+              className={`relative flex flex-col rounded-3xl p-8 bg-(--surface) border-2 transition-all duration-500 group ${
                 tier.popular
                   ? "border-(--color-primary) shadow-2xl shadow-(--color-primary)/10 scale-105 z-20"
                   : "border-(--border) hover:border-(--color-primary)/30"
