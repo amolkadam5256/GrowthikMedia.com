@@ -8,6 +8,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import ClientUtilities from "@/components/PublicComponents/common/ClientUtilities";
 import SkipLink from "@/components/PublicComponents/common/SkipLink";
 import Breadcrumbs from "@/components/PublicComponents/common/Breadcrumbs";
+import RelatedPages from "@/components/PublicComponents/common/RelatedPages";
 import { Metadata } from "next";
 
 // The ClientUtilities component now handles the deferred loading of
@@ -45,6 +46,7 @@ export default function RootLayout({
       <Breadcrumbs />
       <main id="main-content" tabIndex={-1}>
         {children}
+        <RelatedPages />
       </main>
       <Footer />
     </>

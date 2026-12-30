@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { CONTACT_INFO, STRUCTURED_DATA_IDS } from "@/constants/contact";
+import { ServiceFAQ } from "@/components/PublicComponents/common/ServiceFAQ";
 
 const AboutHeroSection = dynamic(
   () => import("@/components/PublicComponents/AboutPageComp/AboutHeroSection"),
@@ -74,6 +75,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-cover.png",
+        type: "image/png",
         width: 1200,
         height: 630,
         alt: "About Growthik Media - Digital Marketing Agency Pune",
@@ -84,10 +86,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@growthikmedia",
     title: "About Growthik Media - Digital Marketing Agency in Pune",
     description:
       "Pune's AI-powered digital marketing agency. Meet the team behind ROI-driven SEO, Google Ads & high-performance web development.",
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     creator: "@growthikmedia",
   },
 };
@@ -133,47 +136,25 @@ const getOrganizationSchema = () => {
   };
 };
 
-// JSON-LD structured data for FAQ
-const getFAQSchema = () => {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Why choose Growthik Media in Pune?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Growthik Media is Pune's leading performance marketing agency that focuses on ROI-driven strategies, combining AI-powered SEO, precision paid media and high-conversion web engineering to deliver predictable growth.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How is Growthik different from other agencies?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Unlike traditional agencies that focus on simple marketing campaigns and vanity metrics, Growthik Media is a growth engineering company. We build predictable revenue systems using AI automation, data analytics and performance engineering to ensure sustainable business growth.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you offer SEO services for Pune businesses?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes, we specialize in high-performance SEO for local businesses. We don't just 'do SEO' - we build search strategies that capture high-intent traffic and turn it into leads for businesses in Baner, Wakad and beyond.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Where is Growthik Media located?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Growthik Media is based in Warje, Pune and serves clients across Hinjewadi, Baner, Wakad, PCMC, Kothrud and throughout Maharashtra and India.",
-        },
-      },
-    ],
-  };
-};
+// Shown on the page and used for the FAQ structured data.
+const ABOUT_FAQS = [
+  {
+    q: "Why choose Growthik Media in Pune?",
+    a: "Growthik Media is a Pune-based performance marketing agency that focuses on ROI-driven strategies, combining AI-powered SEO, precision paid media and high-conversion web engineering to deliver predictable growth.",
+  },
+  {
+    q: "How is Growthik different from other agencies?",
+    a: "Unlike traditional agencies that focus on simple marketing campaigns and vanity metrics, Growthik Media is a growth engineering company. We build predictable revenue systems using AI automation, data analytics and performance engineering to ensure sustainable business growth.",
+  },
+  {
+    q: "Do you offer SEO services for Pune businesses?",
+    a: "Yes, we specialize in high-performance SEO for local businesses. We don't just 'do SEO' - we build search strategies that capture high-intent traffic and turn it into leads for businesses in Baner, Wakad and beyond.",
+  },
+  {
+    q: "Where is Growthik Media located?",
+    a: "Growthik Media is based in Warje, Pune and serves clients across Hinjewadi, Baner, Wakad, PCMC, Kothrud and throughout Maharashtra and India.",
+  },
+];
 
 // JSON-LD structured data for AboutPage
 const getAboutPageSchema = () => {
@@ -225,7 +206,6 @@ export default function About() {
     "@graph": [
       getOrganizationSchema(),
       getAboutPageSchema(),
-      getFAQSchema(),
       getPersonSchema(),
     ],
   };
@@ -262,7 +242,14 @@ export default function About() {
       {/* 9. QUALIFICATION BLOCK */}
       <QualificationBlockSection />
 
-      {/* 10. FINAL CTA SECTION */}
+      {/* 10. QUESTIONS (also prints the FAQ structured data) */}
+      <ServiceFAQ
+        faqs={ABOUT_FAQS}
+        title="Questions About Growthik Media"
+        subtitle="Who we are, where we work and how we are different."
+      />
+
+      {/* 11. FINAL CTA SECTION */}
       <AboutFinalCTASection />
     </div>
   );

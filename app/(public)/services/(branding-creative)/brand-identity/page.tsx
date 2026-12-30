@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: canonical},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: title,
     description: description,
     url: canonical,

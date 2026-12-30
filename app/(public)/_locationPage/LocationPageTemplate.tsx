@@ -50,24 +50,6 @@ export default function LocationPageTemplate({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LocalBusiness",
-        "@id": `${CONTACT_INFO.website}/#localbusiness`,
-        name: CONTACT_INFO.companyName,
-        url: CONTACT_INFO.website,
-        telephone: CONTACT_INFO.phone.primary,
-        email: CONTACT_INFO.email.info,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: `${CONTACT_INFO.address.line1}, ${CONTACT_INFO.address.line2}, Warje`,
-          addressLocality: "Pune",
-          addressRegion: CONTACT_INFO.address.state,
-          postalCode: CONTACT_INFO.address.pincode,
-          addressCountry: "IN",
-        },
-        areaServed: [city, area],
-        priceRange: "₹₹",
-      },
-      {
         "@type": "Service",
         name: `${primaryService} in ${area}`,
         provider: { "@id": `${CONTACT_INFO.website}/#localbusiness` },

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Script from "next/script";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { CONTACT_INFO } from "@/constants/contact";
 
@@ -15,11 +14,33 @@ export type LegacyPage = {
   noIndex?: boolean;
 };
 
+/**
+ * Older URLs that cover the same topic as a full page. They stay available, but
+ * point search engines to the full page so the two do not compete.
+ */
+export const LEGACY_CANONICALS: Record<string, string> = {
+  "website-design-company-in-aundh": "/website-design-company-aundh/",
+  "website-design-company-in-baner": "/website-design-company-baner/",
+  "website-design-company-in-hadapsar": "/website-design-company-hadapsar/",
+  "website-design-company-in-kothrud": "/website-design-company-kothrud/",
+  "website-design-company-in-pcmc": "/website-design-company-pcmc/",
+  "website-design-company-in-viman-nagar": "/website-design-company-viman-nagar/",
+  "website-design-company-in-wakad": "/website-design-company-wakad/",
+  "seo-company-in-hinjewadi": "/seo-company-hinjewadi/",
+  "website-design-in-pcmc": "/website-design-company-pcmc/",
+  "web-design-in-viman-nagar": "/website-design-company-viman-nagar/",
+  "website-development-in-hadapsar": "/website-design-company-hadapsar/",
+  "google-ads-pune": "/services/ppc-google-ads/",
+  "meta-ads-agency-in-pune": "/services/meta-ads/",
+  "performance": "/services/performance-marketing/",
+  "performance-marketing-in-pune": "/services/performance-marketing/",
+};
+
 const service = (slug: string, h1: string, audience: string, sections: string[], links: LegacyPage["relatedLinks"]): LegacyPage => ({
   slug,
   title: `${h1} | Growthik Media`,
   description: `${h1} by Growthik Media. Practical strategy, campaigns, landing pages and tracking for ${audience}.`,
-  eyebrow: "Legacy Service Page",
+  eyebrow: "Growthik Media Services",
   h1,
   audience,
   sections,
@@ -206,14 +227,14 @@ export function LegacyPageContent({ page, pathPrefix = "" }: { page: LegacyPage;
 
   return (
     <>
-      <Script id={`legacy-page-${pathPrefix}-${page.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <main className="min-h-screen bg-(--background) text-(--text-primary) pt-24">
+      <script id={`legacy-page-${pathPrefix}-${page.slug}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <div className="min-h-screen bg-(--background) text-(--text-primary) pt-24">
         <section className="px-6 lg:px-12 py-20 bg-(--surface) border-b border-(--border)">
           <div className="max-w-5xl mx-auto">
             <p className="text-sm font-black uppercase tracking-wide text-(--color-primary) mb-4">{page.eyebrow}</p>
             <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-6">{page.h1}</h1>
             <p className="text-lg md:text-xl text-(--text-secondary) max-w-3xl leading-relaxed">
-              Built for {page.audience}. This page answers the original search intent directly and connects visitors to the most useful Growthik Media resources.
+              Built for {page.audience}. See how we work and where to go next.
             </p>
           </div>
         </section>
@@ -239,7 +260,7 @@ export function LegacyPageContent({ page, pathPrefix = "" }: { page: LegacyPage;
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

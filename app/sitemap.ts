@@ -64,12 +64,14 @@ const staticRoutes = [
   "/portfolio/digital-campaigns",
   "/portfolio/social-media-creatives",
   "/portfolio/website-projects",
+  "/privacy-policy",
   "/refund-policy",
   "/shipping-policy",
   "/success-stories",
   "/success-stories/awards",
   "/success-stories/media",
   "/success-stories/testimonials",
+  "/terms",
   ...serviceRoutes,
 ];
 

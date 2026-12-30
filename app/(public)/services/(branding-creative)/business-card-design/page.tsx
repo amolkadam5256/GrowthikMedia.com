@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/business-card-design/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Business Card Design Company Pune | Growthik Media",
     description: "Make a powerful first impression with the best business card design in Pune. Premium, professional visiting card designs that reflect your brand identity.",
     url: `${CONTACT_INFO.website}/services/business-card-design/`,

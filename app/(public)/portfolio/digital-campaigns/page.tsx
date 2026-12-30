@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
@@ -10,6 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/digital-campaigns/',
   },
+  ...pageSharing({
+    title: 'Holistic Digital Campaigns | Growthik Media',
+    description: 'Digital campaigns by Growthik Media in Pune that combine websites, social media and Meta Ads. See the work, the approach and the results.',
+    path: "/portfolio/digital-campaigns/",
+  }),
 };
 
 export default function DigitalCampaignsPage() {

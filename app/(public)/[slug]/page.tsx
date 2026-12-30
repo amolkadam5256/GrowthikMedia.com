@@ -1,9 +1,10 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CONTACT_INFO } from "@/constants/contact";
+import { pageSharing } from "@/lib/seo/metadata";
 import { locationMapping } from "@/constants/locationData";
 import LocationPageTemplate from "@/app/(public)/_locationPage/LocationPageTemplate";
-import { LegacyPageContent, legacyRootPages } from "@/lib/seo/legacyPages";
+import { LEGACY_CANONICALS, LegacyPageContent, legacyRootPages } from "@/lib/seo/legacyPages";
 
 const RESERVED_ROOT_SLUGS = new Set([
   "about",
@@ -49,28 +50,31 @@ export async function generateMetadata({
       title: legacyPage.title,
       description: legacyPage.description,
       alternates: {
-        canonical: `${CONTACT_INFO.website}/${slug}/`,
+        canonical: `${CONTACT_INFO.website}${LEGACY_CANONICALS[slug] ?? `/${slug}/`}`,
       },
+      ...pageSharing({ title: legacyPage.title, description: legacyPage.description, path: LEGACY_CANONICALS[slug] ?? `/${slug}/` }),
       robots: legacyPage.noIndex ? { index: false, follow: true } : { index: true, follow: true },
     };
   }
+
+  // The full Pune page lives under /services/.
+  const canonicalPath = slug === "website-design-company-pune" ? `/services/${slug}/` : `/${slug}/`;
 
   return {
     title: data.title,
     description: data.description,
     keywords: data.keywords,
     alternates: {
-      canonical: `${CONTACT_INFO.website}/${slug}/`,
+      canonical: `${CONTACT_INFO.website}${canonicalPath}`,
     },
-    openGraph: {
-    images: ["/og-cover.png"],
+    openGraph: { locale: "en_IN",
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
       title: data.ogTitle,
       description: data.ogDescription,
-      url: `${CONTACT_INFO.website}/${slug}/`,
+      url: `${CONTACT_INFO.website}${canonicalPath}`,
       siteName: "Growthik Media",
       type: "website",
     },
-    robots: { index: true, follow: true },
   };
 }
 

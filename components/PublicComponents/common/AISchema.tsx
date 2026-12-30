@@ -8,11 +8,11 @@ import React from "react";
 export default function AISchema({
   question,
   answer,
-  summary,
   pageName,
 }: {
   question: string;
   answer: string;
+  /** Kept for existing callers. Text hidden from visitors is not printed. */
   summary?: string;
   pageName?: string;
 }) {
@@ -35,11 +35,6 @@ export default function AISchema({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      {summary && (
-        <div className="hidden" aria-hidden="true" data-ai-summary="true">
-          {summary}
-        </div>
-      )}
     </>
   );
 }

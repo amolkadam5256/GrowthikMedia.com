@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
@@ -31,6 +32,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/website-development/full-stack/",
   },
+  ...pageSharing({
+    title: "Full Stack Web Development in Pune | Growthik Media",
+    description: "Looking for a professional Full-Stack Solutions company in Pune? We provide custom, SEO-optimized, Full-Stack Solutions services for businesses. Call Now!",
+    path: "/services/website-development/full-stack/",
+  }),
 };
 
 export default function ServicePage() {

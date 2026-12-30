@@ -1,16 +1,18 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 
 export const metadata: Metadata = {
   title: `Privacy Policy | ${CONTACT_INFO.companyName}`,
-  description: `Privacy Policy for ${CONTACT_INFO.companyName}. Learn how we handle your data and protect your privacy.`,
+  description: `Read how ${CONTACT_INFO.companyName} collects, uses and protects your personal data, which cookies we use and how to contact us about your privacy.`,
   alternates: {
     canonical: "https://www.growthikmedia.com/privacy-policy/",
   },
-  robots: {
-    index: false,
-    follow: true,
-  },
+  ...pageSharing({
+    title: `Privacy Policy | ${CONTACT_INFO.companyName}`,
+    description: `Read how ${CONTACT_INFO.companyName} collects, uses and protects your personal data, which cookies we use and how to contact us about your privacy.`,
+    path: "/privacy-policy/",
+  }),
 };
 
 export default function PrivacyPolicy() {

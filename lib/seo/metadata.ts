@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BUSINESS_GEO, CONTACT_INFO } from "@/constants/contact";
+import { CONTACT_INFO } from "@/constants/contact";
 
 /**
  * Site-wide GEO (generative engine optimisation) tags.
@@ -7,24 +7,6 @@ import { BUSINESS_GEO, CONTACT_INFO } from "@/constants/contact";
  * not part of any published standard, so visible content and JSON-LD stay the
  * primary source. Keep every value consistent with constants/contact.ts.
  */
-const GEO_META = {
-  "geo.region": "IN-MH",
-  "geo.placename": "Pune, Maharashtra, India",
-  "geo.position": `${BUSINESS_GEO.latitude};${BUSINESS_GEO.longitude}`,
-  ICBM: `${BUSINESS_GEO.latitude}, ${BUSINESS_GEO.longitude}`,
-  "ai-entity":
-    "Growthik Media; Digital Marketing Agency; SEO; Local SEO; Google Ads; Meta Ads; Web Development; Branding; Pune; India",
-  "ai-summary":
-    "Growthik Media is a Pune-based digital marketing and web development agency offering SEO, Google Ads, Meta Ads, branding and website development.",
-  "ai-category": "Digital Marketing Agency, SEO Services, Web Development, Branding",
-  "ai-industry": "Food & Gifting, Ethnic Fashion, Healthcare & Wellness, Real Estate, Education, Ecommerce",
-  "ai-brand": "Growthik Media",
-  "ai-purpose": "Helping businesses in Pune and across India get enquiries through search, ads and better websites.",
-  "ai-keyphrase": "digital marketing agency in Pune, SEO company in Pune, Google Ads agency Pune, website development Pune",
-  "ai-context": "Digital Marketing, SEO, AEO, GEO, Paid Media, Web Development, Pune, India",
-  copyright: `© ${CONTACT_INFO.companyName}`,
-} as const;
-
 export const SITE_CONFIG = {
   name: CONTACT_INFO.companyName,
   baseUrl: CONTACT_INFO.website,
@@ -46,6 +28,37 @@ export const SITE_CONFIG = {
 export function buildCanonicalUrl(path = "/"): string {
   const normalizedPath = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
   return `${SITE_CONFIG.baseUrl}${normalizedPath}`;
+}
+
+/** Open Graph and X tags for one page, so a shared link shows that page and not the homepage. */
+export function pageSharing({ title, description, path, image = SITE_CONFIG.image }: {
+  title: string;
+  description: string;
+  path: string;
+  image?: string;
+}): Pick<Metadata, "openGraph" | "twitter"> {
+  const imageUrl = new URL(image, SITE_CONFIG.baseUrl).toString();
+  return {
+    openGraph: {
+      title,
+      description,
+      url: buildCanonicalUrl(path),
+      siteName: SITE_CONFIG.name,
+      locale: SITE_CONFIG.locale,
+      type: "website",
+      images: [
+        image === SITE_CONFIG.image
+          ? { url: imageUrl, type: "image/png", width: 1200, height: 630, alt: title }
+          : { url: imageUrl, alt: title },
+      ],
+    },
+    twitter: {
+      // Title, description and image are filled from each page's Open Graph tags.
+      card: "summary_large_image",
+      site: "@growthikmedia",
+      creator: "@growthikmedia",
+    },
+  };
 }
 
 export function buildMetadata({
@@ -90,6 +103,7 @@ export function buildMetadata({
       images: [
         {
           url: imageUrl,
+          ...(image === SITE_CONFIG.image && { type: "image/png" }),
           width: 1200,
           height: 630,
           alt: SITE_CONFIG.name,
@@ -99,10 +113,9 @@ export function buildMetadata({
       type,
     },
     twitter: {
+      // Title, description and image are filled from each page's Open Graph tags.
       card: "summary_large_image",
-      title: pageTitle,
-      description,
-      images: [imageUrl],
+      site: "@growthikmedia",
       creator: "@growthikmedia",
     },
     robots: {
@@ -121,10 +134,6 @@ export function buildMetadata({
       yandex: "e4be77a6ce273fd5",
     },
     other: {
-      "google-site-verification": "ybGEytV5_yuay3YAScOKEMjM1ZsreR4YgA1ex4oqEMs",
-      ...GEO_META,
-      "ai-agent-discovery": "/llms.txt",
-      "llms-txt": "https://www.growthikmedia.com/llms.txt",
     },
     icons: {
       icon: [

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/whatsapp-marketing/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "WhatsApp Marketing Services Pune | Growthik Media",
     description: "Boost sales with top WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.",
     url: `${CONTACT_INFO.website}/services/whatsapp-marketing/`,

@@ -16,7 +16,7 @@ const features = ["Custom Theme Design", "Plugin Development", "WooCommerce Stor
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function WordpressDevelopmentPage() {
   const service = "WordPress Development";

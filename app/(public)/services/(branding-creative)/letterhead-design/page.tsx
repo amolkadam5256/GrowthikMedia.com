@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/letterhead-design/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Professional Letterhead Design Pune | Growthik Media",
     description: "Establish corporate authority with professional letterhead design in Pune. Custom corporate stationery and digital letterhead templates for your brand.",
     url: `${CONTACT_INFO.website}/services/letterhead-design/`,

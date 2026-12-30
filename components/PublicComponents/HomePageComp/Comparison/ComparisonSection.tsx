@@ -47,6 +47,7 @@ const ComparisonSection = () => {
           data-aos="zoom-in"
         >
           <table className="w-full text-left border-collapse">
+            <caption className="sr-only">How Growthik Media compares with other agencies</caption>
             <thead>
               <tr className="bg-(--surface-secondary) border-b-2 border-(--border)">
                 <th className="p-6 text-xs font-black uppercase tracking-[0.2em] text-(--text-secondary) border-r border-(--border)/50">

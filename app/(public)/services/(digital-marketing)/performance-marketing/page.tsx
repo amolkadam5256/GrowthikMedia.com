@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/performance-marketing/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Performance Marketing Agency in Pune | Growthik Media",
     description: "Data-driven performance marketing for Pune businesses. Result-oriented campaigns for ROAS, CPA and revenue growth.",
     url: `${CONTACT_INFO.website}/services/performance-marketing/`,

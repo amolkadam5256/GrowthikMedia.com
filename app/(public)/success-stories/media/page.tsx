@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, siteName: 'Growthik Media', images: ['/og-cover.png'], type: 'website' },
+  openGraph: { locale: "en_IN", title, description, url, siteName: 'Growthik Media', images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }], type: 'website' },
 };
 
 const facts = [

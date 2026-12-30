@@ -1,16 +1,18 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 
 export const metadata: Metadata = {
   title: `Terms of Service | ${CONTACT_INFO.companyName}`,
-  description: `Terms and conditions for using ${CONTACT_INFO.companyName} services and website.`,
+  description: `Read the terms of service for ${CONTACT_INFO.companyName}: use of this website, our digital marketing and web development services, and your responsibilities.`,
   alternates: {
     canonical: "https://www.growthikmedia.com/terms/",
   },
-  robots: {
-    index: false,
-    follow: true,
-  },
+  ...pageSharing({
+    title: `Terms of Service | ${CONTACT_INFO.companyName}`,
+    description: `Read the terms of service for ${CONTACT_INFO.companyName}: use of this website, our digital marketing and web development services, and your responsibilities.`,
+    path: "/terms/",
+  }),
 };
 
 export default function TermsOfService() {
@@ -21,7 +23,7 @@ export default function TermsOfService() {
           Terms of Service
         </h1>
         <p className="text-(--text-secondary) mb-6">
-          Last updated: {new Date().toLocaleDateString()}
+          Last updated: 19 October 2026
         </p>
 
         <section className="mb-12">
@@ -31,7 +33,7 @@ export default function TermsOfService() {
           <p className="text-(--text-secondary)">
             By accessing our website at {CONTACT_INFO.website}, you agree to be
             bound by these terms of service, all applicable laws and
-            regulationsand agree that you are responsible for compliance with
+            regulations, and agree that you are responsible for compliance with
             any applicable local laws.
           </p>
         </section>

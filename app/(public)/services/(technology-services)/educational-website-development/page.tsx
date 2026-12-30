@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/educational-website-development/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Educational Website Development in Pune | Growthik Media",
     description: "LMS and educational website development in Pune. E-learning platforms for schools, colleges and coaching institutes.",
     url: `${CONTACT_INFO.website}/services/educational-website-development/`,

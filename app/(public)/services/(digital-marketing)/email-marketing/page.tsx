@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/email-marketing/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Email Marketing Agency in Pune | Growthik Media",
     description: "High-ROI email marketing campaigns for Pune businesses. Newsletters, drip sequences, automation and list management.",
     url: `${CONTACT_INFO.website}/services/email-marketing/`,

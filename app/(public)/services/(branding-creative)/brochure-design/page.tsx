@@ -7,14 +7,14 @@ import ServiceDetails from "@/components/PublicComponents/common/ServiceDetails"
 
 const slug = "brochure-design";
 const title = "Brochure Design Company in Pune | Growthik Media";
-const description = "Professional brochure design in Pune. Company profiles, product brochures, flyers and all print collateral.";
+const description = "Professional brochure design in Pune. Company profiles, product brochures, flyers and print collateral, designed by Growthik Media.";
 const h1 = "Brochure Design Company in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function BrochureDesignPage() {
   const service = "Brochure Design";

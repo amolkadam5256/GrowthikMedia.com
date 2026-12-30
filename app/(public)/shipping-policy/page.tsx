@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 
@@ -7,10 +8,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/shipping-policy/",
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  ...pageSharing({
+    title: `Shipping & Delivery Policy | Growthik Media`,
+    description: `Shipping and Delivery Policy for Growthik Media. We provide digital marketing services with instant or same-day service activation.`,
+    path: "/shipping-policy/",
+  }),
 };
 
 export default function ShippingPolicy() {
@@ -21,7 +23,7 @@ export default function ShippingPolicy() {
           Shipping and Delivery Policy
         </h1>
         <p className="text-(--text-secondary) mb-6">
-          Last updated: {new Date().toLocaleDateString()}
+          Last updated: 19 October 2026
         </p>
 
         <section className="mb-12">

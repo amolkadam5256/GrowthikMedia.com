@@ -224,10 +224,10 @@ export default function Footer() {
 
             {/* Quick Links - Spans 2 columns */}
             <div className="lg:col-span-2">
-              <h4 className="text-lg font-bold mb-6 relative inline-block">
+              <h3 className="text-lg font-bold mb-6 relative inline-block">
                 Quick Links
                 <span className="absolute -bottom-2 left-0 w-12 h-1 bg-[#D90B1C] rounded-full"></span>
-              </h4>
+              </h3>
               <ul className="space-y-3">
                 {quickLinks.map((link) => (
                   <li key={link.href}>
@@ -242,10 +242,10 @@ export default function Footer() {
                   </li>
                 ))}
               </ul>
-              <h4 className="text-lg font-bold mt-8 mb-4 relative inline-block">
+              <h3 className="text-lg font-bold mt-8 mb-4 relative inline-block">
                 Resources
                 <span className="absolute -bottom-2 left-0 w-12 h-1 bg-[#D90B1C] rounded-full"></span>
-              </h4>
+              </h3>
               <ul className="space-y-3">
                 {resourceLinks.map((link) => (
                   <li key={link.href}>
@@ -264,10 +264,10 @@ export default function Footer() {
 
             {/* Top Services - Spans 3 columns */}
             <div className="lg:col-span-3">
-              <h4 className="text-lg font-bold mb-6 relative inline-block">
+              <h3 className="text-lg font-bold mb-6 relative inline-block">
                 Our Services
                 <span className="absolute -bottom-2 left-0 w-12 h-1 bg-[#D90B1C] rounded-full"></span>
-              </h4>
+              </h3>
               <ul className="space-y-3">
                 {topServices.map((service) => (
                   <li key={service.href}>
@@ -286,10 +286,10 @@ export default function Footer() {
 
             {/* Business Hours & CTA - Spans 3 columns */}
             <div className="lg:col-span-3">
-              <h4 className="text-lg font-bold mb-6 relative inline-block">
+              <h3 className="text-lg font-bold mb-6 relative inline-block">
                 Business Hours
                 <span className="absolute -bottom-2 left-0 w-12 h-1 bg-[#D90B1C] rounded-full"></span>
-              </h4>
+              </h3>
               <div
                 className={`space-y-3 text-sm mb-6 ${isDark ? "text-gray-400" : "text-gray-600"
                   }`}

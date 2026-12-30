@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 
@@ -7,10 +8,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/refund-policy/",
   },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  ...pageSharing({
+    title: `Refund & Cancellation Policy | Growthik Media`,
+    description: `Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.`,
+    path: "/refund-policy/",
+  }),
 };
 
 export default function RefundPolicy() {
@@ -98,7 +100,7 @@ export default function RefundPolicy() {
               Refund and Cancellation Policy
             </h1>
             <p className="text-(--text-secondary)">
-              Last updated: {new Date().toLocaleDateString()}
+              Last updated: 23 December 2026
             </p>
           </header>
 

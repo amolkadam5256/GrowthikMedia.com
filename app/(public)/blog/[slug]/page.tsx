@@ -73,9 +73,9 @@ export async function generateMetadata({
     return {
       title: category.metaTitle,
       description: category.metaDescription,
-      authors: [{ name: "Amol Kadam" }, { name: "Growthik Media" }],
+      authors: [{ name: "Amol Kadam" }],
       alternates: { canonical: pageUrl },
-      openGraph: {
+      openGraph: { locale: "en_IN",
         title: category.metaTitle,
         description: category.metaDescription,
         url: pageUrl,
@@ -84,6 +84,7 @@ export async function generateMetadata({
         images: [
           {
             url: "/og-cover.png",
+            type: "image/png",
             width: 1200,
             height: 630,
             alt: category.h1,
@@ -92,9 +93,11 @@ export async function generateMetadata({
       },
       twitter: {
         card: "summary_large_image",
+        site: "@growthikmedia",
+        creator: "@growthikmedia",
         title: category.metaTitle,
         description: category.metaDescription,
-        images: ["/og-cover.png"],
+        images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
       },
     };
   }
@@ -105,7 +108,8 @@ export async function generateMetadata({
     return { title: "Article Not Found | Growthik Media" };
   }
 
-  const pageUrl = `${CONTACT_INFO.website}/blog/${slug}/`;
+  // An older URL can show the same post, so always point to the post's own slug.
+  const pageUrl = `${CONTACT_INFO.website}/blog/${post.slug}/`;
   const imageUrl = toAbsoluteUrl(post.featuredImage);
   const seoKeywords = post.seoKeywords ?? post.tags.map((t) => t.name);
 
@@ -117,7 +121,7 @@ export async function generateMetadata({
     alternates: {
       canonical: pageUrl,
     },
-    openGraph: {
+    openGraph: { locale: "en_IN",
       title: post.metaTitle,
       description: post.metaDescription,
       url: pageUrl,
@@ -137,9 +141,10 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: "@growthikmedia",
       title: post.metaTitle,
       description: post.metaDescription,
-      images: [imageUrl],
+      images: [{ url: imageUrl, alt: post.title }],
       creator: "@growthikmedia",
     },
   };
@@ -194,7 +199,8 @@ export default async function BlogDetailPage({
 
   const related = getRelatedPosts(post, 3);
   const serviceCategory = getBlogCategoryPage(post.category.slug);
-  const pageUrl = `${CONTACT_INFO.website}/blog/${slug}/`;
+  // An older URL can show the same post, so always point to the post's own slug.
+  const pageUrl = `${CONTACT_INFO.website}/blog/${post.slug}/`;
   const imageUrl = toAbsoluteUrl(post.featuredImage);
   const logoUrl = `${CONTACT_INFO.website}/brand/growthik-media-transparent-logo.png`;
   const seoKeywords = post.seoKeywords ?? post.tags.map((t) => t.name);
@@ -214,7 +220,6 @@ export default async function BlogDetailPage({
     dateModified: post.updatedDate || post.publishDate,
     url: pageUrl,
     keywords: seoKeywords.join(", "),
-    wordCount: post.readingTime * 200,
     about: seoKeywords.slice(0, 6).map((keyword) => ({
       "@type": "Thing",
       name: keyword,
@@ -359,10 +364,10 @@ export default async function BlogDetailPage({
                 </div>
                 <span className="inline-flex items-center gap-1.5">
                   <Calendar className="h-4 w-4" aria-hidden="true" />
-                  {formatDate(post.publishDate)}
+                  <time dateTime={post.publishDate}>{formatDate(post.publishDate)}</time>
                 </span>
                 {post.updatedDate && post.updatedDate !== post.publishDate && (
-                  <span>Updated {formatDate(post.updatedDate)}</span>
+                  <span>Updated <time dateTime={post.updatedDate}>{formatDate(post.updatedDate)}</time></span>
                 )}
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="h-4 w-4" aria-hidden="true" />

@@ -62,6 +62,28 @@ const nextConfig: NextConfig = {
       { source: "/services/seo-company-hinjewadi", destination: "/seo-company-hinjewadi/", permanent: true },
       { source: "/services/seo-company-hinjewadi/", destination: "/seo-company-hinjewadi/", permanent: true },
       
+      // Old URLs that Google still knew and that returned 404
+      { source: "/blog/raja-shivaji-movie-bookings-pune-marketing-trend", destination: "/blog/raja-shivaji-marathi-movie-bookings-pune-marketing-trend/", permanent: true },
+      { source: "/blog/raja-shivaji-movie-bookings-pune-marketing-trend/", destination: "/blog/raja-shivaji-marathi-movie-bookings-pune-marketing-trend/", permanent: true },
+      { source: "/blog/real-estate-seo-pune-guide", destination: "/blog/seo-for-real-estate-pune-guide/", permanent: true },
+      { source: "/blog/real-estate-seo-pune-guide/", destination: "/blog/seo-for-real-estate-pune-guide/", permanent: true },
+      { source: "/blog/seo-audit-checklist", destination: "/blog/technical-seo-audit-checklist/", permanent: true },
+      { source: "/blog/seo-audit-checklist/", destination: "/blog/technical-seo-audit-checklist/", permanent: true },
+      { source: "/services/website-design-company-in-baner", destination: "/website-design-company-baner/", permanent: true },
+      { source: "/services/website-design-company-in-baner/", destination: "/website-design-company-baner/", permanent: true },
+      { source: "/services/website-design-company-in-pcmc", destination: "/website-design-company-pcmc/", permanent: true },
+      { source: "/services/website-design-company-in-pcmc/", destination: "/website-design-company-pcmc/", permanent: true },
+      { source: "/website-design-company-in-viman-nagar", destination: "/website-design-company-viman-nagar/", permanent: true },
+      { source: "/website-design-company-in-viman-nagar/", destination: "/website-design-company-viman-nagar/", permanent: true },
+      { source: "/google-reviews", destination: "/success-stories/testimonials/", permanent: true },
+      { source: "/google-reviews/", destination: "/success-stories/testimonials/", permanent: true },
+      { source: "/portfolio/mind-spa-global-paid-advertising-lead-generation", destination: "/portfolio/ads-performance/", permanent: true },
+      { source: "/portfolio/mind-spa-global-paid-advertising-lead-generation/", destination: "/portfolio/ads-performance/", permanent: true },
+      { source: "/portfolio/skincare-serum-facewash-ecommerce-campaign", destination: "/portfolio/digital-campaigns/", permanent: true },
+      { source: "/portfolio/skincare-serum-facewash-ecommerce-campaign/", destination: "/portfolio/digital-campaigns/", permanent: true },
+      { source: "/portfolio/demo-project", destination: "/portfolio/", permanent: true },
+      { source: "/portfolio/demo-project/", destination: "/portfolio/", permanent: true },
+
       // Legacy Specifics & Misc
       { source: "/quote", destination: "/contact/", permanent: true },
       { source: "/sitemap-pages.xml", destination: "/sitemap.xml", permanent: true },

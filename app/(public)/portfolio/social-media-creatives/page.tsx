@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
@@ -10,6 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/social-media-creatives/',
   },
+  ...pageSharing({
+    title: 'Social Media Creatives & Ads | Growthik Media',
+    description: 'See social media creatives, reels and Meta Ads campaigns by Growthik Media for Pune businesses, with the case study behind each project.',
+    path: "/portfolio/social-media-creatives/",
+  }),
 };
 
 export default function SocialMediaPage() {

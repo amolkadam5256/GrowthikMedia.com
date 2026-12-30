@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from "next";
 import { CONTACT_INFO } from "@/constants/contact";
 import AuditRequestForm from "@/components/PublicComponents/common/AuditRequestForm";
@@ -26,6 +27,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${CONTACT_INFO.website}/audit/`,
   },
+  ...pageSharing({
+    title: `Free SEO & Growth Audit Pune | ${CONTACT_INFO.companyName}`,
+    description: `Get a professional digital marketing and SEO audit for your Pune-based business. Data-driven strategy to scale your brand and maximize ROI.`,
+    path: "/audit/",
+  }),
 };
 
 export default function GrowthAudit() {

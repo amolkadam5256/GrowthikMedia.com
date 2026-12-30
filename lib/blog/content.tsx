@@ -81,6 +81,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="overflow-x-auto my-8">
         <table className="w-full text-left border-collapse">
+          <caption className="sr-only">SEO, AEO and GEO compared</caption>
           <thead>
             <tr className="border-b border-(--border)">
               <th className="py-3 px-4 font-semibold">Acronym</th>
@@ -424,6 +425,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <h2>Cockroach Janta Party timeline</h2>
       <div className="overflow-x-auto my-6">
         <table>
+          <caption className="sr-only">Timeline of the campaign and why it matters for marketers</caption>
           <thead>
             <tr>
               <th>Date (2026)</th>
@@ -499,6 +501,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       </p>
       <div className="overflow-x-auto my-6">
         <table>
+          <caption className="sr-only">Stages of the campaign and the marketing lesson from each</caption>
           <thead>
             <tr>
               <th>Stage</th>
@@ -583,6 +586,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <h2>How businesses can apply these lessons</h2>
       <div className="overflow-x-auto my-6">
         <table>
+          <caption className="sr-only">Campaign mechanisms and how a business can use them</caption>
           <thead>
             <tr>
               <th>CJP mechanism</th>
@@ -777,9 +781,9 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       </div>
 
       <div className="bg-(--color-primary)/5 p-6 rounded-2xl border border-(--color-primary)/20 my-8">
-        <h4 className="font-black text-(--color-primary) uppercase mb-2 flex items-center gap-2">
+        <h3 className="font-black text-(--color-primary) uppercase mb-2 flex items-center gap-2">
           <HelpCircle className="w-5 h-5" /> Pro Insight:
-        </h4>
+        </h3>
         <p className="mb-0 italic">
           For a deep dive into how Google processes data at scale, check out this
           <a href="https://www.linkedin.com/feed/update/urn:li:activity:7440457319219359744" target="_blank" rel="noopener noreferrer" className="ml-1 text-(--color-primary) font-bold hover:underline inline-flex items-center gap-1">
@@ -816,15 +820,15 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <h2>Frequently Asked Questions</h2>
       <div className="faq-section mt-8">
         <div className="faq-item mb-4 p-4 bg-(--surface) rounded-xl border border-(--border)">
-          <h4 className="font-bold">What is search engine submission?</h4>
+          <h3 className="font-bold">What is search engine submission?</h3>
           <p className="text-(--text-secondary) text-sm mb-0">Process of registering a website with search engines so they can crawl and index its pages. See our <Link href="/blog/search-engine-submission-guide-pune">Full Submission Guide</Link>.</p>
         </div>
         <div className="faq-item mb-4 p-4 bg-(--surface) rounded-xl border border-(--border)">
-          <h4 className="font-bold">How long does SEO take?</h4>
+          <h3 className="font-bold">How long does SEO take?</h3>
           <p className="text-(--text-secondary) text-sm mb-0">Typically 3 to 6 months for measurable improvements. It is a long-term compound growth strategy.</p>
         </div>
         <div className="faq-item mb-4 p-4 bg-(--surface) rounded-xl border border-(--border)">
-          <h4 className="font-bold">Is SEO better than Paid Ads?</h4>
+          <h3 className="font-bold">Is SEO better than Paid Ads?</h3>
           <p className="text-(--text-secondary) text-sm mb-0">Both have roles! Ads for speed/validation; SEO for long-term ROI. Read our <Link href="/blog/google-ads-vs-meta-ads">Ads Comparison</Link>.</p>
         </div>
       </div>
@@ -965,19 +969,19 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <h2>Frequently Asked Questions</h2>
       <div className="faq-section mt-8">
         <div className="faq-item mb-4">
-          <h4 className="font-bold">What is search engine submission?</h4>
+          <h3 className="font-bold">What is search engine submission?</h3>
           <p className="text-(--text-secondary)">Search engine submission is the process of registering a website with search engines so they can crawl and index its pages.</p>
         </div>
         <div className="faq-item mb-4">
-          <h4 className="font-bold">Why is SEO important for businesses?</h4>
+          <h3 className="font-bold">Why is SEO important for businesses?</h3>
           <p className="text-(--text-secondary)">SEO improves website visibility, attracts organic traffic and helps businesses reach potential customers online.</p>
         </div>
         <div className="faq-item mb-4">
-          <h4 className="font-bold">How long does SEO take to show results?</h4>
+          <h3 className="font-bold">How long does SEO take to show results?</h3>
           <p className="text-(--text-secondary)">SEO typically takes 3 to 6 months to produce noticeable ranking improvements depending on competition and strategy.</p>
         </div>
         <div className="faq-item mb-4">
-          <h4 className="font-bold">Why are backlinks important?</h4>
+          <h3 className="font-bold">Why are backlinks important?</h3>
           <p className="text-(--text-secondary)">Backlinks signal trust and authority to search engines, helping websites achieve higher rankings.</p>
         </div>
       </div>
@@ -1600,9 +1604,9 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       </ol>
 
       <div className="bg-(--surface) p-6 rounded-2xl border border-(--border) my-8">
-        <h4 className="font-black uppercase mb-3 flex items-center gap-2">
+        <h3 className="font-black uppercase mb-3 flex items-center gap-2">
           <HelpCircle className="w-5 h-5 text-(--color-primary)" /> Hidden Marketing Point
-        </h4>
+        </h3>
         <p className="mb-0 italic text-(--text-secondary)">
           For influencer marketing, do not chase only celebrity pages. Pune-based micro-influencers, Marathi culture pages, local theatre creators, food bloggers and community pages often create more relevant engagement for local campaigns.
         </p>
@@ -1688,9 +1692,9 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       </ol>
 
       <div className="bg-(--surface) p-6 rounded-2xl border border-(--border) my-8">
-        <h4 className="font-black uppercase mb-3 flex items-center gap-2">
+        <h3 className="font-black uppercase mb-3 flex items-center gap-2">
           <HelpCircle className="w-5 h-5 text-(--color-primary)" /> Growthik Insight
-        </h4>
+        </h3>
         <p className="mb-0 italic text-(--text-secondary)">
           Don&apos;t just target buyers. Target <strong>Channel Partners</strong>. Create content that helps brokers sell your project (downloadable kits, RERA details, commission transparency). This builds a secondary organic traffic stream that converts into high-volume site visits.
         </p>
@@ -1728,10 +1732,10 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
 
       <div className="p-8 bg-(--surface) border-2 border-(--color-primary)/10 rounded-3xl my-12 relative overflow-hidden shadow-sm">
         <div className="absolute top-0 right-0 w-32 h-32 bg-(--color-primary)/5 rounded-full blur-3xl" />
-        <h3 className="flex items-center gap-3 font-black mb-4 text-(--text-primary)">
+        <h2 className="flex items-center gap-3 font-black mb-4 text-(--text-primary)">
           <Trophy className="w-8 h-8 text-yellow-500" />
           The Match at a Glance: GT Edges Out RCB
-        </h3>
+        </h2>
         <p className="text-sm leading-relaxed mb-4 text-(--text-secondary)">
           It was a night of high drama. <strong>Virat Kohli</strong>, despite being dropped on the very first ball, went on to anchor the innings with a gritty 81. However, the momentum shifted when <strong>Jason Holder</strong> delivered a masterclass in death bowling, followed by a spectacular catch that silenced the Chinnaswamy.
         </p>
@@ -1810,19 +1814,19 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <div className="bg-(--surface-secondary) p-6 rounded-2xl border border-(--border) hover:border-(--color-primary)/30 transition-colors shadow-sm">
-            <h4 className="font-bold mb-2 text-(--text-primary)">Target High-Intent Areas</h4>
+            <h3 className="font-bold mb-2 text-(--text-primary)">Target High-Intent Areas</h3>
             <p className="text-xs text-(--text-secondary) opacity-80 leading-relaxed">Use keywords like "Digital marketing for startups in Baner" or "SEO agency in Hinjewadi Phase 3."</p>
           </div>
           <div className="bg-(--surface-secondary) p-6 rounded-2xl border border-(--border) hover:border-(--color-primary)/30 transition-colors shadow-sm">
-            <h4 className="font-bold mb-2 text-(--text-primary)">Leverage Trends</h4>
+            <h3 className="font-bold mb-2 text-(--text-primary)">Leverage Trends</h3>
             <p className="text-xs text-(--text-secondary) opacity-80 leading-relaxed">Create "Moment Marketing" posts on Google Business Profile during major events like IPL.</p>
           </div>
           <div className="bg-(--surface-secondary) p-6 rounded-2xl border border-(--border) hover:border-(--color-primary)/30 transition-colors shadow-sm">
-            <h4 className="font-bold mb-2 text-(--text-primary)">Schema Markup</h4>
+            <h3 className="font-bold mb-2 text-(--text-primary)">Schema Markup</h3>
             <p className="text-xs text-(--text-secondary) opacity-80 leading-relaxed">Use LocalBusiness schema so Google knows you are the top-rated agency in Pune.</p>
           </div>
           <div className="bg-(--surface-secondary) p-6 rounded-2xl border border-(--border) hover:border-(--color-primary)/30 transition-colors shadow-sm">
-            <h4 className="font-bold mb-2 text-(--text-primary)">Backlink Strategy</h4>
+            <h3 className="font-bold mb-2 text-(--text-primary)">Backlink Strategy</h3>
             <p className="text-xs text-(--text-secondary) opacity-80 leading-relaxed">Get mentions from Pune-based news portals and directories during trending movie/match releases.</p>
           </div>
         </div>
@@ -1963,10 +1967,10 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
 
       {/* Table of Contents Section */}
       <div className="my-10 p-8 bg-(--surface) border border-(--border) rounded-3xl shadow-sm">
-        <h3 className="text-xl font-black mb-6 flex items-center gap-2">
+        <h2 className="text-xl font-black mb-6 flex items-center gap-2">
           <Settings className="w-5 h-5 text-(--color-primary)" />
           Guide Table of Contents
-        </h3>
+        </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-3 text-sm">
           {[
             "1. What is Marketing?",
@@ -2055,12 +2059,12 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <p>There is a famous example that explains the difference perfectly:</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
         <div className="p-6 border border-(--border) rounded-2xl bg-(--surface-secondary)">
-          <h4 className="font-black mb-4">Sales Trick</h4>
+          <h3 className="font-black mb-4">Sales Trick</h3>
           <p>"Selling a comb to a bald person."</p>
           <p className="text-sm text-(--text-secondary)">This is a trick, not a relationship.</p>
         </div>
         <div className="p-6 border border-(--color-primary)/30 rounded-2xl bg-(--color-primary)/5">
-          <h4 className="font-black mb-4">Real Marketing</h4>
+          <h3 className="font-black mb-4">Real Marketing</h3>
           <p>Understand the real problem: Hair loss, Confidence issues, Styling needs.</p>
           <p className="text-sm font-bold">Solution: Provide a hair transplant, wig, or hair treatment.</p>
         </div>
@@ -2074,21 +2078,21 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
         <li className="flex items-start gap-4">
           <div className="w-10 h-10 rounded-full bg-(--color-primary)/10 text-(--color-primary) flex items-center justify-center shrink-0 mt-1">1</div>
           <div>
-            <h4 className="font-bold mb-1">Generates Revenue</h4>
+            <h3 className="font-bold mb-1">Generates Revenue</h3>
             <p className="text-sm mb-0">Without marketing, customers won't come, sales won't happen, and the business won't grow.</p>
           </div>
         </li>
         <li className="flex items-start gap-4">
           <div className="w-10 h-10 rounded-full bg-(--color-primary)/10 text-(--color-primary) flex items-center justify-center shrink-0 mt-1">2</div>
           <div>
-            <h4 className="font-bold mb-1">Builds Brands</h4>
+            <h3 className="font-bold mb-1">Builds Brands</h3>
             <p className="text-sm mb-0">People trust Apple, Nike, or Zomato because of strong marketing and branding.</p>
           </div>
         </li>
         <li className="flex items-start gap-4">
           <div className="w-10 h-10 rounded-full bg-(--color-primary)/10 text-(--color-primary) flex items-center justify-center shrink-0 mt-1">3</div>
           <div>
-            <h4 className="font-bold mb-1">Creates Customer Loyalty</h4>
+            <h3 className="font-bold mb-1">Creates Customer Loyalty</h3>
             <p className="text-sm mb-0">Good experience + Trust + Helpful content = Customers keep coming back.</p>
           </div>
         </li>
@@ -2100,15 +2104,15 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <p>Before understanding marketing, it is important to understand the "Market". A market is a place where buyers and sellers meet.</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
         <div className="p-6 bg-(--surface-secondary) rounded-2xl border border-(--border)">
-          <h4 className="font-bold mb-3 flex items-center gap-2">
+          <h3 className="font-bold mb-3 flex items-center gap-2">
             <Users className="w-4 h-4 text-(--color-primary)" /> Demand (Buyers)
-          </h4>
+          </h3>
           <p className="text-sm mb-0">People's needs and their buying power create demand. If demand is high, marketing becomes easier.</p>
         </div>
         <div className="p-6 bg-(--surface-secondary) rounded-2xl border border-(--border)">
-          <h4 className="font-bold mb-3 flex items-center gap-2">
+          <h3 className="font-bold mb-3 flex items-center gap-2">
             <Briefcase className="w-4 h-4 text-(--color-primary)" /> Supply (Sellers)
-          </h4>
+          </h3>
           <p className="text-sm mb-0">Your product or service is the supply. Market competition happens when supply is higher than demand, or many sellers sell the same thing.</p>
         </div>
       </div>
@@ -2246,11 +2250,11 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
         <h2 className="mt-0">7. B2B vs B2C</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mt-6 text-left">
           <div className="p-4 bg-(--background) rounded-xl border border-(--border)">
-            <h4 className="font-bold text-(--color-primary)">B2C (Business to Customer)</h4>
+            <h3 className="font-bold text-(--color-primary)">B2C (Business to Customer)</h3>
             <p className="text-sm mb-0">Direct sales to people. Example: Clothing website.</p>
           </div>
           <div className="p-4 bg-(--background) rounded-xl border border-(--border)">
-            <h4 className="font-bold text-(--color-primary)">B2B (Business to Business)</h4>
+            <h3 className="font-bold text-(--color-primary)">B2B (Business to Business)</h3>
             <p className="text-sm mb-0">Selling to other companies. Example: <Link href="/">Growthik Media</Link> providing marketing services to real estate developers.</p>
           </div>
         </div>
@@ -2277,15 +2281,15 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
       <p>This is the secret framework of powerful business marketing:</p>
       <div className="my-8 space-y-4">
         <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
-          <h4 className="font-black text-xl mb-2">S = Segmentation</h4>
+          <h3 className="font-black text-xl mb-2">S = Segmentation</h3>
           <p className="text-sm mb-0">Dividing the audience into groups (e.g. Men, Women, Students, Professionals).</p>
         </div>
         <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
-          <h4 className="font-black text-xl mb-2">T = Targeting</h4>
+          <h3 className="font-black text-xl mb-2">T = Targeting</h3>
           <p className="text-sm mb-0">Choosing the best group (e.g. Targeting working professionals age 25–40 for a premium gym).</p>
         </div>
         <div className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
-          <h4 className="font-black text-xl mb-2">P = Positioning</h4>
+          <h3 className="font-black text-xl mb-2">P = Positioning</h3>
           <p className="text-sm mb-0">Creating an image in the customer's mind (e.g. "Premium gym for busy professionals").</p>
         </div>
       </div>
@@ -2392,7 +2396,7 @@ export const POST_CONTENT: Record<string, React.ReactNode> = {
           }
         ].map((faq, idx) => (
           <div key={idx} className="p-6 bg-(--surface) border border-(--border) rounded-2xl">
-            <h4 className="font-bold mb-2">{faq.q}</h4>
+            <h3 className="font-bold mb-2">{faq.q}</h3>
             <p className="text-sm mb-0">{faq.a}</p>
           </div>
         ))}

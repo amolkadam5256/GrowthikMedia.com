@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { portfolioData } from '@/lib/data/portfolio';
@@ -7,10 +8,15 @@ import { buildCollectionSchema, buildPortfolioItemListItems } from '@/lib/seo/co
 
 export const metadata: Metadata = {
   title: 'Website Development Projects | Growthik Media',
-  description: '14+ website development projects spanning real estate, healthcare, education, logistics and more.',
+  description: 'Website development projects by Growthik Media in Pune: business websites and lead generation builds, with what we built and why.',
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/website-projects/',
   },
+  ...pageSharing({
+    title: 'Website Development Projects | Growthik Media',
+    description: 'Website development projects by Growthik Media in Pune: business websites and lead generation builds, with what we built and why.',
+    path: "/portfolio/website-projects/",
+  }),
 };
 
 export default function WebsiteProjectsPage() {

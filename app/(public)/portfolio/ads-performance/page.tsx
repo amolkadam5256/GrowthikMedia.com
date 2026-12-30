@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
@@ -10,6 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/ads-performance/',
   },
+  ...pageSharing({
+    title: 'Meta Ads Performance Portfolio | Growthik Media',
+    description: 'See Meta Ads campaigns by Growthik Media in Pune: reach for an ethnic fashion store and lead generation for a PCMC retirement community.',
+    path: "/portfolio/ads-performance/",
+  }),
 };
 
 export default function AdsPerformancePage() {

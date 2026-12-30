@@ -1,3 +1,4 @@
+import { pageSharing } from '@/lib/seo/metadata';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       alternates: {
         canonical: `https://www.growthikmedia.com/portfolio/${slug}/`,
       },
+      ...pageSharing({ title: legacyPage.title, description: legacyPage.description, path: `/portfolio/${slug}/` }),
     };
   }
   if (!project) return { title: 'Not Found | Growthik Media' };
@@ -35,11 +37,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: {
       canonical: `https://www.growthikmedia.com/portfolio/${slug}/`,
     },
-    openGraph: {
+    ...pageSharing({
       title: `${project.title} | Growthik Media Portfolio`,
       description: project.shortDesc,
-      images: [{ url: project.thumbnail }],
-    }
+      path: `/portfolio/${slug}/`,
+      image: project.thumbnail,
+    }),
   };
 }
 

@@ -7,14 +7,14 @@ import ServiceDetails from "@/components/PublicComponents/common/ServiceDetails"
 
 const slug = "branding-design";
 const title = "Branding Design Agency in Pune | Growthik Media";
-const description = "Complete branding design in Pune. Visual identity, brand collateral and design systems for modern businesses.";
+const description = "Complete branding design in Pune. Visual identity, brand collateral and design systems that keep your business looking the same everywhere.";
 const h1 = "Branding Design Agency in Pune";
 const canonical = `https://www.growthikmedia.com/services/${slug}/`;
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical },
   openGraph: {
-    images: ["/og-cover.png"], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }], title, description, url: canonical, siteName: "Growthik Media", locale: "en_IN", type: "website" }};
 
 export default function BrandingDesignPage() {
   const service = "Branding Design";

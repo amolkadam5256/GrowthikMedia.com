@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
 import Link from 'next/link';
@@ -11,6 +12,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.growthikmedia.com/success-stories/',
   },
+  ...pageSharing({
+    title: 'Client Success Stories | Growthik Media',
+    description: 'See how Growthik Media helped Pune businesses with websites, social media and Meta Ads, with the case study behind each success story.',
+    path: "/success-stories/",
+  }),
 };
 
 export default function SuccessStoriesPage() {

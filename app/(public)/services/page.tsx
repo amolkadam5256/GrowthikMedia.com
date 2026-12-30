@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "digital marketing services pune, seo company pune, google ads agency pune, website development pune, ecommerce development, performance marketing pune, social media marketing pune, branding agency pune, growthik media services",
   alternates: {
     canonical: "https://www.growthikmedia.com/services/"},
-  openGraph: {
+  openGraph: { locale: "en_IN",
     title: "Digital Marketing & Web Development Services in Pune",
     description:
       "Drive growth with a Pune digital agency. High-performance Next.js websites, SEO and branding.",
@@ -43,15 +43,17 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-cover.png",
+        type: "image/png",
         width: 1200,
         height: 630,
         alt: "Digital Marketing & Web Development Services in Pune - Growthik Media"}]},
   twitter: {
     card: "summary_large_image",
+    site: "@growthikmedia",
     title: "Digital Marketing & Web Development Services in Pune",
     description:
       "Digital marketing and web development services for Pune businesses.",
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     creator: "@growthikmedia"}};
 
 export default function ServicesPage() {

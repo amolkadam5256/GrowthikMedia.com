@@ -83,12 +83,14 @@ export default function ClientPortfolioGrid({ initialData }: { initialData: Port
             >
               📍 Pune Projects
             </button>
-            <button
-              onClick={() => setActiveCategory('Dubai')}
-              className={`px-4 py-2 text-sm font-bold border rounded-lg transition-colors ${activeCategory === 'Dubai' ? 'border-red-600 bg-red-50 text-red-700 dark:bg-red-900/20 dark:text-red-400' : 'bg-white border-gray-200 text-gray-600 dark:bg-transparent dark:border-gray-800'}`}
-            >
-              📍 Dubai Projects
-            </button>
+            {initialData.some((project) => project.location === 'dubai') && (
+              <button
+                onClick={() => setActiveCategory('Dubai')}
+                className={`px-4 py-2 text-sm font-bold border rounded-lg transition-colors ${activeCategory === 'Dubai' ? 'border-red-600 bg-red-50 text-red-700 dark:bg-red-900/20 dark:text-red-400' : 'bg-white border-gray-200 text-gray-600 dark:bg-transparent dark:border-gray-800'}`}
+              >
+                📍 Dubai Projects
+              </button>
+            )}
           </div>
         </div>
       )}

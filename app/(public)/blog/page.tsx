@@ -40,7 +40,7 @@ export async function generateMetadata({
       "local SEO Pune",
       "AI search optimization",
     ],
-    authors: [{ name: "Amol Kadam" }, { name: "Growthik Media" }],
+    authors: [{ name: "Amol Kadam" }],
     alternates: {
       canonical: CANONICAL,
     },
@@ -64,6 +64,7 @@ export async function generateMetadata({
       images: [
         {
           url: "/og-cover.png",
+          type: "image/png",
           width: 1200,
           height: 630,
           alt: "Growthik Media Blog - Digital Marketing and SEO Insights for Pune Businesses",
@@ -73,9 +74,10 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: "@growthikmedia",
       title: PAGE_TITLE,
       description: PAGE_DESCRIPTION,
-      images: ["/og-cover.png"],
+      images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
       creator: "@growthikmedia",
     },
   };

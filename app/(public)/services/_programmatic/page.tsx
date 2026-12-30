@@ -66,8 +66,8 @@ export async function generateMetadata({
     description: metaDescription,
     alternates: {
       canonical: `${CONTACT_INFO.website}/services/${seoStrategy}`},
-    openGraph: {
-    images: ["/og-cover.png"],
+    openGraph: { locale: "en_IN",
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
       title: metaTitle,
       description: metaDescription,
       url: `${CONTACT_INFO.website}/services/${seoStrategy}`,

@@ -47,7 +47,7 @@ export default function Home() {
             {
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              "@id": "https://www.growthikmedia.com/#organization",
+              "@id": "https://www.growthikmedia.com/#localbusiness",
               "name": "Growthik Media",
               "alternateName": "Growthik Media Digital Marketing Agency Pune",
               "description": "Growthik Media is a Pune-based digital marketing agency offering SEO, Google Ads, Meta Ads, performance marketing and website development for businesses across Pune and India.",
@@ -55,7 +55,7 @@ export default function Home() {
               "url": "https://www.growthikmedia.com",
               "telephone": "+918055754054",
               "email": "growthikmedia@gmail.com",
-              "priceRange": "₹₹",
+              "priceRange": "$$",
               "foundingDate": "2020",
               "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 5 },
               "founder": {
@@ -119,7 +119,7 @@ export default function Home() {
               "@type": "Person",
               "@id": "https://www.growthikmedia.com/#founder",
               "name": "Amol Kadam",
-              "jobTitle": "Founder & Growth Strategist",
+              "jobTitle": "Founder & Digital Marketing Strategist",
               "description": "Amol Kadam is the founder of Growthik Media, a Pune-based digital marketing agency established in 2020. He specialises in Next.js development, SEO strategy and Google Ads management.",
               "worksFor": {
                 "@type": "Organization",

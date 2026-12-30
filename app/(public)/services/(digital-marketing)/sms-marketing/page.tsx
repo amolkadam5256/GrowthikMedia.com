@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/sms-marketing/"},
   openGraph: {
-    images: ["/og-cover.png"],
+    images: [{ url: "/og-cover.png", type: "image/png", width: 1200, height: 630, alt: "Growthik Media, digital marketing agency in Pune" }],
     title: "Bulk SMS Marketing Services in Pune | Growthik Media",
     description: "Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.",
     url: `${CONTACT_INFO.website}/services/sms-marketing/`,

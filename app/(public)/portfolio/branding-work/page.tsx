@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { redirect } from 'next/navigation';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
 import PageHero from '@/components/PublicComponents/ui/PageHero';
@@ -16,9 +16,10 @@ export const metadata: Metadata = {
 export default function BrandingWorkPage() {
   const branding = portfolioData.filter((p) => p.category === 'branding');
 
-  // If no branding projects exist yet, serve a proper 404
+  // No branding projects are published yet. Send visitors to the service page
+  // for now; the page returns by itself once a branding project is added.
   if (branding.length === 0) {
-    notFound();
+    redirect('/services/brand-identity/');
   }
 
   const schema = buildCollectionSchema({

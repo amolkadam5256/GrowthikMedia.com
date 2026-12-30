@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
@@ -31,6 +32,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.growthikmedia.com/services/website-development/nextjs/",
   },
+  ...pageSharing({
+    title: "Next.js Development Services in Pune | Growthik Media",
+    description: "Looking for a professional Next.js Development company in Pune? We provide custom, SEO-optimized, Next.js Development services for businesses. Call Now!",
+    path: "/services/website-development/nextjs/",
+  }),
 };
 
 export default function ServicePage() {

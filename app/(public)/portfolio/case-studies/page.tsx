@@ -1,3 +1,4 @@
+import { pageSharing } from "@/lib/seo/metadata";
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data/portfolio';
 import ClientPortfolioGrid from '@/components/PublicComponents/portfolio/ClientPortfolioGrid';
@@ -10,6 +11,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.growthikmedia.com/portfolio/case-studies/',
   },
+  ...pageSharing({
+    title: 'In-Depth Case Studies | Growthik Media',
+    description: 'Read Growthik Media case studies: a corporate gifting website, social media for an ethnic wear store, and Meta Ads lead generation in PCMC.',
+    path: "/portfolio/case-studies/",
+  }),
 };
 
 export default function CaseStudiesPage() {
