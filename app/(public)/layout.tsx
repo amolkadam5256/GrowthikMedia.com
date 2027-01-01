@@ -37,6 +37,12 @@ export default function RootLayout({
 }) {
   return (
     <>
+      {/* Loaded here, not in the root layout, so campaign landing pages show no ads. */}
+      <script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6335044286537508"
+        crossOrigin="anonymous"
+      />
       <SEO />
       <ClientUtilities />
       <AOSInit />

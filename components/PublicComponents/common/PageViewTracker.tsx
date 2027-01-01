@@ -200,14 +200,18 @@ export default function PageViewTracker() {
         });
       }
 
+      // Buttons with a position are already counted once as whatsapp_click below.
+      const countedByPosition = Boolean(clickable.dataset.analyticsPosition);
+
       if (
+        !countedByPosition && (
         href.includes("/contact") ||
         href.includes("/audit") ||
         href.startsWith("tel:") ||
         href.startsWith("mailto:") ||
         href.includes("wa.me") ||
         href.includes("api.whatsapp.com") ||
-        href.includes("calendar.app.google")
+        href.includes("calendar.app.google"))
       ) {
         trackEvent("cta_click", {
           ...commonParams,
@@ -238,6 +242,8 @@ export default function PageViewTracker() {
           page_group: getPageGroup(pathname),
           destination: href,
           cta_text: label,
+          page_name: clickable.dataset.analyticsPage,
+          button_position: clickable.dataset.analyticsPosition,
         });
       }
 

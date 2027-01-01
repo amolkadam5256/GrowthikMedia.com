@@ -272,6 +272,15 @@ export default async function PortfolioProjectPage({ params }: { params: Promise
               </div>
             )}
 
+            {project.servicePage && (
+              <p className="mt-8 text-gray-700 dark:text-gray-300">
+                {project.servicePage.text}{" "}
+                <Link href={project.servicePage.href} className="font-bold text-gray-900 dark:text-white underline decoration-red-600 decoration-2 underline-offset-4">
+                  {project.servicePage.label}
+                </Link>
+              </p>
+            )}
+
             {project.caseStudyDetail && (
               <div className="mt-14 space-y-12">
                 {/* Clinical Authority & Core Programs */}
