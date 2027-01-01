@@ -12,9 +12,8 @@ const inter = Inter({
 const caveat = Caveat({
   subsets: ["latin"],
   variable: "--font-caveat",
-  // Used by one homepage headline only, so other pages do not wait for it.
-  preload: false,
   display: "swap",
+  preload: false,
 });
 
 export const viewport: Viewport = {
