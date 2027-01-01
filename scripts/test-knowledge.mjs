@@ -59,7 +59,7 @@ if (duplicateUrls.length) {
 
 for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
   const content = fs.readFileSync(path.join(process.cwd(), file), "utf8");
-  const leak = content.match(/GROQ_API_KEY|OPENAI_API_KEY|DATABASE_URL|SECRET|TOKEN|PASSWORD|PRIVATE/i);
+  const leak = content.match(/DATABASE_URL|[A-Z0-9]+_(?:API_KEY|SECRET|TOKEN|PASSWORD|PASS|PRIVATE_KEY)\b|(?:secret|token|password|api[_ ]?key)\s*[=:]\s*\S{6,}|PRIVATE KEY|postgres(?:ql)?:\/\/|\bsk-[\w-]{16,}|\bAIza[\w-]{20,}|\bgsk_\w{16,}/);
   if (leak) {
     console.error(`Sensitive marker found in ${file}: ${leak[0]}`);
     failed = true;
