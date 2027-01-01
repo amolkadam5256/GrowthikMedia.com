@@ -64,6 +64,12 @@ export default function SocialMediaMarketingPage() {
                    </div>
                  ))}
               </div>
+              <p className="mt-8 text-(--text-secondary)">
+                Run a boutique or saree store?{" "}
+                <Link href="/boutique-marketing/" className="font-bold text-(--text-primary) underline decoration-(--color-primary) decoration-2 underline-offset-4">
+                  See our boutique reels, posts and ads
+                </Link>
+              </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {features.map((feature, idx) => (

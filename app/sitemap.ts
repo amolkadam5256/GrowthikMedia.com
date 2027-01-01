@@ -57,6 +57,7 @@ const staticRoutes = [
   "/audit",
   "/backlink-strategy",
   "/blog",
+  "/boutique-marketing",
   "/contact",
   "/portfolio",
   "/portfolio/ads-performance",

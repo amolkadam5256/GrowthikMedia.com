@@ -116,6 +116,11 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Files shared in chats, not meant for search results
+      {
+        source: "/downloads/(.*)",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
       {
         source: "/images/(.*)",
         headers: [

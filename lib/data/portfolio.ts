@@ -66,6 +66,8 @@ export type CaseStudyDetail = {
 }
 
 export type PortfolioProject = {
+  /** Link to the page that sells this kind of work. */
+  servicePage?: { text: string; label: string; href: string };
   id: string
   slug: string
   title: string
@@ -154,6 +156,11 @@ export const portfolioData: PortfolioProject[] = [
     status: 'completed',
     completedDate: '2025–2026',
     liveUrl: 'https://www.instagram.com/houseofbunkar/',
+    servicePage: {
+      text: 'Run a boutique or saree store?',
+      label: 'See our boutique reels, posts and ads',
+      href: '/boutique-marketing/',
+    },
     results: [
       { metric: 'PULA Bazaar Reach', value: '124,600' },
       { metric: 'Total Impressions', value: '161,100' },
