@@ -96,6 +96,7 @@ export default function LeadGenerationPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["googleAds", "metaAds", "cost", "choose"]}
           faqs={LEAD_GEN_FAQ} 
           title="Lead Generation: Systems & ROI"
           subtitle="Discover how we build high-performance acquisition engines for Pune's market leaders."

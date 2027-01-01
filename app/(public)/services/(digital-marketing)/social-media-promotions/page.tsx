@@ -90,6 +90,7 @@ export default function SocialMediaPromotionsPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["metaAds", "sarees"]}
           faqs={SOCIAL_PROMOTIONS_FAQ} 
           title="Social Promotions: Reach & Engagement"
           subtitle="Expert answers to help you understand how our promotional strategies drive results."

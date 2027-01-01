@@ -97,6 +97,7 @@ export default function ContentMarketingPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["chatgpt", "notOnGoogle"]}
           faqs={CONTENT_MARKETING_FAQ} 
           title="Content Marketing: Authority & Insights"
           subtitle="Everything you need to know about building a content engine that drives revenue in Pune."

@@ -97,6 +97,7 @@ export default function WebsiteDevelopmentPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["website", "notOnGoogle", "chatgpt"]}
           faqs={WEB_DEV_FAQ} 
           title="Website Development: Frequently Asked Questions"
           subtitle="Expert insights into building high-performance digital infrastructure for Pune brands."

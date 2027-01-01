@@ -81,6 +81,7 @@ export default function MediaPlanningBuyingPage() {
             </div>
 
             <ServiceFAQ 
+              guides={["googleAds", "metaAds"]}
               faqs={MEDIA_PLANNING_FAQ} 
               title="Media Planning Pune: Expert FAQs"
               subtitle="Insights into strategic ad placement and budget optimization for maximum impact."

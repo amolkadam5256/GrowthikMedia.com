@@ -17,7 +17,7 @@ const auditAreas = [
 
 const auditFaqs = [
   { question: "Is the growth audit free?", answer: "Yes. The initial audit is free and does not commit you to a project." },
-  { question: "What do you need from me?", answer: "Your website address, contact details and main goal. We do not need passwords. If a deeper review needs Search Console or Analytics, you can give view-only access." },
+  { question: "What do you need from me?", answer: "Your website address, contact details and main goal. We do not need your logins. If a deeper review needs Search Console or Analytics, you can give view-only access." },
   { question: "What will I receive?", answer: "A list of the main issues we found, why each one matters and which to fix first. You can use it with us, your own team or another agency." },
   { question: "I do not have a website yet. Can I still apply?", answer: "Yes. Tell us about the business in the form and we will review your current online presence and suggest where to begin." },
 ];

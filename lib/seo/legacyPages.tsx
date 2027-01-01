@@ -31,6 +31,7 @@ export const LEGACY_CANONICALS: Record<string, string> = {
   "web-design-in-viman-nagar": "/website-design-company-viman-nagar/",
   "website-development-in-hadapsar": "/website-design-company-hadapsar/",
   "google-ads-pune": "/services/ppc-google-ads/",
+  "seo-services-in-pune": "/services/seo/",
   "meta-ads-agency-in-pune": "/services/meta-ads/",
   "performance": "/services/performance-marketing/",
   "performance-marketing-in-pune": "/services/performance-marketing/",
@@ -81,7 +82,7 @@ export const legacyServicePages: Record<string, LegacyPage> = {
   "seo-services-in-bangalore": service("seo-services-in-bangalore", "SEO Services in Bangalore", "Bangalore startups, SaaS teams and service businesses", [
     "Growthik Media builds SEO systems for Bangalore startups, SaaS teams, ecommerce brands and service businesses that need qualified organic enquiries beyond paid ads.",
     "Our Bangalore SEO work covers technical audits, crawl fixes, keyword mapping, on-page optimization, internal linking, schema support and content clusters for high-value commercial terms.",
-    "This URL is served as its own indexable page with a self-referencing canonical, so users and search engines can access the Bangalore SEO page directly without a redirect.",
+    "We work with Bangalore teams remotely from Pune, with shared reports and regular calls.",
   ], seoLinks),
   "seo-services-in-delhi": service("seo-services-in-delhi", "SEO Services in Delhi", "Delhi businesses competing in local and national search", [
     "Our Delhi SEO plans focus on technical hygiene, content authority and conversion paths for service-led companies.",

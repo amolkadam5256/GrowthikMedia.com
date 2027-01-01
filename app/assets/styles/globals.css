@@ -359,6 +359,21 @@ body {
   letter-spacing: 0.04em;
 }
 
+@media (max-width: 640px) {
+  .blog-body th,
+  .blog-body td {
+    padding: 0.7rem 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    vertical-align: top;
+  }
+
+  .blog-body th {
+    text-transform: none;
+    letter-spacing: normal;
+  }
+}
+
 .blog-body td {
   color: var(--text-secondary);
   font-weight: 500;

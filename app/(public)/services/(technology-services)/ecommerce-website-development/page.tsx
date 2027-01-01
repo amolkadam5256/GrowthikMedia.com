@@ -96,6 +96,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["website", "metaAds"]}
           faqs={ECOMMERCE_FAQ} 
           title="E-commerce: Strategy & Build"
           subtitle="Discover how we build high-converting online stores that dominate the Pune market."

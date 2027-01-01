@@ -752,6 +752,7 @@ export default function WebsiteDesignPunePage() {
             {/* FAQs */}
             <div className="lg:col-span-1">
               <ServiceFAQ 
+                guides={["website", "notOnGoogle"]}
                 faqs={WEBSITE_DESIGN_FAQ} 
                 title="FAQs"
                 subtitle=""

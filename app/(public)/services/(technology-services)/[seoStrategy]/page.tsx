@@ -6,6 +6,10 @@ import { locationMapping } from "@/constants/locationData";
 import LocationPageTemplate from "@/app/(public)/_locationPage/LocationPageTemplate";
 import { LEGACY_CANONICALS, LegacyPageContent, legacyServicePages } from "@/lib/seo/legacyPages";
 
+// The same short text with only the city name changed. Growthik Media has no office
+// in these cities, so the pages stay open for visitors but out of search results.
+const OTHER_CITY = /-in-(delhi|mumbai|bangalore|hyderabad)$/;
+
 // Generate paths for static generation
 export async function generateStaticParams() {
   return Array.from(
@@ -35,7 +39,7 @@ export async function generateMetadata({
         canonical: `${CONTACT_INFO.website}${LEGACY_CANONICALS[seoStrategy] ?? `/services/${seoStrategy}/`}`,
       },
       ...pageSharing({ title: legacyPage.title, description: legacyPage.description, path: LEGACY_CANONICALS[seoStrategy] ?? `/services/${seoStrategy}/` }),
-      robots: legacyPage.noIndex ? { index: false, follow: true } : { index: true, follow: true },
+      robots: legacyPage.noIndex || OTHER_CITY.test(seoStrategy) ? { index: false, follow: true } : { index: true, follow: true },
     };
   }
 

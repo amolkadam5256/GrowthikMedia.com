@@ -121,6 +121,7 @@ export default function GoogleAdsPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["googleAds", "compare", "cost", "choose"]}
           faqs={PPC_FAQ} 
           title="Google Ads & PPC: Frequently Asked Questions"
           subtitle="Everything you need to know about scaling your revenue with precision search advertising."

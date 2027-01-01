@@ -394,6 +394,7 @@ export default function SEOCompanyPunePage() {
         </section>
 
         <ServiceFAQ
+          guides={["notOnGoogle", "chatgpt", "cost", "choose"]}
           faqs={SEO_FAQ}
           title="SEO FAQs"
           subtitle="Straight answers about SEO scope, timing, measurement and Growthik Media's process."

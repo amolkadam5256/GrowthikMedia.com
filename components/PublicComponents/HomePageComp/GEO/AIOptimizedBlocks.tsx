@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import PageArt from "@/components/PublicComponents/ui/PageArt";
+import RelatedGuides from "@/components/PublicComponents/common/RelatedGuides";
 
 const CORE_LINKS = [
   { href: "/services/seo/", label: "SEO Services in Pune" },
@@ -40,6 +41,12 @@ const AIOptimizedBlocks = () => {
           ))}
         </ul>
         </div>
+      </div>
+      <div className="px-6">
+        <RelatedGuides
+          title="Questions business owners ask us"
+          guides={["cost", "choose", "chatgpt", "notOnGoogle", "googleAds", "metaAds", "notOnMaps", "website"]}
+        />
       </div>
     </section>
   );

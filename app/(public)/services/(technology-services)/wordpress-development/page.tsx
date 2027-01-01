@@ -65,6 +65,7 @@ export default function WordpressDevelopmentPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["website", "notOnGoogle"]}
           faqs={WORDPRESS_FAQ} 
           title="WordPress Development: Expert FAQs"
           subtitle="Answers to common questions about themes, security, and WooCommerce stores."

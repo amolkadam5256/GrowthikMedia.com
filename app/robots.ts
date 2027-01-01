@@ -14,12 +14,25 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/admin/", "/api/"],
       },
-      { userAgent: "GPTBot", allow: "/" },
-      { userAgent: "ChatGPT-User", allow: "/" },
-      { userAgent: "Google-Extended", allow: "/" },
-      { userAgent: "PerplexityBot", allow: "/" },
-      { userAgent: "ClaudeBot", allow: "/" },
-      { userAgent: "Bingbot", allow: "/" },
+      // A named group replaces the "*" rules, so private paths are repeated here.
+      {
+        userAgent: [
+          "Bingbot",
+          // AI search: lets the site appear in answers with a link.
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "PerplexityBot",
+          "Perplexity-User",
+          "Claude-SearchBot",
+          "Claude-User",
+          // AI training and grounding.
+          "GPTBot",
+          "ClaudeBot",
+          "Google-Extended",
+        ],
+        allow: "/",
+        disallow: ["/admin/", "/login/", "/api/", "/dashboard/", "/profile/"],
+      },
     ],
     sitemap: `${CONTACT_INFO.website}/sitemap.xml`,
     host: CONTACT_INFO.website,

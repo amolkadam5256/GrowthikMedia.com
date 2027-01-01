@@ -1,9 +1,12 @@
+import { GUIDE_FAQS } from "./guides";
+
 export interface FAQ {
   question: string;
   answer: string;
 }
 
 export const BLOG_FAQS: Record<string, FAQ[]> = {
+  ...GUIDE_FAQS,
   "cockroach-janta-party-viral-marketing-case-study-2026": [
     {
       question: "What is the Cockroach Janta Party?",

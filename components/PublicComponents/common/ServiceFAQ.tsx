@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import { Plus, Minus, CheckCircle2 } from "lucide-react";
+import RelatedGuides from "./RelatedGuides";
+import type { GuideKey } from "@/lib/blog/guideLinks";
 
 interface FAQItem {
   q: string;
@@ -13,6 +15,8 @@ interface ServiceFAQProps {
   title?: string;
   subtitle?: string;
   schemaId?: string;
+  /** Guides that answer the next question a reader of this service has. */
+  guides?: GuideKey[];
 }
 
 export const ServiceFAQ: React.FC<ServiceFAQProps> = ({
@@ -20,6 +24,7 @@ export const ServiceFAQ: React.FC<ServiceFAQProps> = ({
   title = "Frequently Asked Questions",
   subtitle = "Everything you need to know about our services and process.",
   schemaId = "faq-schema",
+  guides,
 }) => {
   const [openId, setOpenId] = useState<number | null>(0);
 
@@ -121,6 +126,7 @@ export const ServiceFAQ: React.FC<ServiceFAQProps> = ({
           ))}
         </div>
       </div>
+      {guides && <RelatedGuides guides={guides} />}
     </section>
   );
 };

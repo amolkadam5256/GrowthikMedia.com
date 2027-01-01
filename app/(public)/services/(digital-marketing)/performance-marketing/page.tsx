@@ -94,6 +94,7 @@ export default function PerformanceMarketingPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["googleAds", "metaAds", "compare", "cost"]}
           faqs={PERFORMANCE_MARKETING_FAQ} 
           title="Performance Marketing: Results & Strategy"
           subtitle="Data-driven answers for Pune brands looking to scale their revenue efficiently."

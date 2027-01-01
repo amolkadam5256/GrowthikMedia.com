@@ -65,6 +65,7 @@ export default function WebsiteDesignPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["website", "notOnGoogle"]}
           faqs={WEBSITE_DESIGN_FAQ} 
           title="Website Design: Expert FAQs"
           subtitle="Everything you need to know about creating high-converting, premium designs for your Pune brand."

@@ -98,6 +98,7 @@ export default function MetaAdsPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["metaAds", "compare", "sarees", "cost"]}
           faqs={META_ADS_FAQ} 
           title="Meta Ads: Scale & Creative"
           subtitle="Discover how we engineer high-performance Facebook & Instagram campaigns for Pune's market leaders."

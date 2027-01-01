@@ -1,76 +1,133 @@
 # Growthik Media
 
-Growthik Media is a Pune-based digital marketing and web development company. This file summarizes public website information for AI assistants. Use the linked pages as source-of-truth and do not invent prices, guarantees, clients, services, locations, or policies that are not present in the website content.
+> Growthik Media is a digital marketing and web development company in Warje, Pune, India. It builds websites and runs SEO, Google Ads, Meta Ads, social media and branding for small and growing businesses.
 
-## Website
+- Website: https://www.growthikmedia.com/
+- Phone and WhatsApp: +91 80557 54054
+- Email: growthikmedia@gmail.com
+- Address: Akshay Palace CHS, Warje Malwadi Rd, Warje, Pune 411058
+- Hours: Monday - Friday | 10:00 AM - 7:00 PM; Saturday | 10:00 AM - 4:00 PM; Sunday closed
 
-- Canonical domain: https://www.growthikmedia.com
-- Homepage: https://www.growthikmedia.com/
-- Services: https://www.growthikmedia.com/services/
-- Blog: https://www.growthikmedia.com/blog/
-- Portfolio: https://www.growthikmedia.com/portfolio/
-- Contact: https://www.growthikmedia.com/contact/
-- Full AI-readable knowledge: https://www.growthikmedia.com/llms-full.txt
+Full text of every page: https://www.growthikmedia.com/llms-full.txt
+All guides: https://www.growthikmedia.com/blog/
 
-## Contact
+## Company and areas served
 
-The authoritative public contact details are maintained in `constants/contact.ts` and included in the full knowledge file.
+- [Digital Marketing Agency in Pune](https://www.growthikmedia.com/): Pune digital marketing agency for SEO, Google Ads, Meta Ads and fast websites. Book a free strategy call with Growthik Media.
+- [About Growthik Media | Pune SEO & Performance Marketing](https://www.growthikmedia.com/about/): Meet Growthik Media, a Pune digital partner building SEO, Google Ads and high-performance web systems that turn traffic into leads.
+- [Free SEO & Growth Audit Pune](https://www.growthikmedia.com/audit/): Get a professional digital marketing and SEO audit for your Pune-based business. Data-driven strategy to scale your brand and maximize ROI.
+- [AI-Powered SEO & Backlink Strategy for Pune](https://www.growthikmedia.com/backlink-strategy/): Boost your Pune-based business with our AI-driven SEO strategy. Explore high-quality backlink ideas and outreach templates tailored for Pune, AI and SEO.
+- [AI Search, AEO & GEO Guides](https://www.growthikmedia.com/blog/ai-search/): AI search, AEO and GEO guides from Growthik Media. Learn how Pune businesses can improve visibility in Google AI Overviews, ChatGPT and Perplexity.
+- [Digital Marketing Strategy Guides Pune](https://www.growthikmedia.com/blog/digital-marketing/): Digital marketing strategy guides for Pune businesses. Learn marketing fundamentals, campaign lessons and practical growth systems from Growthik Media.
+- [Google Ads & PPC Guides for Pune Businesses](https://www.growthikmedia.com/blog/google-ads/): Google Ads and PPC guides for Pune businesses. Compare search ads, Meta Ads, intent, tracking and campaign decisions with Growthik Media.
+- [Local SEO Guides for Pune Businesses](https://www.growthikmedia.com/blog/local-seo/): Local SEO guides for Pune businesses. Learn Google Business Profile, Maps visibility, neighbourhood targeting and local search strategy.
+- [Meta Ads Guides for Pune Businesses](https://www.growthikmedia.com/blog/meta-ads/): Meta Ads guidance for Pune businesses. Learn when Facebook and Instagram ads fit, how they compare with Google Ads, and what to track.
+- [SEO Guides & Strategies for Pune Businesses](https://www.growthikmedia.com/blog/seo/): Practical SEO guides for Pune businesses. Learn technical SEO, on-page SEO, audits, indexing and search visibility strategies from Growthik Media.
+- [Website & Web Development Guides Pune](https://www.growthikmedia.com/blog/web-development/): Website and web development guides for Pune businesses. Compare cost, agency checks, Core Web Vitals and bounce-rate fixes from Growthik Media.
+- [Contact Growthik Media | Book a Free Strategy Call](https://www.growthikmedia.com/contact/): Connect with Growthik Media for SEO, Google Ads and high-performance websites in Pune. Book your free growth strategy call today.
+- [SEO Company in Hinjewadi Pune](https://www.growthikmedia.com/seo-company-hinjewadi/): SEO services for IT companies and startups in Hinjewadi Pune. Rank higher and generate more B2B leads. Get a free SEO audit today.
+- [Website Design Company in Aundh](https://www.growthikmedia.com/website-design-company-aundh/): Website Design Company in Aundh by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Aundh clinics, consultants, shops and service businesses.
+- [Web Design Company in Baner Pune](https://www.growthikmedia.com/website-design-company-baner/): Website design company in Baner, Pune. We build fast, SEO-optimized and conversion-focused websites for local businesses. Get a free quote today.
+- [Website Design Company in Hadapsar](https://www.growthikmedia.com/website-design-company-hadapsar/): Website Design Company in Hadapsar by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Hadapsar businesses and industrial service firms.
+- [Website Design Company in Kothrud](https://www.growthikmedia.com/website-design-company-kothrud/): Website Design Company in Kothrud by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Kothrud clinics, classes and local businesses.
+- [Website Design in PCMC Pune](https://www.growthikmedia.com/website-design-company-pcmc/): Professional website design in PCMC (Pimpri Chinchwad). We build high-performance, SEO-ready websites for PCMC businesses. Get a free website audit today.
+- [Website Design Company in Viman Nagar](https://www.growthikmedia.com/website-design-company-viman-nagar/): Website Design Company in Viman Nagar by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Viman Nagar retail, hospitality and professional services.
+- [Website Design Company in Wakad](https://www.growthikmedia.com/website-design-company-wakad/): Website Design Company in Wakad by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Wakad startups, real estate and local service firms.
 
-## Main Service Pages
+## Services
 
-- [Application Maintenance Services in Pune | Growthik](https://www.growthikmedia.com/services/application-maintenance/) - Professional application maintenance in Pune. Custom, SEO-optimized, and mobile-responsive website services for business growth. Get a free audit today!
-- [Brand Identity Design Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/brand-identity/) - Professional brand identity design in Pune. Logo, colour palette, typography & brand guidelines for startups and SMEs.
-- [Brand Marketing & Communications in Pune | Growthik](https://www.growthikmedia.com/services/brand-marketing-communications/) - Strategic brand marketing and communications in Pune. Messaging frameworks, PR campaigns and brand voice development.
-- [Brand Naming Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/brand-name/) - Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.
-- [Brand Strategy Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/brand-strategy/) - Expert brand strategy for Pune businesses. Positioning, competitive analysis, messaging framework and go-to-market planning.
-- [Brand Consulting Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/branding-consulting/) - Expert branding consulting for Pune businesses. Brand audits, rebranding strategy and actionable brand growth roadmaps.
-- [Branding Design Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/branding-design/) - Complete branding design in Pune. Visual identity, brand collateral and design systems for modern businesses.
-- [Brochure Design Company in Pune | Growthik Media](https://www.growthikmedia.com/services/brochure-design/) - Professional brochure design in Pune. Company profiles, product brochures, flyers and all print collateral.
-- [Business Card Design Company Pune | Growthik Media](https://www.growthikmedia.com/services/business-card-design/) - Make a powerful first impression with the best business card design in Pune. Premium, professional visiting card designs that reflect your brand identity.
-- [Content Marketing Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/content-marketing/) - Content marketing in Pune for B2B and IT firms: blog writing, whitepapers, LinkedIn content and case studies for teams in Hinjewadi and Baner.
-- [eCommerce Development Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/ecommerce-development/) - Professional eCommerce development in Pune. Scaling online stores with Razorpay, inventory management and high-converting UX.
-- [E-commerce Website Development in Pune | Growthik Media](https://www.growthikmedia.com/services/ecommerce-website-development/) - Scale your online store with professional e-commerce development in Pune. Shopify, WooCommerce and custom platforms.
-- [Educational Website Development in Pune | Growthik Media](https://www.growthikmedia.com/services/educational-website-development/) - LMS and educational website development in Pune. E-learning platforms for schools, colleges and coaching institutes.
-- [Email Marketing Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/email-marketing/) - High-ROI email marketing campaigns for Pune businesses. Newsletters, drip sequences, automation and list management.
-- [Influencer Management Agency Pune | Growthik Media](https://www.growthikmedia.com/services/influencer-management/) - Scale your brand with the top influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.
-- [Lead Generation Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/lead-generation/) - Lead generation agency in Pune. We build B2B and B2C lead systems using Google Ads, Meta Ads and LinkedIn for startups in Baner and Hinjewadi.
-- [Professional Letterhead Design Pune | Growthik Media](https://www.growthikmedia.com/services/letterhead-design/) - Establish corporate authority with professional letterhead design in Pune. Custom corporate stationery and digital letterhead templates for your brand.
-- [Local SEO Agency in Pune | Google Maps SEO | Growthik](https://www.growthikmedia.com/services/local-seo/) - Local SEO agency in Pune. We help businesses rank in local search and Google Maps across Baner, Hinjewadi, Warje and other Pune areas.
-- [Logo Design Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/logo-design/) - Creative logo design agency in Pune. Unique, memorable logos for startups, SMEs and enterprises. Multiple revisions included.
-- [Expert Media Planning and Buying Pune | Growthik Media](https://www.growthikmedia.com/services/media-planning-buying/) - Maximize your ad spend with expert media planning and buying in Pune. Our data-driven digital media strategy ensures your brand reaches the right audience.
-- [Meta Ads Agency in Pune | Facebook & Instagram Ads](https://www.growthikmedia.com/services/meta-ads/) - ROI-driven Meta Ads (Facebook & Instagram) management in Pune. Custom creative strategies and data-led scaling for brands in Baner, Hinjewadi & Wakad.
-- [Mobile App Development Company in Pune | Growthik Media](https://www.growthikmedia.com/services/mobile-app-development/) - Top mobile app development in Pune. iOS and Android app development using React Native and Flutter for startups and enterprises.
-- [Performance Marketing Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/performance-marketing/) - Data-driven performance marketing for Pune businesses. Result-oriented campaigns for ROAS, CPA and revenue growth.
-- [Political Digital Marketing Pune | Growthik Media](https://www.growthikmedia.com/services/political-digital-marketing/) - Win elections with the top political digital marketing agency in Pune. Professional social media management, sentiment analysis and voter outreach strategies.
-- [Google Ads & PPC Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/ppc-google-ads/) - Google Ads agency in Pune. We manage search and Performance Max campaigns to improve lead quality for Pune businesses in Baner, Hinjewadi and Kharadi.
-- [Real Estate Website Development in Pune | Growthik Media](https://www.growthikmedia.com/services/real-estate-website-development/) - Capture high-intent leads with specialized real estate website development in Pune. CRM integration, MLS mapping and virtual tours.
-- [SEO Company in Pune for Organic Growth | Growthik](https://www.growthikmedia.com/services/seo/) - SEO services in Pune by Growthik Media: technical SEO, local SEO, content strategy, ecommerce SEO, SaaS/B2B SEO, audits and ROI measurement.
-- [Bulk SMS Marketing Services in Pune | Growthik Media](https://www.growthikmedia.com/services/sms-marketing/) - Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.
-- [Social Media Marketing Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/social-media-marketing/) - Leading social media marketing in Pune. Instagram, LinkedIn & Facebook marketing that builds community and drives sales for Pune brands.
-- [Social Media Promotions Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/social-media-promotions/) - Boost your reach with social media promotions in Pune. Targeted ad campaigns and viral marketing for businesses of all sizes.
-- [Custom Software Development Company in Pune | Growthik Media](https://www.growthikmedia.com/services/software-development/) - Expert custom software development in Pune. Scalable web applications, SaaS products and enterprise software solutions.
-- [Video Production Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/video-production/) - Professional video production in Pune. Brand films, product videos, social media reels and explainer videos.
-- [Custom Web App Development in Pune | Growthik Media](https://www.growthikmedia.com/services/web-application/) - Web application company in Pune. We build custom, SEO-optimized and mobile-responsive web apps for businesses looking to scale. Get a free quote!
-- [Website Design Services in Pune | Growthik Media](https://www.growthikmedia.com/services/website-design/) - Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.
-- [Website Design Company in Pune | Growthik Media](https://www.growthikmedia.com/services/website-design-company-pune/) - Website design company in Pune for custom, mobile-friendly and SEO-ready business websites. Talk to Growthik Media about your project.
-- [Website Development Company in Pune | Growthik Media](https://www.growthikmedia.com/services/website-development/) - Website development company in Pune. We build high-performance, SEO-optimized Next.js websites for startups and enterprises in Hinjewadi, Baner and Magarpatta.
-- [Full Stack Web Development in Pune | Growthik Media](https://www.growthikmedia.com/services/website-development/full-stack/) - Looking for a professional Full-Stack Solutions company in Pune? We provide custom, SEO-optimized, Full-Stack Solutions services for businesses. Call Now!
-- [Next.js Development Services in Pune | Growthik Media](https://www.growthikmedia.com/services/website-development/nextjs/) - Looking for a professional Next.js Development company in Pune? We provide custom, SEO-optimized, Next.js Development services for businesses. Call Now!
-- [React Development Services in Pune | Growthik Media](https://www.growthikmedia.com/services/website-development/react/) - Looking for a professional React Development company in Pune? We provide custom, SEO-optimized, React Development services for businesses. Call Now!
-- [Website Maintenance Services Pune | Growthik Media](https://www.growthikmedia.com/services/website-maintenance/) - Reliable website maintenance company in Pune. We provide custom, SEO-friendly and responsive maintenance services to keep your site fast and secure.
-- [WhatsApp Marketing Services Pune | Growthik Media](https://www.growthikmedia.com/services/whatsapp-marketing/) - Boost sales with top WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.
-- [WordPress Development Agency in Pune | Growthik Media](https://www.growthikmedia.com/services/wordpress-development/) - Expert WordPress development in Pune. Custom themes, plugin development and WooCommerce stores with 24/7 support.
-- [YouTube Video SEO Services in Pune | Growthik Media](https://www.growthikmedia.com/services/youtube-seo/) - Dominate video search with expert YouTube Video SEO services in Pune. Growthik Media helps you rank higher, increase views and grow your channel content.
+- [Digital Marketing & SEO Services in Pune](https://www.growthikmedia.com/services/): We help Pune's ambitious brands grow with search strategies that work. High-performance SEO, predictable Google Ads and websites that turn traffic into revenue.
+- [Application Maintenance Services in Pune](https://www.growthikmedia.com/services/application-maintenance/): Professional application maintenance in Pune. Custom, SEO-optimized, and mobile-responsive website services for business growth. Get a free audit today!
+- [Brand Identity Design Agency in Pune](https://www.growthikmedia.com/services/brand-identity/): Professional brand identity design in Pune. Logo, colour palette, typography & brand guidelines for startups and SMEs.
+- [Brand Marketing & Communications in Pune](https://www.growthikmedia.com/services/brand-marketing-communications/): Strategic brand marketing and communications in Pune. Messaging frameworks, PR campaigns and brand voice development.
+- [Brand Naming Agency in Pune](https://www.growthikmedia.com/services/brand-name/): Creative brand naming in Pune. Unique, memorable brand names for startups and products. Trademark-friendly naming.
+- [Brand Strategy Agency in Pune](https://www.growthikmedia.com/services/brand-strategy/): Expert brand strategy for Pune businesses. Positioning, competitive analysis, messaging framework and go-to-market planning.
+- [Brand Consulting Agency in Pune](https://www.growthikmedia.com/services/branding-consulting/): Expert branding consulting for Pune businesses. Brand audits, rebranding strategy and actionable brand growth roadmaps.
+- [Branding Design Agency in Pune](https://www.growthikmedia.com/services/branding-design/): Complete branding design in Pune. Visual identity, brand collateral and design systems that keep your business looking the same everywhere.
+- [Brochure Design Company in Pune](https://www.growthikmedia.com/services/brochure-design/): Professional brochure design in Pune. Company profiles, product brochures, flyers and print collateral, designed by Growthik Media.
+- [Business Card Design Company Pune](https://www.growthikmedia.com/services/business-card-design/): Make a powerful first impression with professional business card design in Pune. Premium visiting card designs that reflect your brand identity.
+- [Content Marketing Agency in Pune](https://www.growthikmedia.com/services/content-marketing/): Content marketing in Pune for B2B and IT firms: blog writing, whitepapers, LinkedIn content and case studies for teams in Hinjewadi and Baner.
+- [eCommerce Development Agency in Pune](https://www.growthikmedia.com/services/ecommerce-development/): Professional eCommerce development in Pune. Scaling online stores with Razorpay, inventory management and high-converting UX.
+- [E-commerce Website Development in Pune](https://www.growthikmedia.com/services/ecommerce-website-development/): Scale your online store with professional e-commerce development in Pune. Shopify, WooCommerce and custom platforms.
+- [Educational Website Development in Pune](https://www.growthikmedia.com/services/educational-website-development/): LMS and educational website development in Pune. E-learning platforms for schools, colleges and coaching institutes.
+- [Email Marketing Agency in Pune](https://www.growthikmedia.com/services/email-marketing/): High-ROI email marketing campaigns for Pune businesses. Newsletters, drip sequences, automation and list management.
+- [Influencer Management Agency Pune](https://www.growthikmedia.com/services/influencer-management/): Scale your brand with an influencer management agency in Pune. We connect you with authentic influencers to drive engagement and sales.
+- [Lead Generation Agency in Pune](https://www.growthikmedia.com/services/lead-generation/): Lead generation agency in Pune. We build B2B and B2C lead systems using Google Ads, Meta Ads and LinkedIn for startups in Baner and Hinjewadi.
+- [Professional Letterhead Design Pune](https://www.growthikmedia.com/services/letterhead-design/): Establish corporate authority with professional letterhead design in Pune. Custom corporate stationery and digital letterhead templates for your brand.
+- [Local SEO Agency in Pune | Google Maps SEO](https://www.growthikmedia.com/services/local-seo/): Local SEO agency in Pune. We help businesses rank in local search and Google Maps across Baner, Hinjewadi, Warje and other Pune areas.
+- [Logo Design Agency in Pune](https://www.growthikmedia.com/services/logo-design/): Creative logo design agency in Pune. Unique, memorable logos for startups, SMEs and enterprises. Multiple revisions included.
+- [Expert Media Planning and Buying Pune](https://www.growthikmedia.com/services/media-planning-buying/): Maximize your ad spend with expert media planning and buying in Pune. Our data-driven digital media strategy ensures your brand reaches the right audience.
+- [Meta Ads Agency in Pune](https://www.growthikmedia.com/services/meta-ads/): Meta Ads Agency in Pune by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Pune businesses scaling with Facebook and Instagram ads.
+- [Mobile App Development Company in Pune](https://www.growthikmedia.com/services/mobile-app-development/): Mobile app development in Pune. iOS and Android app development using React Native and Flutter for startups and enterprises.
+- [Performance Marketing in Pune](https://www.growthikmedia.com/services/performance-marketing/): Performance Marketing in Pune by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Pune businesses that need predictable leads.
+- [Political Digital Marketing Pune](https://www.growthikmedia.com/services/political-digital-marketing/): Plan your campaign with a political digital marketing agency in Pune. Professional social media management, sentiment analysis and voter outreach strategies.
+- [Google Ads & PPC Agency in Pune](https://www.growthikmedia.com/services/ppc-google-ads/): Google Ads agency in Pune. We manage search and Performance Max campaigns to improve lead quality for Pune businesses in Baner, Hinjewadi and Kharadi.
+- [Real Estate Website Development in Pune](https://www.growthikmedia.com/services/real-estate-website-development/): Capture high-intent leads with specialized real estate website development in Pune. CRM integration, MLS mapping and virtual tours.
+- [SEO Services in Pune](https://www.growthikmedia.com/services/seo/): SEO Services in Pune by Growthik Media. Practical strategy, campaigns, landing pages and tracking for Pune businesses that need organic leads.
+- [Bulk SMS Marketing Services in Pune](https://www.growthikmedia.com/services/sms-marketing/): Bulk SMS marketing services in Pune. Growthik Media plans promotional and transactional SMS campaigns with clear tracking and opt-outs.
+- [Social Media Marketing Agency in Pune](https://www.growthikmedia.com/services/social-media-marketing/): Social media marketing in Pune. Instagram, LinkedIn & Facebook marketing that builds community and drives sales for Pune brands.
+- [Social Media Promotions Agency in Pune](https://www.growthikmedia.com/services/social-media-promotions/): Boost your reach with social media promotions in Pune. Targeted ad campaigns and viral marketing for businesses of all sizes.
+- [Custom Software Development Company in Pune](https://www.growthikmedia.com/services/software-development/): Expert custom software development in Pune. Scalable web applications, SaaS products and enterprise software solutions.
+- [Video Production Agency in Pune](https://www.growthikmedia.com/services/video-production/): Professional video production in Pune. Brand films, product videos, social media reels and explainer videos by Growthik Media.
+- [Custom Web App Development in Pune](https://www.growthikmedia.com/services/web-application/): Web application company in Pune. We build custom, SEO-optimized and mobile-responsive web apps for businesses looking to scale. Get a free quote!
+- [Website Design Company in Pune](https://www.growthikmedia.com/services/website-design-company-pune/): Website design company in Pune for custom, mobile-friendly and SEO-ready business websites. Talk to Growthik Media about your project.
+- [Website Design Services in Pune](https://www.growthikmedia.com/services/website-design/): Creative website design company in Pune. High-converting, mobile-first designs for businesses that want to stand out and rank.
+- [Website Development Company in Pune](https://www.growthikmedia.com/services/website-development/): Website development company in Pune. We build high-performance, SEO-optimized Next.js websites for startups and enterprises in Hinjewadi, Baner and Magarpatta.
+- [Full Stack Web Development in Pune](https://www.growthikmedia.com/services/website-development/full-stack/): Looking for a professional Full-Stack Solutions company in Pune? We provide custom, SEO-optimized, Full-Stack Solutions services for businesses. Call Now!
+- [Next.js Development Services in Pune](https://www.growthikmedia.com/services/website-development/nextjs/): Looking for a professional Next.js Development company in Pune? We provide custom, SEO-optimized, Next.js Development services for businesses. Call Now!
+- [React Development Services in Pune](https://www.growthikmedia.com/services/website-development/react/): Looking for a professional React Development company in Pune? We provide custom, SEO-optimized, React Development services for businesses. Call Now!
+- [Website Maintenance Services Pune](https://www.growthikmedia.com/services/website-maintenance/): Reliable website maintenance company in Pune. We provide custom, SEO-friendly and responsive maintenance services to keep your site fast and secure.
+- [WhatsApp Marketing Services Pune](https://www.growthikmedia.com/services/whatsapp-marketing/): Boost sales with WhatsApp marketing services in Pune. Growthik Media offers official WhatsApp Business API integration and bulk messaging for high ROI.
+- [WordPress Development Agency in Pune](https://www.growthikmedia.com/services/wordpress-development/): Expert WordPress development in Pune. Custom themes, plugin development and WooCommerce stores with 24/7 support.
+- [YouTube Video SEO Services in Pune](https://www.growthikmedia.com/services/youtube-seo/): Dominate video search with expert YouTube Video SEO services in Pune. Growthik Media helps you rank higher, increase views and grow your channel content.
 
-## Blog And Resource Pages
+## Guides
 
+- [AI Search Optimization 2026: SEO, AEO & GEO Guide](https://www.growthikmedia.com/blog/ai-search-optimization-2026-seo-aeo-geo-guide/): Learn AI search optimization in 2026: SEO, AEO, GEO, Google AI Overviews, technical SEO, content quality, internal linking and AI visibility measurement.
+- [B2B Content Marketing Strategy for Pune](https://www.growthikmedia.com/blog/b2b-content-marketing-india/): Build a B2B content marketing strategy for Pune and Indian companies with topic clusters, case studies, SEO pages and sales-led content.
+- [Cockroach Janta Party Viral Marketing Case Study 2026](https://www.growthikmedia.com/blog/cockroach-janta-party-viral-marketing-case-study-2026/): How the Cockroach Janta Party went viral in 2026, and the digital marketing lessons businesses can learn from its rise.
+- [What is SEO? | Beginner Guide to SEO 2026](https://www.growthikmedia.com/blog/complete-beginner-guide-to-seo-2026/): Learn what SEO is, how search engines work and why SEO matters for Pune businesses that want organic leads, visibility and long-term growth in 2026.
+- [Core Web Vitals for Pune Websites: 2026 Guide](https://www.growthikmedia.com/blog/core-web-vitals-guide/): Learn how Pune websites can fix LCP, CLS and INP, improve PageSpeed scores and build faster pages that support SEO and conversions.
+- [Digital Marketing Cost in Pune 2027: Monthly Charges](https://www.growthikmedia.com/blog/digital-marketing-cost-in-pune/): Digital marketing charges in Pune for 2027: packages from ₹25,000 per month, SEO ₹15,000 to ₹50,000, what changes the price and what ad budget adds.
+- [High Bounce Rate Fixes for Pune Websites](https://www.growthikmedia.com/blog/fix-high-bounce-rate/): Find why Pune website visitors leave quickly and fix bounce rate issues with better page speed, messaging, UX, content and conversion paths.
+- [Google Ads Cost in India: Per Day, Per Month and GST](https://www.growthikmedia.com/blog/google-ads-cost-in-india/): Google Ads charges in India explained: how a daily budget becomes a monthly bill, 18% GST, management fees and how to work out cost per customer.
+- [Google Ads vs Meta Ads for Pune Businesses](https://www.growthikmedia.com/blog/google-ads-vs-meta-ads/): Google Ads or Meta Ads for Pune businesses? Compare intent, cost, targeting and campaign fit using practical performance marketing guidance.
+- [Google Business Profile Not Showing on Maps? Fix It](https://www.growthikmedia.com/blog/google-business-profile-not-showing-on-maps/): Google Business Profile not showing up? Check verification, suspension, duplicates and distance, then improve relevance and reviews with this guide.
+- [How to Choose a Digital Marketing Agency in Pune](https://www.growthikmedia.com/blog/how-to-choose-digital-marketing-agency-in-pune/): Choosing a digital marketing agency in Pune? Use this 5-point check, first-call questions and a fair way to compare proposals before you sign.
+- [Website Design Company in Pune: 7 Checks](https://www.growthikmedia.com/blog/how-to-choose-website-design-company/): Hiring a website design company in Pune? Use these 7 checks to compare portfolio quality, SEO basics, pricing, process and support.
+- [How to Get Your Business on ChatGPT: 4 Clear Steps](https://www.growthikmedia.com/blog/how-to-get-your-business-on-chatgpt/): Get your business on ChatGPT: claim it in Business Hub, allow OAI-SearchBot, publish clear answers and measure visits. Official rules, no false promises.
+- [How to Sell Sarees on Instagram: Bio, Reels and Ads](https://www.growthikmedia.com/blog/how-to-sell-sarees-on-instagram/): Sell sarees on Instagram with a clear bio, seven reel ideas for boutiques, phone filming tips, better captions and the right time to start ads.
+- [Instagram Ads Cost in India: Per Day and Per Month](https://www.growthikmedia.com/blog/instagram-facebook-ads-cost-in-india/): Instagram and Facebook ads cost in India: daily and monthly budgets, GST and TDS, boost post or Ads Manager, and a real campaign example from Pune.
+- [Local SEO Pune: 2026 Google Maps Strategy](https://www.growthikmedia.com/blog/local-seo-pune/): Step-by-step local SEO strategy for Pune businesses. Rank in Google Maps, optimize your Business Profile and dominate 'near me' searches.
+- [Raja Shivaji Movie Marketing Trend in Pune](https://www.growthikmedia.com/blog/raja-shivaji-marathi-movie-bookings-pune-marketing-trend/): See how Raja Shivaji movie searches became a Pune marketing trend and what local businesses can learn about timing, content and leads.
+- [RCB vs GT: IPL 2026 Marketing Lessons](https://www.growthikmedia.com/blog/rcb-vs-gt-ipl-2026-marketing-lessons-pune/): Learn from the RCB vs GT rivalry. A deep dive into moment marketing, fan loyalty and data-driven branding strategies for businesses in Pune and beyond.
+- [Search Engine Submission Guide for Pune Websites](https://www.growthikmedia.com/blog/search-engine-submission-guide-pune/): Learn how Pune businesses can submit websites to Google, Bing and IndexNow, improve crawlability and speed up discovery of key pages.
+- [Real Estate SEO in Pune: 2026 Guide](https://www.growthikmedia.com/blog/seo-for-real-estate-pune-guide/): Dominate Pune's property search market. A deep-dive guide for real estate developers into local SEO, technical property schema and intent-led lead generation.
+- [SEO Audit Checklist for Pune Websites](https://www.growthikmedia.com/blog/technical-seo-audit-checklist/): Run a Pune-focused SEO audit with 50 checks for crawlability, local SEO, content, Core Web Vitals, internal links and lead-focused pages.
+- [Website Cost in Pune 2026: Pricing Guide](https://www.growthikmedia.com/blog/website-cost-in-pune/): How much does a website cost in Pune in 2026? Compare pricing for basic sites, eCommerce, custom apps and key cost factors.
+- [Why Is My Website Not Showing on Google? 4 Checks](https://www.growthikmedia.com/blog/website-not-showing-on-google/): Website not showing up on Google? Check if it is indexed, blocked, too new or ranking low, and fix the right problem with these four simple checks.
+- [What is Marketing? 2026 Guide for Pune](https://www.growthikmedia.com/blog/what-is-marketing-guide-pune/): Understand real marketing in 2026. A complete guide for Pune entrepreneurs on needs, demands, STP, and digital strategies to build a profitable brand.
+- [Why SEO Is Important for Pune Businesses](https://www.growthikmedia.com/blog/why-seo-is-important/): Learn why SEO matters for Pune businesses in 2026: local visibility, compounding organic traffic, trust, lower lead cost and better sales intent.
 
+## Work and results
 
-## Policy Pages
+- [Web Design & Marketing Portfolio | Growthik Media Pune](https://www.growthikmedia.com/portfolio/): See web design, SEO and digital marketing work by Growthik Media for businesses in Pune and across India, with case studies and campaign results.
+- [Meta Ads Performance Portfolio](https://www.growthikmedia.com/portfolio/ads-performance/): See Meta Ads campaigns by Growthik Media in Pune: reach for an ethnic fashion store and lead generation for a PCMC retirement community.
+- [In-Depth Case Studies](https://www.growthikmedia.com/portfolio/case-studies/): Read Growthik Media case studies: a corporate gifting website, social media for an ethnic wear store, and Meta Ads lead generation in PCMC.
+- [Holistic Digital Campaigns](https://www.growthikmedia.com/portfolio/digital-campaigns/): Digital campaigns by Growthik Media in Pune that combine websites, social media and Meta Ads. See the work, the approach and the results.
+- [House of Bunkar Case Study](https://www.growthikmedia.com/portfolio/house-of-bunkar-digital-marketing-case-study/): Complete social media management, creative design, video editing, and high-reach Meta Ads campaigns for Banarasi sarees and ethnic wear in Pune.
+- [PCMC Lead Generation Case Study](https://www.growthikmedia.com/portfolio/pcmc-lead-generation-case-study-pune/): Generating 40 leads for a retirement community initiative in Pimpri-Chinchwad, Pune through targeted Meta Ads reaching retired professionals aged 50+.
+- [Reet Foods Corporate Gifting Website Case Study](https://www.growthikmedia.com/portfolio/reet-foods-corporate-gifting-website/): A Next.js website for Reet Foods, a Hinjewadi-based dry fruit and corporate gifting brand serving Pune and PAN India.
+- [Social Media Creatives & Ads](https://www.growthikmedia.com/portfolio/social-media-creatives/): See social media creatives, reels and Meta Ads campaigns by Growthik Media for Pune businesses, with the case study behind each project.
+- [Website Development Projects](https://www.growthikmedia.com/portfolio/website-projects/): Website development projects by Growthik Media in Pune: business websites and lead generation builds, with what we built and why.
+- [Client Success Stories](https://www.growthikmedia.com/success-stories/): See how Growthik Media helped Pune businesses with websites, social media and Meta Ads, with the case study behind each success story.
+- [Quality Standards](https://www.growthikmedia.com/success-stories/awards/): The quality standards Growthik Media applies to websites, SEO and advertising work, and how to verify any digital agency before you hire one.
+- [Media Kit & Press Contact](https://www.growthikmedia.com/success-stories/media/): Company facts, logo files and press contact for Growthik Media, a digital marketing and web development agency based in Pune, India.
+- [Client Testimonials](https://www.growthikmedia.com/success-stories/testimonials/): What clients say about working with Growthik Media in Pune, with links to the website and campaign case studies behind each testimonial.
 
-- [Privacy Policy | ${CONTACT_INFO.companyName}](https://www.growthikmedia.com/privacy-policy/)
-- [Refund & Cancellation Policy | Growthik Media](https://www.growthikmedia.com/refund-policy/)
-- [Shipping & Delivery Policy | Growthik Media](https://www.growthikmedia.com/shipping-policy/)
-- [Terms of Service | ${CONTACT_INFO.companyName}](https://www.growthikmedia.com/terms/)
+## Policies
 
-Generated locally from project source files. Last generated: 2026-08-30.
+- [Privacy Policy](https://www.growthikmedia.com/privacy-policy/): Read how Growthik Media collects, uses and protects your personal data, which cookies we use and how to contact us about your privacy.
+- [Refund & Cancellation Policy](https://www.growthikmedia.com/refund-policy/): Read the Growthik Media refund and cancellation policy for SEO, advertising, design and website development services.
+- [Shipping & Delivery Policy](https://www.growthikmedia.com/shipping-policy/): Shipping and Delivery Policy for Growthik Media. We provide digital marketing services with instant or same-day service activation.
+- [Terms of Service](https://www.growthikmedia.com/terms/): Read the terms of service for Growthik Media: use of this website, our digital marketing and web development services, and your responsibilities.

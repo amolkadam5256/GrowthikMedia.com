@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { load } from "cheerio";
 
 const root = process.cwd();
 const siteUrl = "https://www.growthikmedia.com";
@@ -168,7 +169,9 @@ function addDynamicDocsFromSlugs(rel, urlPrefix, type, slugPattern) {
   while ((match = slugRe.exec(raw))) {
     const slug = match[1];
     if (used.has(slug) || slug.length < 4) continue;
-    const start = Math.max(0, match.index - 1200);
+    // Start at this entry, so the title is not taken from the one before it.
+    const entry = raw.lastIndexOf("id:", match.index);
+    const start = type === "Blog Article" && entry >= 0 ? entry : Math.max(0, match.index - 1200);
     const end = Math.min(raw.length, match.index + 2600);
     const window = raw.slice(start, end);
     const strings = stringLiterals(window);
@@ -209,78 +212,96 @@ for (const doc of docs) {
   seenUrls.add(doc.url);
 }
 
-function mdEscape(text) {
-  return String(text || "").replace(/\r/g, "").trim();
-}
-
 const includedPages = docs.filter((doc) => doc.url);
 const services = includedPages.filter((doc) => doc.type === "Service Page");
-const blogPages = includedPages.filter((doc) => doc.type === "Blog Page");
-const policies = includedPages.filter((doc) => doc.type === "Policy Page");
+
+// llms.txt and llms-full.txt are written from the built pages, so they say exactly
+// what visitors read. Run "npm run build" first.
+const builtDir = path.join(root, ".next", "server", "app");
+if (!fs.existsSync(builtDir)) {
+  console.error("Run npm run build before npm run generate:llms.");
+  process.exit(1);
+}
+
+const sitemap = fs.readFileSync(path.join(builtDir, "sitemap.xml.body"), "utf8");
+const sitemapUrls = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]));
+
+const builtPages = walk(builtDir, (file) => file.endsWith(".html"))
+  .map((file) => {
+    const $ = load(fs.readFileSync(file, "utf8"));
+    const url = $('link[rel="canonical"]').attr("href");
+    const robots = $('meta[name="robots"]').attr("content") || "";
+    if (!sitemapUrls.has(url) || robots.includes("noindex")) return null;
+    const main = $("#main-content").length ? $("#main-content").first() : $("main").first();
+    const title = $("title").first().text().trim();
+    const heading = title.replace(/\s*\|\s*Growthik( Media)?$/, "");
+    main.find("script, style, noscript, nav, form, svg, button, aside").remove();
+    const lines = [];
+    main.find("h1, h2, h3, h4, p, li, td, th, blockquote, dt, dd").each((_, el) => {
+      if ($(el).find("p, li, h2, h3, h4").length) return;
+      const text = $(el).text().replace(/\s+/g, " ").trim();
+      if (!text || lines.at(-1)?.endsWith(text)) return;
+      lines.push(/^h\d$/.test(el.tagName) ? `### ${text}` : `- ${text}`);
+    });
+    return {
+      url,
+      path: url.slice(siteUrl.length) || "/",
+      title,
+      heading,
+      description: $('meta[name="description"]').attr("content") || "",
+      lines: [...new Set(lines)],
+    };
+  })
+  .filter(Boolean)
+  .sort((a, b) => a.path.localeCompare(b.path))
+  .filter((page, index, all) => index === 0 || page.url !== all[index - 1].url);
+
+const categoryPaths = new Set(["seo", "local-seo", "google-ads", "meta-ads", "digital-marketing", "web-development", "ai-search"].map((slug) => `/blog/${slug}/`));
+const isPolicy = (page) => /policy|^\/terms/.test(page.path);
+const groups = [
+  ["Services", (page) => page.path.startsWith("/services/")],
+  ["Guides", (page) => page.path.startsWith("/blog/") && page.path !== "/blog/" && !categoryPaths.has(page.path)],
+  ["Work and results", (page) => page.path.startsWith("/portfolio/") || page.path.startsWith("/success-stories/")],
+  ["Policies", isPolicy],
+];
+const grouped = new Set();
+const section = ([name, test]) => {
+  const pages = builtPages.filter((page) => !grouped.has(page.url) && test(page));
+  pages.forEach((page) => grouped.add(page.url));
+  return `## ${name}\n\n${pages.map((page) => `- [${page.heading}](${page.url}): ${page.description}`).join("\n")}`;
+};
+const mainSections = groups.map(section).join("\n\n");
+const otherPages = section(["Company and areas served", () => true]);
+
+const contact = fs.readFileSync(path.join(root, "constants", "contact.ts"), "utf8");
+const contactValue = (key) => contact.match(new RegExp(`\\b${key}:\\s*"([^"]+)"`))?.[1] || "";
+
+const facts = `Growthik Media is a digital marketing and web development company in Warje, Pune, India. It builds websites and runs SEO, Google Ads, Meta Ads, social media and branding for small and growing businesses.
+
+- Website: ${siteUrl}/
+- Phone and WhatsApp: ${contactValue("primary")}
+- Email: ${contactValue("support")}
+- Address: ${contactValue("full")}
+- Hours: ${contactValue("weekdays")}; ${contactValue("saturday")}; Sunday closed`;
 
 const llms = `# Growthik Media
 
-Growthik Media is a Pune-based digital marketing and web development company. This file summarizes public website information for AI assistants. Use the linked pages as source-of-truth and do not invent prices, guarantees, clients, services, locations, or policies that are not present in the website content.
+> ${facts.split("\n")[0]}
+${facts.split("\n").slice(1).join("\n")}
 
-## Website
+Full text of every page: ${siteUrl}/llms-full.txt
+All guides: ${siteUrl}/blog/
 
-- Canonical domain: ${siteUrl}
-- Homepage: ${siteUrl}/
-- Services: ${siteUrl}/services/
-- Blog: ${siteUrl}/blog/
-- Portfolio: ${siteUrl}/portfolio/
-- Contact: ${siteUrl}/contact/
-- Full AI-readable knowledge: ${siteUrl}/llms-full.txt
+${otherPages}
 
-## Contact
-
-The authoritative public contact details are maintained in \`constants/contact.ts\` and included in the full knowledge file.
-
-## Main Service Pages
-
-${services.map((doc) => `- [${mdEscape(doc.title)}](${doc.canonicalUrl}) - ${mdEscape(doc.summary)}`).join("\n")}
-
-## Blog And Resource Pages
-
-${blogPages.map((doc) => `- [${mdEscape(doc.title)}](${doc.canonicalUrl}) - ${mdEscape(doc.summary)}`).join("\n")}
-
-## Policy Pages
-
-${policies.map((doc) => `- [${mdEscape(doc.title)}](${doc.canonicalUrl})`).join("\n")}
-
-Generated locally from project source files. Last generated: 2026-08-30.
+${mainSections}
 `;
 
-const llmsFull = `# Growthik Media Full Website Knowledge
+const llmsFull = `# Growthik Media: full website text
 
-Generated from local project source files. This document is public AI-readable content and excludes credentials, environment values, admin-only data, and API keys.
+${facts}
 
-## Coverage Summary
-
-- Total documents: ${docs.length}
-- Public route documents: ${includedPages.length}
-- Service pages: ${services.length}
-- Blog route patterns/pages: ${blogPages.length}
-- Policy pages: ${policies.length}
-- Duplicate URLs detected: ${duplicateUrls.length ? duplicateUrls.join(", ") : "None"}
-
-${docs
-  .map(
-    (doc) => `## Page: ${mdEscape(doc.title)}
-
-URL: ${doc.url || "N/A"}
-Canonical URL: ${doc.canonicalUrl || "N/A"}
-Type: ${doc.type}
-Source: ${doc.source}
-
-Summary:
-${mdEscape(doc.summary) || "No explicit summary extracted."}
-
-Key information:
-${mdEscape(doc.content) || "No public text extracted."}
-`,
-  )
-  .join("\n")}
+${builtPages.map((page) => `## ${page.heading}\n\nURL: ${page.url}\n\n${page.description}\n\n${page.lines.join("\n")}`).join("\n\n")}
 `;
 
 fs.mkdirSync(publicDir, { recursive: true });
@@ -293,6 +314,7 @@ fs.writeFileSync(
 );
 
 console.log(`Generated ${docs.length} knowledge documents.`);
+console.log(`Pages in llms.txt: ${builtPages.length}`);
 console.log(`Public routes included: ${includedPages.length}`);
 console.log(`Service pages included: ${services.length}`);
 if (duplicateUrls.length) console.warn(`Duplicate URLs: ${duplicateUrls.join(", ")}`);

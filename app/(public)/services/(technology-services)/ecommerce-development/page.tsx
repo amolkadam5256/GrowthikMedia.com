@@ -65,6 +65,7 @@ export default function EcommerceDevelopmentPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["website", "googleAds"]}
           faqs={ECOMMERCE_FAQ} 
           title="eCommerce Development: Profit-First FAQs"
           subtitle="Answers to common questions about platforms, payments, and scaling your online store in Pune."

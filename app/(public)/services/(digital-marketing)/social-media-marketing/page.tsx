@@ -80,6 +80,7 @@ export default function SocialMediaMarketingPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["sarees", "metaAds", "cost", "choose"]}
           faqs={SOCIAL_FAQ} 
           title="Social Media Marketing: Frequently Asked Questions"
           subtitle="Expert answers to help you navigate the evolving landscape of social growth in Pune."

@@ -94,6 +94,7 @@ export default function LocalSEOPage() {
         </section>
 
         <ServiceFAQ 
+          guides={["notOnMaps", "notOnGoogle", "chatgpt", "cost"]}
           faqs={LOCAL_SEO_FAQ} 
           title="Local SEO: Pune Authority"
           subtitle="Everything you need to know about dominating Google Maps and local search in Pune's neighborhoods."

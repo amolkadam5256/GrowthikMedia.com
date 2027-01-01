@@ -20,6 +20,7 @@ import {
   Compass,
   ShieldCheck,
 } from "lucide-react";
+import { GUIDE_CONTENT } from "./guides";
 import BlogInlineCTA from "@/components/PublicComponents/Blog/BlogInlineCTA";
 
 const CheckListItem = ({ children }: { children: React.ReactNode }) => (
@@ -30,6 +31,7 @@ const CheckListItem = ({ children }: { children: React.ReactNode }) => (
 );
 
 export const POST_CONTENT: Record<string, React.ReactNode> = {
+  ...GUIDE_CONTENT,
   "ai-search-optimization-2026-seo-aeo-geo-guide": (
     <div className="blog-content">
       <p className="lead">
